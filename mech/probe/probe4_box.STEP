@@ -1,0 +1,93 @@
+ISO-10303-21;
+HEADER;
+FILE_DESCRIPTION (( 'STEP AP203' ),
+    '1' );
+FILE_NAME ('probe4_box.STEP',
+    '2026-11-25T14:27:55',
+    ( '' ),
+    ( '' ),
+    'SwSTEP 2.0',
+    'SolidWorks 2024',
+    '' );
+FILE_SCHEMA (( 'CONFIG_CONTROL_DESIGN' ));
+ENDSEC;
+
+DATA;
+#1 = PERSON_AND_ORGANIZATION ( #31, #62 ) ;
+#2 = CC_DESIGN_PERSON_AND_ORGANIZATION_ASSIGNMENT ( #36, #60, ( #69 ) ) ;
+#3 = CC_DESIGN_APPROVAL ( #57, ( #54 ) ) ;
+#4 = PERSON_AND_ORGANIZATION ( #31, #62 ) ;
+#5 = CALENDAR_DATE ( 2026, 25, 11 ) ;
+#6 = APPROVAL_PERSON_ORGANIZATION ( #67, #57, #71 ) ;
+#7 = CC_DESIGN_DATE_AND_TIME_ASSIGNMENT ( #48, #58, ( #54 ) ) ;
+#8 = PRODUCT_DEFINITION ( '�', '', #69, #56 ) ;
+#9 = CC_DESIGN_APPROVAL ( #44, ( #69 ) ) ;
+#10 = COORDINATED_UNIVERSAL_TIME_OFFSET ( 8, 0, .AHEAD. ) ;
+#11 = APPROVAL_DATE_TIME ( #12, #44 ) ;
+#12 = DATE_AND_TIME ( #51, #76 ) ;
+#13 = COORDINATED_UNIVERSAL_TIME_OFFSET ( 8, 0, .AHEAD. ) ;
+#14 = CC_DESIGN_PERSON_AND_ORGANIZATION_ASSIGNMENT ( #63, #40, ( #8 ) ) ;
+#15 = CALENDAR_DATE ( 2026, 25, 11 ) ;
+#16 = LOCAL_TIME ( 22, 27, 55.00000000000000000, #10 ) ;
+#17 = COORDINATED_UNIVERSAL_TIME_OFFSET ( 8, 0, .AHEAD. ) ;
+#18 = PERSON_AND_ORGANIZATION_ROLE ( 'design_owner' ) ;
+#19 = DATE_AND_TIME ( #34, #16 ) ;
+#20 = LOCAL_TIME ( 22, 27, 55.00000000000000000, #17 ) ;
+#21 = APPLICATION_PROTOCOL_DEFINITION ( 'international standard', 'config_control_design', 1994, #37 ) ;
+#22 = CALENDAR_DATE ( 2026, 25, 11 ) ;
+#23 = CC_DESIGN_PERSON_AND_ORGANIZATION_ASSIGNMENT ( #1, #55, ( #54 ) ) ;
+#24 = DATE_AND_TIME ( #5, #20 ) ;
+#25 = DATE_AND_TIME ( #15, #73 ) ;
+#26 = PERSON_AND_ORGANIZATION_ROLE ( 'design_supplier' ) ;
+#27 = APPLICATION_PROTOCOL_DEFINITION ( 'international standard', 'config_control_design', 1994, #66 ) ;
+#28 = PERSON_AND_ORGANIZATION ( #31, #62 ) ;
+#29 = CC_DESIGN_PERSON_AND_ORGANIZATION_ASSIGNMENT ( #28, #26, ( #69 ) ) ;
+#30 = APPROVAL_DATE_TIME ( #25, #57 ) ;
+#31 = PERSON ( '未', '未', '未', ('未'), ('未'), ('未') ) ;
+#32 = APPROVAL_PERSON_ORGANIZATION ( #74, #44, #70 ) ;
+#33 = APPROVAL_DATE_TIME ( #19, #45 ) ;
+#34 = CALENDAR_DATE ( 2026, 25, 11 ) ;
+#35 = CC_DESIGN_SECURITY_CLASSIFICATION ( #54, ( #69 ) ) ;
+#36 = PERSON_AND_ORGANIZATION ( #31, #62 ) ;
+#37 = APPLICATION_CONTEXT ( 'configuration controlled 3d designs of mechanical parts and assemblies' ) ;
+#38 = PRODUCT ( 'probe4_box', 'probe4_box', '', ( #64 ) ) ;
+#39 = PRODUCT_RELATED_PRODUCT_CATEGORY ( 'detail', '', ( #38 ) ) ;
+#40 = PERSON_AND_ORGANIZATION_ROLE ( 'creator' ) ;
+#41 = COORDINATED_UNIVERSAL_TIME_OFFSET ( 8, 0, .AHEAD. ) ;
+#42 = APPROVAL_PERSON_ORGANIZATION ( #52, #45, #75 ) ;
+#43 = APPROVAL_STATUS ( 'not_yet_approved' ) ;
+#44 = APPROVAL ( #47, '未' ) ;
+#45 = APPROVAL ( #46, '未' ) ;
+#46 = APPROVAL_STATUS ( 'not_yet_approved' ) ;
+#47 = APPROVAL_STATUS ( 'not_yet_approved' ) ;
+#48 = DATE_AND_TIME ( #22, #72 ) ;
+#49 = SECURITY_CLASSIFICATION_LEVEL ( 'unclassified' ) ;
+#50 = CC_DESIGN_APPROVAL ( #45, ( #8 ) ) ;
+#51 = CALENDAR_DATE ( 2026, 25, 11 ) ;
+#52 = PERSON_AND_ORGANIZATION ( #31, #62 ) ;
+#53 = DATE_TIME_ROLE ( 'creation_date' ) ;
+#54 = SECURITY_CLASSIFICATION ( '', '', #49 ) ;
+#55 = PERSON_AND_ORGANIZATION_ROLE ( 'classification_officer' ) ;
+#56 = DESIGN_CONTEXT ( 'detailed design', #66, 'design' ) ;
+#57 = APPROVAL ( #43, '未' ) ;
+#58 = DATE_TIME_ROLE ( 'classification_date' ) ;
+#59 = CC_DESIGN_DATE_AND_TIME_ASSIGNMENT ( #24, #53, ( #8 ) ) ;
+#60 = PERSON_AND_ORGANIZATION_ROLE ( 'creator' ) ;
+#61 = PRODUCT_DEFINITION_SHAPE ( 'NONE', 'NONE',  #8 ) ;
+#62 = ORGANIZATION ( '未', '未', '' ) ;
+#63 = PERSON_AND_ORGANIZATION ( #31, #62 ) ;
+#64 = MECHANICAL_CONTEXT ( 'NONE', #37, 'mechanical' ) ;
+#65 = COORDINATED_UNIVERSAL_TIME_OFFSET ( 8, 0, .AHEAD. ) ;
+#66 = APPLICATION_CONTEXT ( 'configuration controlled 3d designs of mechanical parts and assemblies' ) ;
+#67 = PERSON_AND_ORGANIZATION ( #31, #62 ) ;
+#68 = CC_DESIGN_PERSON_AND_ORGANIZATION_ASSIGNMENT ( #4, #18, ( #38 ) ) ;
+#69 = PRODUCT_DEFINITION_FORMATION_WITH_SPECIFIED_SOURCE ( '�', '', #38, .NOT_KNOWN. ) ;
+#70 = APPROVAL_ROLE ( '' ) ;
+#71 = APPROVAL_ROLE ( '' ) ;
+#72 = LOCAL_TIME ( 22, 27, 55.00000000000000000, #65 ) ;
+#73 = LOCAL_TIME ( 22, 27, 55.00000000000000000, #13 ) ;
+#74 = PERSON_AND_ORGANIZATION ( #31, #62 ) ;
+#75 = APPROVAL_ROLE ( '' ) ;
+#76 = LOCAL_TIME ( 22, 27, 55.00000000000000000, #41 ) ;
+ENDSEC;
+END-ISO-10303-21;

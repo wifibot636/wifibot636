@@ -1,0 +1,41 @@
+{
+ "total": 253,
+ "byType": {
+  "Board Outline to SMD Pad": 1,
+  "SMD Pad to TH Pad": 1,
+  "Hole to SMD Pad": 1,
+  "SMD Pad to Slot Region": 1,
+  "Slot Region to TH Pad": 1,
+  "Hole to Slot Region": 1,
+  "SMD Pad": 227,
+  "TH Pad": 19,
+  "Netlist Error": 1
+ },
+ "errors": [
+  {
+   "t": "Board Outline to SMD Pad",
+   "o1": ": e118e75",
+   "o2": "(GND): SW1_4"
+  },
+  {
+   "t": "SMD Pad to TH Pad",
+   "o1": "(GND): SW1_4",
+   "o2": "(SWDIO): J5_2"
+  },
+  {
+   "t": "Hole to SMD Pad",
+   "o1": "(GND): SW1_4",
+   "o2": "(SWDIO): J5_2"
+  },
+  {
+   "t": "SMD Pad to Slot Region",
+   "o1": "(3V3): J5_1",
+   "o2": ": e148e29"
+  },
+  {
+   "t": "Slot Region to TH Pad",
+   "o1": "(GND): J1_20",
+   "o2": ": e148e30"
+  }
+ ]
+}

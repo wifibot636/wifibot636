@@ -1,0 +1,3 @@
+﻿
+{"ok":true,"value":{"wait":true,"drc":[{"name":"Clearance Error","title":["Clearance Error","(34)"],"count":34,"n":8,"agg":{"undefined|undefined|/":8},"offN":0,"off":[]},{"name":"Clearance Error in the same footprint","title":["Clearance Error in the same footprint","(2)"],"count":2,"n":1,"agg":{"undefined|undefined|/":1},"offN":0,"off":[]},{"name":"Connection Error","title":["Connection Error","(262)"],"count":262,"n":60,"agg":{"undefined|undefined|/":60},"offN":0,"off":[]}]},"logs":[],"durationMs":5848}
+

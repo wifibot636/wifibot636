@@ -1,0 +1,12 @@
+const out={};
+const pcb=(await eda.dmt_Pcb.getAllPcbsInfo())[0];
+const tab=await eda.dmt_EditorControl.openDocument(pcb.uuid);const tabId=tab.tabId||tab;
+await eda.dmt_EditorControl.activateDocument(tabId);await eda.dmt_EditorControl.waitForDocumentReady(tabId,60000);
+const pads = await eda.pcb_PrimitivePad.getAll()||[];
+const near = pads.filter(p=>{const x=p.getState_X(),y=p.getState_Y();return x<-930 && x>-1250 && y>-700 && y<-300;});
+out.n=near.length;
+out.pads=near.map(p=>[p.getState_X().toFixed(1),p.getState_Y().toFixed(1),p.getState_Net?p.getState_Net():'']);
+out.minx=Math.min.apply(null,near.map(p=>p.getState_X()));
+const j1= (await eda.pcb_PrimitiveComponent.getAll()).filter(c=>c.getState_Designator()==='J1')[0];
+out.j1rot=j1.getState_Rotation();
+return out;

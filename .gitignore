@@ -1,0 +1,48 @@
+# ==== 厂商 SDK（1.76 GB，不入库）====
+STM32F401&411CxU6 KIT/
+
+# ==== 临时/归档（不入库）====
+_scratch/
+_archive/
+
+# ==== 构建产物（按目录名排除，不用 *.hex 一刀切）====
+**/Debug/
+**/Release/
+**/build/
+**/Objects/
+**/Listings/
+**/backups/
+# 编译变体输出目录（build_audio / build_formal / build_race ...）
+f4_vcp_dash/build-gcc/build_*/
+
+# ==== 编译中间件 ====
+**/*.o
+**/*.d
+**/*.su
+**/*.elf
+**/*.map
+**/*.lst
+**/*.axf
+**/*.crf
+**/*.dep
+**/*.lnp
+**/*.sct
+**/*.hex.bak
+**/*.bak
+
+# ==== EDA / 依赖 / Python ====
+.easyeda/
+node_modules/
+**/__pycache__/
+*.pyc
+
+# ==== Keil 每用户 GUI 状态 ====
+*.uvguix.*
+
+# ==== 系统垃圾 / Office 锁文件 ====
+~$*
+*.tmp
+*.swp
+Thumbs.db
+.DS_Store
+desktop.ini

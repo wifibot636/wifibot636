@@ -1,0 +1,72 @@
+﻿  清扫:删除 3 个旧桩线/旗/残段(整树,回读证实)
+{
+  "applied": true,
+  "rounds": 1,
+  "plan": {
+    "moves": [
+      {
+        "flagId": "3a50847f4780152f",
+        "net": "3V3",
+        "componentType": "netflag",
+        "kind": "power",
+        "hostX": 80,
+        "hostY": 285,
+        "fromDir": "right",
+        "fromOffset": 15,
+        "toDir": "down",
+        "toOffset": 40,
+        "clearedWith": [
+          "ab2cd32356495c85"
+        ],
+        "newBBox": {
+          "minX": 71,
+          "minY": 222.5,
+          "maxX": 89,
+          "maxY": 245
+        }
+      },
+      {
+        "flagId": "718be4edf6137bc7",
+        "net": "3V3",
+        "componentType": "netflag",
+        "kind": "power",
+        "hostX": 80,
+        "hostY": 250,
+        "fromDir": "right",
+        "fromOffset": 15,
+        "toDir": "up",
+        "toOffset": 15,
+        "clearedWith": [
+          "ab2cd32356495c85"
+        ],
+        "newBBox": {
+          "minX": 71,
+          "minY": 265,
+          "maxX": 89,
+          "maxY": 287.5
+        }
+      }
+    ],
+    "skips": null,
+    "overlapsBefore": 2
+  },
+  "before": {
+    "floatingPins": 35,
+    "geomNetMismatches": 0,
+    "netMarkerMismatches": 0,
+    "multiNetWires": 0,
+    "wireContacts": 0,
+    "wireCrossings": 0,
+    "wireOverPins": 0,
+    "zeroLengthWires": 0,
+    "danglingWires": 0,
+    "markerOverlaps": 2
+  },
+  "regressions": [
+    "destagger 对账红且恢复重连未跑起来(autoconnect: 2 connection(s) failed)—— 2 处网表差异:网 3V3 成员变了;丢失 R23.2;网 ENC_B 成员变了;丢失 R23.1 —— 按清单逐脚 `sch connect` 补齐"
+  ],
+  "rolledBack": false,
+  "overlapsBefore": 2,
+  "overlapsAfter": 0,
+  "converged": false
+}

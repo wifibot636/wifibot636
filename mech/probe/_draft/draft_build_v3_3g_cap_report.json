@@ -1,0 +1,103 @@
+{
+ "path": "E:\\6_harness\\car-edc\\mech\\probe\\draft_v3_3g_slider_cap.STL",
+ "status": "DRAFT pending MSK12C02 knob data",
+ "n_tri": 716,
+ "size": [
+  6.8,
+  4.0,
+  1.9
+ ],
+ "volume_cm3": 0.037,
+ "watertight": {
+  "n_tri": 716,
+  "n_edges": 1074,
+  "open_edges": 0,
+  "nonmanifold_edges": 0,
+  "watertight": true
+ },
+ "cap_body": {
+  "x": [
+   -1.0,
+   2.0
+  ],
+  "y": [
+   12.2,
+   16.2
+  ],
+  "z": [
+   19.4,
+   21.3
+  ],
+  "corner_r": 0.6,
+  "protrude_x": 1.0
+ },
+ "root_rib": {
+  "x": [
+   2.0,
+   2.6
+  ],
+  "y": [
+   12.85,
+   15.55
+  ],
+  "z": [
+   19.4,
+   21.3
+  ],
+  "note": "anti-snap gusset behind the cap face (step, not a fillet)"
+ },
+ "arm": {
+  "x": [
+   2.0,
+   3.6
+  ],
+  "y": [
+   12.95,
+   15.45
+  ],
+  "z": [
+   19.4,
+   20.6
+  ],
+  "thickness": 1.2
+ },
+ "knob_boss": {
+  "x": [
+   3.6,
+   5.800000000000001
+  ],
+  "y": [
+   12.549999999999999,
+   15.85
+  ],
+  "z": [
+   19.4,
+   21.3
+  ],
+  "corner_r": 0.3,
+  "note": "thickened around the pocket, top wall 0.50"
+ },
+ "pocket": {
+  "x": [
+   4.1,
+   5.3
+  ],
+  "y": [
+   12.85,
+   15.55
+  ],
+  "depth": 1.4,
+  "wall_x": 0.5,
+  "wall_y": 0.3,
+  "top_wall": 0.5,
+  "opens": "-z",
+  "pending": "depth 1.4 is a placeholder until knob height is measured"
+ },
+ "print_orientation": "cap top face (z=21.3) on the bed, pocket opens up",
+ "reach": {
+  "knob_center_x": 4.8,
+  "cap_inner_end_x": 2.0,
+  "arm_reach_x": 3.6,
+  "boss_inner_x": 5.800000000000001
+ }
+}

@@ -1,0 +1,23 @@
+name,case_x,case_y,board_x,board_y,eda_x,eda_y,side,size,note
+M2 screw hole L,4.70,36.00,-25.30,16.00,2.20,1.50,both,,M2 through, dia 2.2
+M2 screw hole R,55.30,36.00,25.30,16.00,52.80,1.50,both,,M2 through, dia 2.2
+USB-C J1,2.50,6.50,-27.50,-13.50,0.00,31.00,edge,,mid-mount 16P on board left edge, opening in case left wall y2.0-11.0 z16.0-19.5
+Power switch SW1,2.50,14.00,-27.50,-6.00,0.00,23.50,edge,,13x6 slide switch on board left edge, case left wall y12-16 z15.5-19.5
+Wheel axis,60.00,10.00,30.00,-10.00,57.50,27.50,outside,,wheel disc y2.75-17.25 z6.75-21.25, axis along x, 3 mm proud of the right wall
+Encoder body,54.00,10.00,24.00,-10.00,51.50,27.50,back,,approx body case x50-58 y4-16 z7-16.4 (behind PCB); confirm with datasheet
+Micro switch SW9 throttle,14.00,7.00,-16.00,-13.00,11.50,30.50,front,12.8x5.8,DM1-3P 12.8x5.8, lever hole 6.4x5.8 in deck, lever 3x3x10 printed
+Micro switch SW10 brake,46.00,7.00,16.00,-13.00,43.50,30.50,front,12.8x5.8,same as SW9, 32.0 mm centre pitch
+Tact SW6 start,24.00,12.50,-6.00,-7.50,21.50,25.00,front,5.1x5.1,5.1x5.1, protrudes through dia 5.6 hole (no cap)
+Tact SW7 mode,36.00,12.50,6.00,-7.50,33.50,25.00,front,5.1x5.1,same as SW6
+Speaker,30.00,13.00,0.00,-7.00,27.50,24.50,back,dia 20,dia 20 driver on the back plate, back side of PCB, wire pads recommended at board (14,-9)
+Battery 903040,28.00,20.00,-2.00,0.00,25.50,17.50,back,40x30,40x30x9.5 on the back plate; projection board x -22..+18, y -15..+15
+Screen module,30.00,27.25,0.00,7.25,27.50,10.25,front,40x22,40x22 module on the PCB front, window 34.5x18.5 at this centre
+Speaker wire pads (rec.),44.00,11.00,14.00,-9.00,41.50,26.50,back,,2 pin 2.0 mm, right of the battery, outside the encoder keepout
+Battery J6 (rec.),18.00,36.50,-12.00,16.50,15.50,1.00,back,,JST 1.25 or 2 pin 2.0 mm on the PCB back side just above the battery; wire 8 mm
+Deck opening,30.00,9.50,0.00,-10.50,27.50,28.00,front,,case x1.5-58.5 y2.5-16.5: the PCB front side is exposed here (no part taller than 1.5 mm)
+BOARD outline,55.00,35.00,,,,,,-,board 55.00 x 35.00 R2, centred at case (30,20)
+WHEEL NOTCH,56.00,0.00,,,,,,-,right edge x=56.0 (board 26.0) for board y -17.5..-2.5 (case y 2.5..17.5)
+ENCODER KEEPOUT (back side),52.75,10.00,,,,,,-,board x 19.5..26.0, y -16..-4: no part > 0.3 mm on the PCB back side
+BOARD_A premise a,56.00,10.00,,,,,,-,encoder body+pins must not cross board x=+26.0 (case 56.0); 2D envelope table TBD
+BOARD_A premise b,48.00,10.00,,,,,,-,battery x_max=48; body x_min=57.0-depth must be >=48.5 (depth<=8.5, v3.0=8.0 -> 2.0 mm clearance)
+MOUNTING,0.00,0.00,,,,,,-,2 x M2 self-tapping only; rear clips + dowel pins are in the shell, no holes

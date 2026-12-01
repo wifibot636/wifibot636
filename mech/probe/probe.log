@@ -1,0 +1,34 @@
+[   0.00s] ==============================================================================
+[   0.00s] SolidWorks 2024 COM probe; python=3.14.5 (tags/v3.14.5:5607950, May 10 2026, 10:43:50) [MSC v.1944 64 bit (AMD64)]
+[   0.00s] hard timeout 150s; probe dir E:\6_harness\car-edc\mech\probe
+[   0.26s] --> read SldWorks ProgIDs from registry
+[   0.27s] [watcher] window watcher started
+[   0.28s] OK   read SldWorks ProgIDs from registry (0.03s) => {'SldWorks.Application': '{afbec3b2-b1a6-4908-b608-d97d2aab5498}', 'SldWorks.Application.32': '{afbec3b2-b1a6-4908-b608-d97d2aab5498}', 'SldWorks.Application.33': None, 'SldWorks.Simulation': '{F357BF93-649E-4497-AA74-3B76349B1A26}', 'SldWorks.Simulation.17': '{F357BF93-649E-4497-AA74-3B76349B1A26}'
+[   0.29s] --> list SLDWORKS processes (before)
+[   0.51s] OK   list SLDWORKS processes (before) (0.23s) => []
+[   0.51s] --> pythoncom.CoInitialize
+[   0.52s] OK   pythoncom.CoInitialize (0.01s) => True
+[   0.57s] --> Dispatch('SldWorks.Application')
+[   5.93s] OK   Dispatch('SldWorks.Application') (5.36s) => <COMObject SldWorks.Application>
+[   6.20s] SLDWORKS pids: before=[] after=[31740]
+[   6.20s] --> wait for SW UI ready
+[  96.49s] FAIL wait for SW UI ready (90.29s): {"exc_type": "RuntimeError", "str": "SOLIDWORKS main window did not appear within 90s", "kind": "exception"}
+[  96.49s] --> app.RevisionNumber
+[  96.49s] OK   app.RevisionNumber (0.00s) => '32.0.1'
+[  96.49s] --> app.GetExecutablePath
+[  96.50s] FAIL app.GetExecutablePath (0.00s): {"exc_type": "TypeError", "str": "'str' object is not callable", "kind": "exception"}
+[  96.50s] --> app.GetBuildNumbers
+[  96.50s] FAIL app.GetBuildNumbers (0.00s): {"exc_type": "com_error", "str": "(-2147352561, '非选择性的参数。', None, None)", "kind": "com_error", "hresult": "-2147352561 (0x8002000F)", "strerror": "非选择性的参数。", "argerror": "None"}
+[  96.50s] --> app.GetProcessID
+[  96.50s] FAIL app.GetProcessID (0.00s): {"exc_type": "TypeError", "str": "'int' object is not callable", "kind": "exception"}
+[  96.50s] --> app.Visible = True
+[  96.54s] OK   app.Visible = True (0.04s) => True
+[  96.54s] --> CloseAllDocuments(discard existing)
+[  96.59s] OK   CloseAllDocuments(discard existing) (0.04s) => True
+[  96.59s] --> resolve part template
+[  96.60s]    GetUserPreferenceStringValue(8) -> 'C:\\ProgramData\\SolidWorks\\SOLIDWORKS 2024\\templates\\零件.prtdot'
+[  96.60s] OK   resolve part template (0.02s) => 'C:\\ProgramData\\SOLIDWORKS\\SOLIDWORKS 2024\\templates\\gb_part.prtdot'
+[  96.60s]    using template: 'C:\\ProgramData\\SOLIDWORKS\\SOLIDWORKS 2024\\templates\\gb_part.prtdot'
+[  96.60s] --> NewDocument(part template)
+[ 101.92s] FAIL NewDocument(part template) (5.31s): {"exc_type": "TypeError", "str": "'str' object is not callable", "kind": "exception"}
+[ 101.92s] result written: E:\6_harness\car-edc\mech\probe\probe-result.json

@@ -1,0 +1,11 @@
+const out={};
+const EXP='E:/6_harness/car-edc/hw/car-edc-hw-v1/exports/';
+const pcb=(await eda.dmt_Pcb.getAllPcbsInfo())[0];
+const tab=await eda.dmt_EditorControl.openDocument(pcb.uuid);const tabId=tab.tabId||tab;
+await eda.dmt_EditorControl.activateDocument(tabId);await eda.dmt_EditorControl.waitForDocumentReady(tabId,60000);
+const f1=await eda.pcb_ManufactureData.getPdfFile('PCB1_documentation',EPCB_PdfOutputMethod.MULTI_PAGE_PDF,{displayAttributesAsMenu:false,showOutlineOnly:false});
+out.pdf=await eda.sys_FileSystem.saveFileToFileSystem(EXP,f1,'car-edc-hw-v1_pcb_doc.pdf');
+const f2=await eda.pcb_ManufactureData.getGerberFile('PCB1_gerber');
+out.gerber=await eda.sys_FileSystem.saveFileToFileSystem(EXP,f2,'car-edc-hw-v1_gerber.zip');
+out.save=await eda.pcb_Document.save();
+return out;

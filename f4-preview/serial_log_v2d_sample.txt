@@ -1,0 +1,28 @@
+[RACE] demo init spi=24M presc=2 frame_ms=30 auto=1 keymap=DEV
+[RACE] clk hclk=96000000 pclk1=48000000 pclk2=96000000 cr1=0x0344
+[RACE] spitest bytes=4096 us=1560 MBps=2.6 presc=2
+[RACE] spitest bytes=640 us=243 MBps=2.6 presc=2
+[RACE] spitest bytes=528 us=201 MBps=2.6 presc=2
+[RACE] spitest dma bytes=4096 us=1390
+[RACE] spitest bytes=4096 us=3110 MBps=1.3 presc=4
+[RACE] init presc=2 spi_ok=1 ram=1052 batch=1 dma=1 cl15fps=1
+[RACE] state=COUNTDOWN
+[RACE] state=RACE laps=3
+[RACE] cp lap=1 cp=1 t=7100ms total=7100ms
+[RACE] cp lap=1 cp=2 t=14300ms total=14300ms
+[RACE] cp lap=1 cp=3 t=21500ms total=21500ms
+[RACE] lap n=1 time=65200ms best=65200ms total=65200ms
+[RACE] cp lap=2 cp=1 t=72300ms total=72300ms
+[RACE] cp lap=2 cp=2 t=79600ms total=79600ms
+[RACE] cp lap=2 cp=3 t=86900ms total=86900ms
+[RACE] lap n=2 time=64800ms best=64800ms total=130000ms
+[RACE] hit car=0 gap=113 lane=-18 spd=132
+[RACE] wall side=1 spd=121 n=1
+[RACE] offpen t=2120ms spd=88 offn=1
+[RACE] cp lap=3 cp=1 t=194700ms total=194700ms
+[RACE] lap n=3 time=66100ms best=64800ms total=261200ms
+[RACE] finish total=261200ms best=64800ms pos=1 pass=2
+[RACE] state=MENU
+[RACE] fps=29 min=26 draw_us=10600 spi_us=16400 wait_us=9800 bands=18 px=23880 spi_err=0 dma=1 presc=2 spd=146 gear=5 thr=1 brk=0 enc=0 steer=-12 auto=0 col=1 off=0 lap=2 cp=3 state=2
+[RACE] race rt=130000ms lap_ms=64800ms best=64800ms pos=1 pass=2 dist=820m
+[RACE] keymap=DEV thr=PC13 brk=PB0 steer=ENCA/B mode=PA8

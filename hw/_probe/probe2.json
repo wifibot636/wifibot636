@@ -1,0 +1,9 @@
+
+{"ok":false,"error":{"code":"SYNTAX_ERROR","message":"Invalid or unexpected token","cause":{"name":"SyntaxError"}}}
+lceda-pro.exe : SYNTAX_ERROR: Invalid or unexpected token
+所在位置 行:10 字符: 9
++   $r = (& $exe invoke --session $sid --code-file 'E:\6_harness\car-ed ...
++         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (SYNTAX_ERROR: I...nexpected token:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 

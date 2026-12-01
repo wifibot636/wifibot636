@@ -1,0 +1,58 @@
+=== v3.0 FORMAL 按钮逻辑仿真（poll=5ms / frame=40ms）===
+
+--- S1 单击开关机 ---
+[KEY] START click -> engine ON
+[SYS] engine ON
+[DASH] t=1020 spd=0 rpm=800 gear=1 fuel=80 th=0 brk=0 turn=0
+[DASH] t=2020 spd=0 rpm=800 gear=1 fuel=80 th=0 brk=0 turn=0
+[KEY] START click -> engine OFF
+[SYS] engine OFF
+
+--- S2 长按 1s 切皮肤 ---
+[SKIN] RS
+
+--- S3 长按 2s 触发 DFU ---
+[SKIN] RS
+[KEY] START long 2s
+[SYS] DFU: START-2s -> system bootloader @0x1FFF0000
+[SYS] (sim stops: jumped to DFU bootloader)
+
+--- S4 转向灯 ---
+[KEY] START click -> engine ON
+[SYS] engine ON
+[TURN] RIGHT ON
+[DASH] t=1020 spd=0 rpm=800 gear=1 fuel=80 th=0 brk=0 turn=2
+[TURN] LEFT ON
+[DASH] t=2020 spd=0 rpm=800 gear=1 fuel=80 th=0 brk=0 turn=1
+[TURN] LEFT OFF
+[DASH] t=3020 spd=0 rpm=800 gear=1 fuel=80 th=0 brk=0 turn=0
+[TURN] RIGHT ON
+[DASH] t=4020 spd=0 rpm=800 gear=1 fuel=80 th=0 brk=0 turn=2
+[DASH] t=5020 spd=0 rpm=800 gear=1 fuel=80 th=0 brk=0 turn=2
+[DASH] t=6020 spd=0 rpm=800 gear=1 fuel=80 th=0 brk=0 turn=2
+[DASH] t=7020 spd=0 rpm=800 gear=1 fuel=80 th=0 brk=0 turn=2
+[DASH] t=8020 spd=0 rpm=800 gear=1 fuel=80 th=0 brk=0 turn=2
+[TURN] AUTO OFF
+
+--- S5 油门按钮 ---
+[KEY] START click -> engine ON
+[SYS] engine ON
+[THR] DOWN
+[DASH] t=1020 spd=0 rpm=800 gear=1 fuel=80 th=3 brk=0 turn=0
+[DASH] t=2020 spd=0 rpm=800 gear=1 fuel=80 th=83 brk=0 turn=0
+[THR] UP 1040ms th=83%
+[DASH] t=3020 spd=0 rpm=800 gear=1 fuel=80 th=0 brk=0 turn=0
+
+--- S6 刹车按钮 ---
+[KEY] START click -> engine ON
+[SYS] engine ON
+[KEY] BRAKE DOWN
+[DASH] t=1020 spd=0 rpm=800 gear=1 fuel=80 th=0 brk=1 turn=0
+[KEY] BRAKE UP
+[DASH] t=2020 spd=0 rpm=800 gear=1 fuel=80 th=0 brk=0 turn=0
+
+--- S7 MODE 键切皮肤 ---
+[SKIN] RS
+
+--- S8 毛刺 ---
+[DASH] t=1000 spd=0 rpm=800 gear=1 fuel=80 th=0 brk=0 turn=0

@@ -1,0 +1,7 @@
+111|     pg.text(fx(41.0), fy(19.0), "FPC 座候选 A (40,20)  ✔ 13.5+7.3", size=3.2, col=C_HOLE)
+112|     pg.text(fx(31.0), fy(18.2), "候选 B (30,20)  ✘ 25.4>20.09", size=3.2, col=C_HOLE)
+116|     pg.text(fx(12.4), fy(37.4), "窗口 35.6x18.6 R1", size=3.4, col=C_TXT)
+117|     pg.text(fx(12.4), fy(16.9), "面板 36.28x19.39（虚线）", size=3.4, col=C_REF)
+118|     pg.text(fx(12.4), fy(15.9), "AA 32.35x17.39", size=3.2, col=C_HOLE)
+153|     pg.text(X(18.9), Y(28.4), "FPC r0.8 弯折", size=3.2, col=C_GRN)
+193|     pg.text(kx, ky, "屏仓 z 层叠（后→前，mm）", size=5.2, col=C_TXT)

@@ -1,0 +1,769 @@
+﻿{
+  "id": "req_1259",
+  "ok": true,
+  "result": {
+    "passed": false,
+    "summary": {
+      "floatingPins": 35,
+      "componentsWithFloating": 14,
+      "geomNetMismatches": 0,
+      "netMarkerMismatches": 0,
+      "multiNetWires": 0,
+      "wireContacts": 0,
+      "wireCrossings": 0,
+      "wireOverPins": 0,
+      "zeroLengthWires": 0,
+      "danglingWires": 0,
+      "duplicateNetMarkers": 0,
+      "titleblockOverlaps": 2,
+      "outOfSheet": 1,
+      "markerOverlaps": 2,
+      "missingPartitions": 2,
+      "redundantNetMarkers": 0,
+      "foldedNetLabels": 0,
+      "reversedNetFlags": 0,
+      "polarityConventionOutliers": 0,
+      "total": 33
+    },
+    "findings": [
+      {
+        "type": "floating-pin",
+        "level": "warn",
+        "designator": "J1",
+        "primitiveId": "de048f2afa92e3e5",
+        "pins": [
+          "A8",
+          "B8"
+        ],
+        "pinDetails": [
+          {
+            "number": "A8",
+            "name": "SBU1",
+            "x": 80,
+            "y": 440
+          },
+          {
+            "number": "B8",
+            "name": "SBU2",
+            "x": 170,
+            "y": 470
+          }
+        ],
+        "count": 2,
+        "message": "2 个引脚悬空(无导线连接,未打 NC 标识)"
+      },
+      {
+        "type": "floating-pin",
+        "level": "warn",
+        "designator": "U1",
+        "primitiveId": "ff0b8989757620f4",
+        "pins": [
+          "14",
+          "15",
+          "31",
+          "19",
+          "20",
+          "45",
+          "46",
+          "3",
+          "4"
+        ],
+        "pinDetails": [
+          {
+            "number": "14",
+            "name": "PA4",
+            "x": 630,
+            "y": 485
+          },
+          {
+            "number": "15",
+            "name": "PA5",
+            "x": 630,
+            "y": 495
+          },
+          {
+            "number": "31",
+            "name": "PA10",
+            "x": 630,
+            "y": 545
+          },
+          {
+            "number": "19",
+            "name": "PB1",
+            "x": 630,
+            "y": 625
+          },
+          {
+            "number": "20",
+            "name": "PB2",
+            "x": 630,
+            "y": 635
+          },
+          {
+            "number": "45",
+            "name": "PB8",
+            "x": 630,
+            "y": 695
+          },
+          {
+            "number": "46",
+            "name": "PB9",
+            "x": 630,
+            "y": 705
+          },
+          {
+            "number": "3",
+            "name": "PC14/OSC32IN",
+            "x": 450,
+            "y": 625
+          },
+          {
+            "number": "4",
+            "name": "PC15/OSC32OUT",
+            "x": 450,
+            "y": 635
+          }
+        ],
+        "count": 9,
+        "message": "9 个引脚悬空(无导线连接,未打 NC 标识)"
+      },
+      {
+        "type": "floating-pin",
+        "level": "warn",
+        "designator": "U3",
+        "primitiveId": "e4ae2280cd06be7e",
+        "pins": [
+          "4"
+        ],
+        "pinDetails": [
+          {
+            "number": "4",
+            "name": "NC",
+            "x": 370,
+            "y": 730
+          }
+        ],
+        "count": 1,
+        "message": "1 个引脚悬空(无导线连接,未打 NC 标识)"
+      },
+      {
+        "type": "floating-pin",
+        "level": "warn",
+        "designator": "U5",
+        "primitiveId": "281c20ddecab49a7",
+        "pins": [
+          "4"
+        ],
+        "pinDetails": [
+          {
+            "number": "4",
+            "name": "NC",
+            "x": 660,
+            "y": 270
+          }
+        ],
+        "count": 1,
+        "message": "1 个引脚悬空(无导线连接,未打 NC 标识)"
+      },
+      {
+        "type": "floating-pin",
+        "level": "warn",
+        "designator": "SW8",
+        "primitiveId": "ab2cd32356495c85",
+        "pins": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6"
+        ],
+        "pinDetails": [
+          {
+            "number": "1",
+            "name": "EH",
+            "x": 180,
+            "y": 270
+          },
+          {
+            "number": "2",
+            "name": "EH",
+            "x": 180,
+            "y": 280
+          },
+          {
+            "number": "3",
+            "name": "EH",
+            "x": 180,
+            "y": 290
+          },
+          {
+            "number": "4",
+            "name": "EH",
+            "x": 80,
+            "y": 290
+          },
+          {
+            "number": "5",
+            "name": "EH",
+            "x": 80,
+            "y": 280
+          },
+          {
+            "number": "6",
+            "name": "EH",
+            "x": 80,
+            "y": 270
+          }
+        ],
+        "count": 6,
+        "message": "6 个引脚悬空(无导线连接,未打 NC 标识)"
+      },
+      {
+        "type": "floating-pin",
+        "level": "warn",
+        "designator": "U4",
+        "primitiveId": "9782be9da5827c00",
+        "pins": [
+          "5",
+          "6",
+          "12",
+          "13"
+        ],
+        "pinDetails": [
+          {
+            "number": "5",
+            "name": "N.C.",
+            "x": 45,
+            "y": 95
+          },
+          {
+            "number": "6",
+            "name": "N.C.",
+            "x": 45,
+            "y": 85
+          },
+          {
+            "number": "12",
+            "name": "N.C.",
+            "x": 175,
+            "y": 95
+          },
+          {
+            "number": "13",
+            "name": "N.C.",
+            "x": 175,
+            "y": 105
+          }
+        ],
+        "count": 4,
+        "message": "4 个引脚悬空(无导线连接,未打 NC 标识)"
+      },
+      {
+        "type": "floating-pin",
+        "level": "warn",
+        "designator": "SW9",
+        "primitiveId": "7fe473c883c38c9a",
+        "pins": [
+          "3"
+        ],
+        "pinDetails": [
+          {
+            "number": "3",
+            "name": "3",
+            "x": 295,
+            "y": 55
+          }
+        ],
+        "count": 1,
+        "message": "1 个引脚悬空(无导线连接,未打 NC 标识)"
+      },
+      {
+        "type": "floating-pin",
+        "level": "warn",
+        "designator": "SW10",
+        "primitiveId": "d9602a77f1f7f117",
+        "pins": [
+          "3"
+        ],
+        "pinDetails": [
+          {
+            "number": "3",
+            "name": "3",
+            "x": 1005,
+            "y": 205
+          }
+        ],
+        "count": 1,
+        "message": "1 个引脚悬空(无导线连接,未打 NC 标识)"
+      },
+      {
+        "type": "floating-pin",
+        "level": "warn",
+        "designator": "SW1",
+        "primitiveId": "4acc9684c21796ce",
+        "pins": [
+          "3"
+        ],
+        "pinDetails": [
+          {
+            "number": "3",
+            "name": "3",
+            "x": 265,
+            "y": 175.5
+          }
+        ],
+        "count": 1,
+        "message": "1 个引脚悬空(无导线连接,未打 NC 标识)"
+      },
+      {
+        "type": "floating-pin",
+        "level": "warn",
+        "designator": "U6",
+        "primitiveId": "43260cd71b9c180f",
+        "pins": [
+          "4"
+        ],
+        "pinDetails": [
+          {
+            "number": "4",
+            "name": "NC",
+            "x": 1145,
+            "y": 235
+          }
+        ],
+        "count": 1,
+        "message": "1 个引脚悬空(无导线连接,未打 NC 标识)"
+      },
+      {
+        "type": "floating-pin",
+        "level": "warn",
+        "designator": "SW6",
+        "primitiveId": "0ce4d76aa4975d2a",
+        "pins": [
+          "2",
+          "4"
+        ],
+        "pinDetails": [
+          {
+            "number": "2",
+            "name": "B",
+            "x": 1105,
+            "y": 305
+          },
+          {
+            "number": "4",
+            "name": "D",
+            "x": 1105,
+            "y": 275
+          }
+        ],
+        "count": 2,
+        "message": "2 个引脚悬空(无导线连接,未打 NC 标识)"
+      },
+      {
+        "type": "floating-pin",
+        "level": "warn",
+        "designator": "SW7",
+        "primitiveId": "16f9673f7c01369c",
+        "pins": [
+          "2",
+          "4"
+        ],
+        "pinDetails": [
+          {
+            "number": "2",
+            "name": "B",
+            "x": 965,
+            "y": 315
+          },
+          {
+            "number": "4",
+            "name": "D",
+            "x": 965,
+            "y": 285
+          }
+        ],
+        "count": 2,
+        "message": "2 个引脚悬空(无导线连接,未打 NC 标识)"
+      },
+      {
+        "type": "floating-pin",
+        "level": "warn",
+        "designator": "J2",
+        "primitiveId": "6e057d5e978d6815",
+        "pins": [
+          "3",
+          "4"
+        ],
+        "pinDetails": [
+          {
+            "number": "3",
+            "name": "3",
+            "x": 730,
+            "y": 245
+          },
+          {
+            "number": "4",
+            "name": "4",
+            "x": 730,
+            "y": 195
+          }
+        ],
+        "count": 2,
+        "message": "2 个引脚悬空(无导线连接,未打 NC 标识)"
+      },
+      {
+        "type": "floating-pin",
+        "level": "warn",
+        "designator": "J4",
+        "primitiveId": "878a6b4e11695880",
+        "pins": [
+          "3",
+          "4"
+        ],
+        "pinDetails": [
+          {
+            "number": "3",
+            "name": "3",
+            "x": 730,
+            "y": 335
+          },
+          {
+            "number": "4",
+            "name": "4",
+            "x": 730,
+            "y": 285
+          }
+        ],
+        "count": 2,
+        "message": "2 个引脚悬空(无导线连接,未打 NC 标识)"
+      },
+      {
+        "type": "marker-overlap",
+        "level": "warn",
+        "primitiveId": "3a50847f4780152f",
+        "markerNet": "3V3",
+        "message": "3V3(netflag) 与 SW8(part) 视觉重叠 6.00×11.00 — `sch destagger` 可自动搬(默认只算不动),或换方向/offset",
+        "componentType": "netflag",
+        "primitiveIds": [
+          "3a50847f4780152f",
+          "ab2cd32356495c85"
+        ],
+        "bbox": {
+          "minX": 99.5,
+          "minY": 279.5,
+          "maxX": 105.5,
+          "maxY": 290.5
+        },
+        "other": {
+          "primitiveId": "ab2cd32356495c85",
+          "componentType": "part",
+          "designator": "SW8",
+          "bbox": {
+            "minX": 99.5,
+            "minY": 249.5,
+            "maxX": 160.5,
+            "maxY": 300.5
+          }
+        },
+        "overlapX": 6,
+        "overlapY": 11
+      },
+      {
+        "type": "marker-overlap",
+        "level": "warn",
+        "primitiveId": "718be4edf6137bc7",
+        "markerNet": "3V3",
+        "message": "3V3(netflag) 与 SW8(part) 视觉重叠 6.00×6.00 — `sch destagger` 可自动搬(默认只算不动),或换方向/offset",
+        "componentType": "netflag",
+        "primitiveIds": [
+          "718be4edf6137bc7",
+          "ab2cd32356495c85"
+        ],
+        "bbox": {
+          "minX": 99.5,
+          "minY": 244.5,
+          "maxX": 105.5,
+          "maxY": 255.5
+        },
+        "other": {
+          "primitiveId": "ab2cd32356495c85",
+          "componentType": "part",
+          "designator": "SW8",
+          "bbox": {
+            "minX": 99.5,
+            "minY": 249.5,
+            "maxX": 160.5,
+            "maxY": 300.5
+          }
+        },
+        "overlapX": 6,
+        "overlapY": 6
+      },
+      {
+        "type": "titleblock-overlap",
+        "level": "warn",
+        "wirePrimitiveId": "e7878af9352caa21",
+        "message": "导线 e7878af9352caa21 穿过标题栏 keep-out（线段 (975,189)→(975,205)）— 改走线或挪开所连器件",
+        "at": {
+          "x": 975,
+          "y": 189
+        },
+        "keepout": {
+          "minX": 468,
+          "minY": 0,
+          "maxX": 1170,
+          "maxY": 198
+        }
+      },
+      {
+        "type": "titleblock-overlap",
+        "level": "warn",
+        "wirePrimitiveId": "55cbbe675af65f9c",
+        "message": "导线 55cbbe675af65f9c 穿过标题栏 keep-out（线段 (945,189)→(945,205)）— 改走线或挪开所连器件",
+        "at": {
+          "x": 945,
+          "y": 189
+        },
+        "keepout": {
+          "minX": 468,
+          "minY": 0,
+          "maxX": 1170,
+          "maxY": 198
+        }
+      },
+      {
+        "type": "out-of-sheet",
+        "level": "error",
+        "wirePrimitiveId": "3df0834bd3b2eaba",
+        "message": "导线 3df0834bd3b2eaba 的线段 (1161,255)→(1145,255) 超出图纸可用区 — 连同它挂的标签移回图内",
+        "at": {
+          "x": 1161,
+          "y": 255
+        }
+      },
+      {
+        "type": "text-overlap",
+        "level": "warn",
+        "primitiveId": "397da6a4c4268b38",
+        "message": "text 397da6a4c4268b38 overlaps text 6c766fb202f4eb09 by 50.56×8.00 raw (marker text bands are estimated)",
+        "primitiveIds": [
+          "397da6a4c4268b38",
+          "6c766fb202f4eb09"
+        ],
+        "bbox": {
+          "minX": 54,
+          "minY": 778,
+          "maxX": 155.896484375,
+          "maxY": 786
+        }
+      },
+      {
+        "type": "designator-overlap",
+        "level": "warn",
+        "designator": "D3",
+        "primitiveId": "a6996f3eaf1d116a",
+        "message": "Designator overlaps body/marker/title/another designator; non-designator properties excluded",
+        "primitiveIds": [
+          "a6996f3eaf1d116a",
+          "d3b6115e45076fef"
+        ],
+        "bbox": {
+          "minX": 220,
+          "minY": 365,
+          "maxX": 228.9482421875,
+          "maxY": 373
+        },
+        "overlapX": 8.9482421875,
+        "overlapY": 5
+      },
+      {
+        "type": "designator-overlap",
+        "level": "warn",
+        "designator": "D1",
+        "primitiveId": "b7f36f8d2868e636",
+        "message": "Designator overlaps body/marker/title/another designator; non-designator properties excluded",
+        "primitiveIds": [
+          "b7f36f8d2868e636",
+          "521adff5cbadf6ce"
+        ],
+        "bbox": {
+          "minX": 380,
+          "minY": 335,
+          "maxX": 388.9482421875,
+          "maxY": 343
+        },
+        "overlapX": 8.9482421875,
+        "overlapY": 5
+      },
+      {
+        "type": "designator-overlap",
+        "level": "warn",
+        "designator": "SW8",
+        "primitiveId": "bbdd1746b17ab9ee",
+        "message": "Designator overlaps body/marker/title/another designator; non-designator properties excluded",
+        "primitiveIds": [
+          "bbdd1746b17ab9ee",
+          "ab2cd32356495c85"
+        ],
+        "bbox": {
+          "minX": 100,
+          "minY": 290,
+          "maxX": 115.1689453125,
+          "maxY": 298
+        },
+        "overlapX": 15.1689453125,
+        "overlapY": 8
+      },
+      {
+        "type": "designator-overlap",
+        "level": "warn",
+        "designator": "SW8",
+        "primitiveId": "bbdd1746b17ab9ee",
+        "message": "Designator overlaps body/marker/title/another designator; non-designator properties excluded",
+        "primitiveIds": [
+          "bbdd1746b17ab9ee",
+          "3a50847f4780152f"
+        ],
+        "bbox": {
+          "minX": 100,
+          "minY": 290,
+          "maxX": 115.1689453125,
+          "maxY": 298
+        },
+        "overlapX": 5.5,
+        "overlapY": 7
+      },
+      {
+        "type": "designator-overlap",
+        "level": "warn",
+        "designator": "SW1",
+        "primitiveId": "c717927c750b40b1",
+        "message": "Designator overlaps body/marker/title/another designator; non-designator properties excluded",
+        "primitiveIds": [
+          "c717927c750b40b1",
+          "7fe473c883c38c9a"
+        ],
+        "bbox": {
+          "minX": 215,
+          "minY": 125,
+          "maxX": 230.1689453125,
+          "maxY": 133
+        },
+        "overlapX": 15.1689453125,
+        "overlapY": 0.5
+      },
+      {
+        "type": "designator-overlap",
+        "level": "warn",
+        "designator": "SW1",
+        "primitiveId": "c717927c750b40b1",
+        "message": "Designator overlaps body/marker/title/another designator; non-designator properties excluded",
+        "primitiveIds": [
+          "c717927c750b40b1",
+          "4acc9684c21796ce"
+        ],
+        "bbox": {
+          "minX": 215,
+          "minY": 125,
+          "maxX": 230.1689453125,
+          "maxY": 133
+        },
+        "overlapX": 15.1689453125,
+        "overlapY": 8
+      },
+      {
+        "type": "designator-overlap",
+        "level": "warn",
+        "designator": "D2",
+        "primitiveId": "c8eefdfdb2400ed2",
+        "message": "Designator overlaps body/marker/title/another designator; non-designator properties excluded",
+        "primitiveIds": [
+          "c8eefdfdb2400ed2",
+          "1c83327f0bdb9799"
+        ],
+        "bbox": {
+          "minX": 460,
+          "minY": 335,
+          "maxX": 468.9482421875,
+          "maxY": 343
+        },
+        "overlapX": 8.9482421875,
+        "overlapY": 5
+      },
+      {
+        "type": "designator-overlap",
+        "level": "warn",
+        "designator": "U1",
+        "primitiveId": "e8a4f768051d657e",
+        "message": "Designator overlaps body/marker/title/another designator; non-designator properties excluded",
+        "primitiveIds": [
+          "e8a4f768051d657e",
+          "ff0b8989757620f4"
+        ],
+        "bbox": {
+          "minX": 470,
+          "minY": 760,
+          "maxX": 478.9482421875,
+          "maxY": 768
+        },
+        "overlapX": 8.9482421875,
+        "overlapY": 8
+      },
+      {
+        "type": "designator-wire-overlap",
+        "level": "warn",
+        "designator": "SW10",
+        "primitiveId": "e964176225e16124",
+        "wirePrimitiveId": "0db2b091ca782b55",
+        "message": "wire crosses Designator text bbox",
+        "bbox": {
+          "minX": 1030,
+          "minY": 235,
+          "maxX": 1049.06201171875,
+          "maxY": 243
+        }
+      },
+      {
+        "type": "designator-overlap",
+        "level": "warn",
+        "designator": "D4",
+        "primitiveId": "f1c1699e08a8ceff",
+        "message": "Designator overlaps body/marker/title/another designator; non-designator properties excluded",
+        "primitiveIds": [
+          "f1c1699e08a8ceff",
+          "32c57bd7eaadb22a"
+        ],
+        "bbox": {
+          "minX": 540,
+          "minY": 375,
+          "maxX": 548.9482421875,
+          "maxY": 383
+        },
+        "overlapX": 8.9482421875,
+        "overlapY": 5
+      },
+      {
+        "type": "missing-partition",
+        "level": "warn",
+        "count": 84,
+        "message": "84 个器件的页已分成 1 个功能模块(虚拟组/认领)但一个分区框都没画 — 铁律#15:`sch zone-draw --mode partition`;被拒(partitionOverlap / titleBlockHits)就先跑 `sch zone-plan` 看逐条 ✗ —— 它点名是哪两个区顶住、还差多少,并给出一条 `sch zone move --zone \u003c区\u003e --dx/--dy \u003c量\u003e` 的最小挪动;挪完再画,整页重排 `sch zone-arrange --apply` 或拆页是最后一档"
+      },
+      {
+        "type": "peripheral-not-direct",
+        "level": "warn",
+        "designator": "U6",
+        "message": "模块 tidy-titleblock-out(核心 U6,外围 C1,C2,C3,C4)没有全部用实际导线接到核心: drawing wire must be nonzero, orthogonal and on the 5-unit grid — 同名标签不算直连;按 auto-layout-sop §2 走 `sch lib-layout` → `sch compose --preserve-instances` 重建"
+      },
+      {
+        "type": "hidden-titleblock",
+        "level": "warn",
+        "count": 2,
+        "message": "图签必填值被隐藏:Name(图纸标题)、Description(图纸说明) — 不能通过隐藏规避文字越界。保持内容并恢复 showValue:true；越界文字用 sch attribute-move（ownerType:sheet，完整原状态，x/y-only）移回纸内，再保存重载回读"
+      }
+    ]
+  },
+  "type": "response",
+  "version": "v1"
+}

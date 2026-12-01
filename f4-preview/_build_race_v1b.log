@@ -1,0 +1,30 @@
+﻿=== RACE build (RACE=on) 2026-11-26 16:06:57 ===
+make: Entering directory 'E:/6_harness/car-edc/f4_vcp_dash/build-gcc'
+
+--- f4_vcp_dash build OK --------------------------------------
+   text	   data	    bss	    dec	    hex	filename
+  48256	    544	  18904	  67704	  10878	build_race/f4_vcp_dash_race_f411.elf
+  board: val (-DBOARD_SELECT=1)
+  audio: off ()
+  engine: off
+  race  : on (-DRACE_DEMO)
+  elf : build_race/f4_vcp_dash_race_f411.elf
+  bin : build_race/f4_vcp_dash_race_f411.bin
+  hex : build_race/f4_vcp_dash_race_f411.hex
+---------------------------------------------------------------
+make: Leaving directory 'E:/6_harness/car-edc/f4_vcp_dash/build-gcc'
+=== default build (race off) ===
+make: Entering directory 'E:/6_harness/car-edc/f4_vcp_dash/build-gcc'
+
+--- f4_vcp_dash build OK --------------------------------------
+   text	   data	    bss	    dec	    hex	filename
+  62484	    572	  80300	 143356	  22ffc	build/f4_vcp_dash.elf
+  board: val (-DBOARD_SELECT=1)
+  audio: off ()
+  engine: off
+  race  : off ()
+  elf : build/f4_vcp_dash.elf
+  bin : build/f4_vcp_dash.bin
+  hex : build/f4_vcp_dash.hex
+---------------------------------------------------------------
+make: Leaving directory 'E:/6_harness/car-edc/f4_vcp_dash/build-gcc'

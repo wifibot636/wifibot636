@@ -1,0 +1,15 @@
+[RACE] demo init spi=race24M presc=2 frame_ms=30 auto=1
+[RACE] state=COUNTDOWN
+[RACE] state=RACE laps=3
+[RACE] cp lap=1 cp=1 t=7400ms total=7400ms
+[RACE] cp lap=2 cp=1 t=8400ms total=8400ms
+[RACE] cp lap=3 cp=1 t=9400ms total=9400ms
+[RACE] cp lap=1 cp=2 t=14800ms total=14800ms
+[RACE] cp lap=1 cp=3 t=22300ms total=22300ms
+[RACE] lap n=1 time=67400ms best=67400ms total=67400ms
+[RACE] cp lap=2 cp=1 t=74100ms total=74100ms
+[RACE] lap n=2 time=66200ms best=66200ms total=133600ms
+[RACE] lap n=3 time=67900ms best=66200ms total=201500ms
+[RACE] finish total=201500ms best=66200ms pos=2 pass=1
+[RACE] fps=31 min=28 draw_us=7100 spi_us=14900 wait_us=9600 bands=20 px=24150 spi_err=0 dma=1 presc=2 spd=147 gear=5 thr=1 brk=0 enc=0 steer=12 auto=0 col=1 off=0 lap=1 cp=2 state=2
+[RACE] race rt=133600ms lap_ms=66200ms best=66200ms pos=2 pass=1 dist=820m

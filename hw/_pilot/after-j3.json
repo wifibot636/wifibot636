@@ -1,0 +1,4502 @@
+﻿{
+  "schemaVersion": "1.4",
+  "projectId": "82f2818c0a64b1cbb33cb08302e2befccdc23e59e11174a5c2664ceea4b2e7c8",
+  "documentId": "260d00fb47e8bb63",
+  "components": [
+    {
+      "id": "cmp-C10",
+      "uniqueId": "gge1158",
+      "ref": "C10",
+      "device": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "deviceUuid": "87bb635d0b2f489a9f60e7cd225beb3c",
+        "name": "={Value}"
+      },
+      "footprint": "8c7d92822026acd7",
+      "footprintRef": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "name": "C0402",
+        "uuid": "8c7d92822026acd7"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "1",
+          "x": 855,
+          "y": 383.5
+        },
+        {
+          "number": "2",
+          "name": "2",
+          "x": 895,
+          "y": 383.5
+        }
+      ],
+      "placement": {
+        "x": 875,
+        "y": 383.5,
+        "bbox": {
+          "minX": 864.5,
+          "minY": 375,
+          "maxX": 885.5,
+          "maxY": 392
+        }
+      }
+    },
+    {
+      "id": "cmp-C11",
+      "uniqueId": "gge1159",
+      "ref": "C11",
+      "device": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "deviceUuid": "87bb635d0b2f489a9f60e7cd225beb3c",
+        "name": "={Value}"
+      },
+      "footprint": "8c7d92822026acd7",
+      "footprintRef": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "name": "C0402",
+        "uuid": "8c7d92822026acd7"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "1",
+          "x": 215,
+          "y": 413.5
+        },
+        {
+          "number": "2",
+          "name": "2",
+          "x": 255,
+          "y": 413.5
+        }
+      ],
+      "placement": {
+        "x": 235,
+        "y": 413.5,
+        "bbox": {
+          "minX": 224.5,
+          "minY": 405,
+          "maxX": 245.5,
+          "maxY": 422
+        }
+      }
+    },
+    {
+      "id": "cmp-C12",
+      "uniqueId": "gge1160",
+      "ref": "C12",
+      "device": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "deviceUuid": "87bb635d0b2f489a9f60e7cd225beb3c",
+        "name": "={Value}"
+      },
+      "footprint": "8c7d92822026acd7",
+      "footprintRef": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "name": "C0402",
+        "uuid": "8c7d92822026acd7"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "1",
+          "x": 775,
+          "y": 413.5
+        },
+        {
+          "number": "2",
+          "name": "2",
+          "x": 815,
+          "y": 413.5
+        }
+      ],
+      "placement": {
+        "x": 795,
+        "y": 413.5,
+        "bbox": {
+          "minX": 784.5,
+          "minY": 405,
+          "maxX": 805.5,
+          "maxY": 422
+        }
+      }
+    },
+    {
+      "id": "cmp-C15",
+      "uniqueId": "gge1163",
+      "ref": "C15",
+      "device": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "deviceUuid": "48a39ce90249483c827f26bdb04e2d56",
+        "name": "={Value}"
+      },
+      "footprint": "8c7d92822026acd7",
+      "footprintRef": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "name": "C0402",
+        "uuid": "8c7d92822026acd7"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "1",
+          "x": 855,
+          "y": 443.5
+        },
+        {
+          "number": "2",
+          "name": "2",
+          "x": 895,
+          "y": 443.5
+        }
+      ],
+      "placement": {
+        "x": 875,
+        "y": 443.5,
+        "bbox": {
+          "minX": 864.5,
+          "minY": 435,
+          "maxX": 885.5,
+          "maxY": 452
+        }
+      }
+    },
+    {
+      "id": "cmp-C16",
+      "uniqueId": "gge1164",
+      "ref": "C16",
+      "device": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "deviceUuid": "48a39ce90249483c827f26bdb04e2d56",
+        "name": "={Value}"
+      },
+      "footprint": "8c7d92822026acd7",
+      "footprintRef": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "name": "C0402",
+        "uuid": "8c7d92822026acd7"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "1",
+          "x": 215,
+          "y": 473.5
+        },
+        {
+          "number": "2",
+          "name": "2",
+          "x": 255,
+          "y": 473.5
+        }
+      ],
+      "placement": {
+        "x": 235,
+        "y": 473.5,
+        "bbox": {
+          "minX": 224.5,
+          "minY": 465,
+          "maxX": 245.5,
+          "maxY": 482
+        }
+      }
+    },
+    {
+      "id": "cmp-C23",
+      "uniqueId": "gge1171",
+      "ref": "C23",
+      "device": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "deviceUuid": "87bb635d0b2f489a9f60e7cd225beb3c",
+        "name": "={Value}"
+      },
+      "footprint": "8c7d92822026acd7",
+      "footprintRef": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "name": "C0402",
+        "uuid": "8c7d92822026acd7"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "1",
+          "x": 45,
+          "y": 563.5
+        },
+        {
+          "number": "2",
+          "name": "2",
+          "x": 85,
+          "y": 563.5
+        }
+      ],
+      "placement": {
+        "x": 65,
+        "y": 563.5,
+        "bbox": {
+          "minX": 54.5,
+          "minY": 555,
+          "maxX": 75.5,
+          "maxY": 572
+        }
+      }
+    },
+    {
+      "id": "cmp-C24",
+      "uniqueId": "gge1172",
+      "ref": "C24",
+      "device": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "deviceUuid": "87bb635d0b2f489a9f60e7cd225beb3c",
+        "name": "={Value}"
+      },
+      "footprint": "8c7d92822026acd7",
+      "footprintRef": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "name": "C0402",
+        "uuid": "8c7d92822026acd7"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "1",
+          "x": 125,
+          "y": 563.5
+        },
+        {
+          "number": "2",
+          "name": "2",
+          "x": 165,
+          "y": 563.5
+        }
+      ],
+      "placement": {
+        "x": 145,
+        "y": 563.5,
+        "bbox": {
+          "minX": 134.5,
+          "minY": 555,
+          "maxX": 155.5,
+          "maxY": 572
+        }
+      }
+    },
+    {
+      "id": "cmp-C25",
+      "uniqueId": "gge1173",
+      "ref": "C25",
+      "device": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "deviceUuid": "87bb635d0b2f489a9f60e7cd225beb3c",
+        "name": "={Value}"
+      },
+      "footprint": "8c7d92822026acd7",
+      "footprintRef": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "name": "C0402",
+        "uuid": "8c7d92822026acd7"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "1",
+          "x": 295,
+          "y": 563.5
+        },
+        {
+          "number": "2",
+          "name": "2",
+          "x": 335,
+          "y": 563.5
+        }
+      ],
+      "placement": {
+        "x": 315,
+        "y": 563.5,
+        "bbox": {
+          "minX": 304.5,
+          "minY": 555,
+          "maxX": 325.5,
+          "maxY": 572
+        }
+      }
+    },
+    {
+      "id": "cmp-C27",
+      "uniqueId": "gge1175",
+      "ref": "C27",
+      "device": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "deviceUuid": "87bb635d0b2f489a9f60e7cd225beb3c",
+        "name": "={Value}"
+      },
+      "footprint": "8c7d92822026acd7",
+      "footprintRef": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "name": "C0402",
+        "uuid": "8c7d92822026acd7"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "1",
+          "x": 835,
+          "y": 563.5
+        },
+        {
+          "number": "2",
+          "name": "2",
+          "x": 875,
+          "y": 563.5
+        }
+      ],
+      "placement": {
+        "x": 855,
+        "y": 563.5,
+        "bbox": {
+          "minX": 844.5,
+          "minY": 555,
+          "maxX": 865.5,
+          "maxY": 572
+        }
+      }
+    },
+    {
+      "id": "cmp-C31",
+      "uniqueId": "gge1134",
+      "ref": "C31",
+      "device": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "deviceUuid": "87bb635d0b2f489a9f60e7cd225beb3c",
+        "name": "={Value}"
+      },
+      "footprint": "8c7d92822026acd7",
+      "footprintRef": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "name": "C0402",
+        "uuid": "8c7d92822026acd7"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "1",
+          "x": 1000,
+          "y": 428.5
+        },
+        {
+          "number": "2",
+          "name": "2",
+          "x": 1040,
+          "y": 428.5
+        }
+      ],
+      "placement": {
+        "x": 1020,
+        "y": 428.5,
+        "bbox": {
+          "minX": 1009.5,
+          "minY": 420,
+          "maxX": 1030.5,
+          "maxY": 437
+        }
+      }
+    },
+    {
+      "id": "cmp-C4",
+      "uniqueId": "gge1152",
+      "ref": "C4",
+      "device": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "deviceUuid": "80646d555bcf4558bdde69f7f0e5dc8d",
+        "name": "={Value}"
+      },
+      "footprint": "2f7e57f178b7e81f",
+      "footprintRef": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "name": "C0603",
+        "uuid": "2f7e57f178b7e81f"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "1",
+          "x": 775,
+          "y": 235
+        },
+        {
+          "number": "2",
+          "name": "2",
+          "x": 815,
+          "y": 235
+        }
+      ],
+      "placement": {
+        "x": 795,
+        "y": 235,
+        "bbox": {
+          "minX": 784.5,
+          "minY": 226.5,
+          "maxX": 805.5,
+          "maxY": 243.5
+        }
+      }
+    },
+    {
+      "id": "cmp-C5",
+      "uniqueId": "gge1153",
+      "ref": "C5",
+      "device": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "deviceUuid": "992c7b7e1330424dbc2a0bbf52aedab3",
+        "name": "={Value}"
+      },
+      "footprint": "8c7d92822026acd7",
+      "footprintRef": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "name": "C0402",
+        "uuid": "8c7d92822026acd7"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "1",
+          "x": 45,
+          "y": 343.5
+        },
+        {
+          "number": "2",
+          "name": "2",
+          "x": 85,
+          "y": 343.5
+        }
+      ],
+      "placement": {
+        "x": 65,
+        "y": 343.5,
+        "bbox": {
+          "minX": 54.5,
+          "minY": 335,
+          "maxX": 75.5,
+          "maxY": 352
+        }
+      }
+    },
+    {
+      "id": "cmp-C7",
+      "uniqueId": "gge1155",
+      "ref": "C7",
+      "device": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "deviceUuid": "87bb635d0b2f489a9f60e7cd225beb3c",
+        "name": "={Value}"
+      },
+      "footprint": "8c7d92822026acd7",
+      "footprintRef": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "name": "C0402",
+        "uuid": "8c7d92822026acd7"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "1",
+          "x": 775,
+          "y": 353.5
+        },
+        {
+          "number": "2",
+          "name": "2",
+          "x": 815,
+          "y": 353.5
+        }
+      ],
+      "placement": {
+        "x": 795,
+        "y": 353.5,
+        "bbox": {
+          "minX": 784.5,
+          "minY": 345,
+          "maxX": 805.5,
+          "maxY": 362
+        }
+      }
+    },
+    {
+      "id": "cmp-C8",
+      "uniqueId": "gge1156",
+      "ref": "C8",
+      "device": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "deviceUuid": "9d6a8d9b94504b8e8615128aa8b87628",
+        "name": "={Value}"
+      },
+      "footprint": "2f7e57f178b7e81f",
+      "footprintRef": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "name": "C0603",
+        "uuid": "2f7e57f178b7e81f"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "1",
+          "x": 295,
+          "y": 383.5
+        },
+        {
+          "number": "2",
+          "name": "2",
+          "x": 335,
+          "y": 383.5
+        }
+      ],
+      "placement": {
+        "x": 315,
+        "y": 383.5,
+        "bbox": {
+          "minX": 304.5,
+          "minY": 375,
+          "maxX": 325.5,
+          "maxY": 392
+        }
+      }
+    },
+    {
+      "id": "cmp-C9",
+      "uniqueId": "gge1157",
+      "ref": "C9",
+      "device": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "deviceUuid": "87bb635d0b2f489a9f60e7cd225beb3c",
+        "name": "={Value}"
+      },
+      "footprint": "8c7d92822026acd7",
+      "footprintRef": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "name": "C0402",
+        "uuid": "8c7d92822026acd7"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "1",
+          "x": 695,
+          "y": 383.5
+        },
+        {
+          "number": "2",
+          "name": "2",
+          "x": 735,
+          "y": 383.5
+        }
+      ],
+      "placement": {
+        "x": 715,
+        "y": 383.5,
+        "bbox": {
+          "minX": 704.5,
+          "minY": 375,
+          "maxX": 725.5,
+          "maxY": 392
+        }
+      }
+    },
+    {
+      "id": "cmp-D1",
+      "uniqueId": "gge1145",
+      "ref": "D1",
+      "device": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "deviceUuid": "044668f4d8a64015bfbf32f95a0f5c4c",
+        "name": "={Manufacturer Part}"
+      },
+      "footprint": "09e983ca398b02c4",
+      "footprintRef": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "name": "LED-SMD_L1.6-W0.8-R-RD",
+        "uuid": "09e983ca398b02c4"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "A",
+          "x": 415,
+          "y": 322.5
+        },
+        {
+          "number": "2",
+          "name": "K",
+          "x": 375,
+          "y": 322.5
+        }
+      ],
+      "placement": {
+        "x": 395,
+        "y": 322.5,
+        "bbox": {
+          "minX": 379.5,
+          "minY": 314,
+          "maxX": 400.5,
+          "maxY": 340
+        }
+      }
+    },
+    {
+      "id": "cmp-D2",
+      "uniqueId": "gge1146",
+      "ref": "D2",
+      "device": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "deviceUuid": "9934e6f2be03427c81d2f7ee362750fc",
+        "name": "={Manufacturer Part}"
+      },
+      "footprint": "0f732332ac6da2ef",
+      "footprintRef": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "name": "LED0805-R-RD",
+        "uuid": "0f732332ac6da2ef"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "A",
+          "x": 495,
+          "y": 322.5
+        },
+        {
+          "number": "2",
+          "name": "K",
+          "x": 455,
+          "y": 322.5
+        }
+      ],
+      "placement": {
+        "x": 475,
+        "y": 322.5,
+        "bbox": {
+          "minX": 458.5,
+          "minY": 314,
+          "maxX": 480.5,
+          "maxY": 340
+        }
+      }
+    },
+    {
+      "id": "cmp-D3",
+      "uniqueId": "gge1147",
+      "ref": "D3",
+      "device": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "deviceUuid": "044668f4d8a64015bfbf32f95a0f5c4c",
+        "name": "={Manufacturer Part}"
+      },
+      "footprint": "09e983ca398b02c4",
+      "footprintRef": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "name": "LED-SMD_L1.6-W0.8-R-RD",
+        "uuid": "09e983ca398b02c4"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "A",
+          "x": 255,
+          "y": 352.5
+        },
+        {
+          "number": "2",
+          "name": "K",
+          "x": 215,
+          "y": 352.5
+        }
+      ],
+      "placement": {
+        "x": 235,
+        "y": 352.5,
+        "bbox": {
+          "minX": 219.5,
+          "minY": 344,
+          "maxX": 240.5,
+          "maxY": 370
+        }
+      }
+    },
+    {
+      "id": "cmp-D4",
+      "uniqueId": "gge1148",
+      "ref": "D4",
+      "device": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "deviceUuid": "9934e6f2be03427c81d2f7ee362750fc",
+        "name": "={Manufacturer Part}"
+      },
+      "footprint": "0f732332ac6da2ef",
+      "footprintRef": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "name": "LED0805-R-RD",
+        "uuid": "0f732332ac6da2ef"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "A",
+          "x": 575,
+          "y": 362.5
+        },
+        {
+          "number": "2",
+          "name": "K",
+          "x": 535,
+          "y": 362.5
+        }
+      ],
+      "placement": {
+        "x": 555,
+        "y": 362.5,
+        "bbox": {
+          "minX": 538.5,
+          "minY": 354,
+          "maxX": 560.5,
+          "maxY": 380
+        }
+      }
+    },
+    {
+      "id": "cmp-D5",
+      "uniqueId": "gge1149",
+      "ref": "D5",
+      "device": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "deviceUuid": "bb954269ed48425a82dde2a9962b1cff",
+        "name": "={Manufacturer Part}"
+      },
+      "footprint": "3f3336555590dbdb",
+      "footprintRef": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "name": "LED0603-RD",
+        "uuid": "3f3336555590dbdb"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "K",
+          "x": 615,
+          "y": 352.5
+        },
+        {
+          "number": "2",
+          "name": "A",
+          "x": 655,
+          "y": 352.5
+        }
+      ],
+      "placement": {
+        "x": 635,
+        "y": 357.5,
+        "bbox": {
+          "minX": 619.5,
+          "minY": 344,
+          "maxX": 640.5,
+          "maxY": 370
+        }
+      }
+    },
+    {
+      "id": "cmp-FPC1",
+      "uniqueId": "gge1122",
+      "ref": "FPC1",
+      "device": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "deviceUuid": "a7acd30424514ffc854f1edeaf166fc1",
+        "name": "={Manufacturer Part}"
+      },
+      "footprint": "0513c6fd52991000",
+      "footprintRef": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "name": "FPC-SMD_8P-P0.50_HC-FPC-0.5-8P-FH20",
+        "uuid": "0513c6fd52991000"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "1",
+          "x": 1060,
+          "y": 580
+        },
+        {
+          "number": "10",
+          "name": "10",
+          "x": 1085,
+          "y": 600
+        },
+        {
+          "number": "2",
+          "name": "2",
+          "x": 1060,
+          "y": 570
+        },
+        {
+          "number": "3",
+          "name": "3",
+          "x": 1060,
+          "y": 560
+        },
+        {
+          "number": "4",
+          "name": "4",
+          "x": 1060,
+          "y": 550
+        },
+        {
+          "number": "5",
+          "name": "5",
+          "x": 1060,
+          "y": 540
+        },
+        {
+          "number": "6",
+          "name": "6",
+          "x": 1060,
+          "y": 530
+        },
+        {
+          "number": "7",
+          "name": "7",
+          "x": 1060,
+          "y": 520
+        },
+        {
+          "number": "8",
+          "name": "8",
+          "x": 1060,
+          "y": 510
+        },
+        {
+          "number": "9",
+          "name": "9",
+          "x": 1085,
+          "y": 490
+        }
+      ],
+      "placement": {
+        "x": 1080,
+        "y": 545,
+        "bbox": {
+          "minX": 1069.5,
+          "minY": 499.5,
+          "maxX": 1090.5,
+          "maxY": 590.5
+        }
+      }
+    },
+    {
+      "id": "cmp-J1",
+      "uniqueId": "gge1121",
+      "ref": "J1",
+      "device": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "deviceUuid": "1a971da2aebe4423aab6d767cc2d591b",
+        "name": "={Manufacturer Part}"
+      },
+      "footprint": "e9bf8565ffe768e8",
+      "footprintRef": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "name": "USB-SMD_TYPE-C16PIN",
+        "uuid": "e9bf8565ffe768e8"
+      },
+      "pins": [
+        {
+          "number": "17",
+          "name": "17",
+          "x": 120,
+          "y": 510
+        },
+        {
+          "number": "18",
+          "name": "18",
+          "x": 135,
+          "y": 510
+        },
+        {
+          "number": "19",
+          "name": "19",
+          "x": 120,
+          "y": 400
+        },
+        {
+          "number": "20",
+          "name": "20",
+          "x": 135,
+          "y": 400
+        },
+        {
+          "number": "A1",
+          "name": "GND",
+          "x": 80,
+          "y": 490
+        },
+        {
+          "number": "A12",
+          "name": "GND",
+          "x": 80,
+          "y": 420
+        },
+        {
+          "number": "A4",
+          "name": "VBUS",
+          "x": 80,
+          "y": 480
+        },
+        {
+          "number": "A5",
+          "name": "CC1",
+          "x": 80,
+          "y": 470
+        },
+        {
+          "number": "A6",
+          "name": "DP1",
+          "x": 80,
+          "y": 460
+        },
+        {
+          "number": "A7",
+          "name": "DN1",
+          "x": 80,
+          "y": 450
+        },
+        {
+          "number": "A8",
+          "name": "SBU1",
+          "connectionState": "unconnected",
+          "x": 80,
+          "y": 440
+        },
+        {
+          "number": "A9",
+          "name": "VBUS",
+          "x": 80,
+          "y": 430
+        },
+        {
+          "number": "B1",
+          "name": "GND",
+          "x": 170,
+          "y": 420
+        },
+        {
+          "number": "B12",
+          "name": "GND",
+          "x": 170,
+          "y": 490
+        },
+        {
+          "number": "B4",
+          "name": "VBUS",
+          "x": 170,
+          "y": 430
+        },
+        {
+          "number": "B5",
+          "name": "CC2",
+          "x": 170,
+          "y": 440
+        },
+        {
+          "number": "B6",
+          "name": "DP2",
+          "x": 170,
+          "y": 450
+        },
+        {
+          "number": "B7",
+          "name": "DN2",
+          "x": 170,
+          "y": 460
+        },
+        {
+          "number": "B8",
+          "name": "SBU2",
+          "connectionState": "unconnected",
+          "x": 170,
+          "y": 470
+        },
+        {
+          "number": "B9",
+          "name": "VBUS",
+          "x": 170,
+          "y": 480
+        }
+      ],
+      "placement": {
+        "x": 125,
+        "y": 455,
+        "bbox": {
+          "minX": 89.5,
+          "minY": 409.5,
+          "maxX": 160.5,
+          "maxY": 500.5
+        }
+      }
+    },
+    {
+      "id": "cmp-J3",
+      "uniqueId": "gge1205",
+      "ref": "J3",
+      "device": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "deviceUuid": "1dfd3d18fae949d884f3df4a782343d1",
+        "name": "={Manufacturer Part}"
+      },
+      "footprint": "e15b9f8b2081c43c",
+      "footprintRef": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "name": "CONN-SMD_2P-P2.50-WT",
+        "uuid": "e15b9f8b2081c43c"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "1",
+          "x": 365,
+          "y": 65
+        },
+        {
+          "number": "2",
+          "name": "2",
+          "x": 365,
+          "y": 55
+        },
+        {
+          "number": "3",
+          "name": "3",
+          "connectionState": "unconnected",
+          "x": 395,
+          "y": 35
+        },
+        {
+          "number": "4",
+          "name": "4",
+          "connectionState": "unconnected",
+          "x": 395,
+          "y": 85
+        }
+      ],
+      "placement": {
+        "x": 380,
+        "y": 60,
+        "bbox": {
+          "minX": 374.5,
+          "minY": 44.5,
+          "maxX": 400.5,
+          "maxY": 75.5
+        }
+      }
+    },
+    {
+      "id": "cmp-J4",
+      "uniqueId": "gge1143",
+      "ref": "J4",
+      "device": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "deviceUuid": "302bdbafe29742d5b492c7b95f29dc78",
+        "name": "={Manufacturer Part}"
+      },
+      "footprint": "586226d7632393d3",
+      "footprintRef": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "name": "CONN-SMD_2P-P1.25_C9900020374",
+        "uuid": "586226d7632393d3"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "1",
+          "x": 705,
+          "y": 315
+        },
+        {
+          "number": "2",
+          "name": "2",
+          "x": 705,
+          "y": 305
+        },
+        {
+          "number": "3",
+          "name": "3",
+          "connectionState": "unconnected",
+          "x": 730,
+          "y": 335
+        },
+        {
+          "number": "4",
+          "name": "4",
+          "connectionState": "unconnected",
+          "x": 730,
+          "y": 285
+        }
+      ],
+      "placement": {
+        "x": 725,
+        "y": 310,
+        "bbox": {
+          "minX": 714.5,
+          "minY": 294.5,
+          "maxX": 735.5,
+          "maxY": 325.5
+        }
+      }
+    },
+    {
+      "id": "cmp-J5",
+      "uniqueId": "gge1123",
+      "ref": "J5",
+      "device": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "deviceUuid": "8ae85fe959b749b4ab4acd73a81f90e2",
+        "name": "5P-2.54PH"
+      },
+      "footprint": "17fb3e15d1b409fa",
+      "footprintRef": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "name": "POGO-SMD_5P-P2.54_C9900295955",
+        "uuid": "17fb3e15d1b409fa"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "1",
+          "x": 220,
+          "y": 270
+        },
+        {
+          "number": "2",
+          "name": "2",
+          "x": 220,
+          "y": 260
+        },
+        {
+          "number": "3",
+          "name": "3",
+          "x": 220,
+          "y": 250
+        },
+        {
+          "number": "4",
+          "name": "4",
+          "x": 220,
+          "y": 240
+        },
+        {
+          "number": "5",
+          "name": "5",
+          "x": 220,
+          "y": 230
+        }
+      ],
+      "placement": {
+        "x": 240,
+        "y": 250,
+        "bbox": {
+          "minX": 229.5,
+          "minY": 219.5,
+          "maxX": 250.5,
+          "maxY": 280.5
+        }
+      }
+    },
+    {
+      "id": "cmp-JP1",
+      "uniqueId": "gge1124",
+      "ref": "JP1",
+      "device": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "deviceUuid": "d8a5708bdb1349a8b570ed21b4ccedb6",
+        "name": "={Manufacturer Part}"
+      },
+      "footprint": "eb4301027574012d",
+      "footprintRef": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "name": "CONN-TH_2P-P2.50-XH2.54-2P",
+        "uuid": "eb4301027574012d"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "1",
+          "x": 340,
+          "y": 240
+        },
+        {
+          "number": "2",
+          "name": "2",
+          "x": 340,
+          "y": 230
+        }
+      ],
+      "placement": {
+        "x": 360,
+        "y": 235,
+        "bbox": {
+          "minX": 349.5,
+          "minY": 219.5,
+          "maxX": 370.5,
+          "maxY": 250.5
+        }
+      }
+    },
+    {
+      "id": "cmp-JP2",
+      "uniqueId": "gge1125",
+      "ref": "JP2",
+      "device": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "deviceUuid": "d8a5708bdb1349a8b570ed21b4ccedb6",
+        "name": "={Manufacturer Part}"
+      },
+      "footprint": "eb4301027574012d",
+      "footprintRef": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "name": "CONN-TH_2P-P2.50-XH2.54-2P",
+        "uuid": "eb4301027574012d"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "1",
+          "x": 440,
+          "y": 250
+        },
+        {
+          "number": "2",
+          "name": "2",
+          "x": 440,
+          "y": 240
+        }
+      ],
+      "placement": {
+        "x": 460,
+        "y": 245,
+        "bbox": {
+          "minX": 449.5,
+          "minY": 229.5,
+          "maxX": 470.5,
+          "maxY": 260.5
+        }
+      }
+    },
+    {
+      "id": "cmp-Q3",
+      "uniqueId": "gge1131",
+      "ref": "Q3",
+      "device": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "deviceUuid": "5eff70acdede4bb7953141eac282c475",
+        "name": "={Manufacturer Part}"
+      },
+      "footprint": "9a973dfd35acabb3",
+      "footprintRef": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "name": "SOT-23-3_L3.0-W1.7-P0.95-LS2.9-BR",
+        "uuid": "9a973dfd35acabb3"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "B",
+          "x": 950,
+          "y": 540
+        },
+        {
+          "number": "2",
+          "name": "E",
+          "x": 970,
+          "y": 520
+        },
+        {
+          "number": "3",
+          "name": "C",
+          "x": 970,
+          "y": 560
+        }
+      ],
+      "placement": {
+        "x": 960,
+        "y": 540,
+        "bbox": {
+          "minX": 959.5,
+          "minY": 529.5,
+          "maxX": 970.5,
+          "maxY": 550.5
+        }
+      }
+    },
+    {
+      "id": "cmp-R10",
+      "uniqueId": "gge1190",
+      "ref": "R10",
+      "device": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "deviceUuid": "a60160c6e65140998078961749427162",
+        "name": "={Value}"
+      },
+      "footprint": "dbcabc57675c5f14",
+      "footprintRef": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "name": "R0402",
+        "uuid": "dbcabc57675c5f14"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "1",
+          "x": 995,
+          "y": 649
+        },
+        {
+          "number": "2",
+          "name": "2",
+          "x": 1035,
+          "y": 649
+        }
+      ],
+      "placement": {
+        "x": 1015,
+        "y": 649,
+        "bbox": {
+          "minX": 1004.5,
+          "minY": 644.5,
+          "maxX": 1025.5,
+          "maxY": 653.5
+        }
+      }
+    },
+    {
+      "id": "cmp-R11",
+      "uniqueId": "gge1191",
+      "ref": "R11",
+      "device": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "deviceUuid": "ef1f93374e0c4079b48a2d1a3cec8f6b",
+        "name": "={Value}"
+      },
+      "footprint": "dbcabc57675c5f14",
+      "footprintRef": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "name": "R0402",
+        "uuid": "dbcabc57675c5f14"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "1",
+          "x": 1075,
+          "y": 649
+        },
+        {
+          "number": "2",
+          "name": "2",
+          "x": 1115,
+          "y": 649
+        }
+      ],
+      "placement": {
+        "x": 1095,
+        "y": 649,
+        "bbox": {
+          "minX": 1084.5,
+          "minY": 644.5,
+          "maxX": 1105.5,
+          "maxY": 653.5
+        }
+      }
+    },
+    {
+      "id": "cmp-R12",
+      "uniqueId": "gge1192",
+      "ref": "R12",
+      "device": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "deviceUuid": "ef1f93374e0c4079b48a2d1a3cec8f6b",
+        "name": "={Value}"
+      },
+      "footprint": "dbcabc57675c5f14",
+      "footprintRef": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "name": "R0402",
+        "uuid": "dbcabc57675c5f14"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "1",
+          "x": 915,
+          "y": 659
+        },
+        {
+          "number": "2",
+          "name": "2",
+          "x": 955,
+          "y": 659
+        }
+      ],
+      "placement": {
+        "x": 935,
+        "y": 659,
+        "bbox": {
+          "minX": 924.5,
+          "minY": 654.5,
+          "maxX": 945.5,
+          "maxY": 663.5
+        }
+      }
+    },
+    {
+      "id": "cmp-R16",
+      "uniqueId": "gge1196",
+      "ref": "R16",
+      "device": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "deviceUuid": "65abbad5fa864933b552e0f016ece0db",
+        "name": "={Value}"
+      },
+      "footprint": "dbcabc57675c5f14",
+      "footprintRef": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "name": "R0402",
+        "uuid": "dbcabc57675c5f14"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "1",
+          "x": 835,
+          "y": 669
+        },
+        {
+          "number": "2",
+          "name": "2",
+          "x": 875,
+          "y": 669
+        }
+      ],
+      "placement": {
+        "x": 855,
+        "y": 669,
+        "bbox": {
+          "minX": 844.5,
+          "minY": 664.5,
+          "maxX": 865.5,
+          "maxY": 673.5
+        }
+      }
+    },
+    {
+      "id": "cmp-R17",
+      "uniqueId": "gge1197",
+      "ref": "R17",
+      "device": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "deviceUuid": "acc294b6661948399f609b41c77ed19f",
+        "name": "={Value}"
+      },
+      "footprint": "dbcabc57675c5f14",
+      "footprintRef": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "name": "R0402",
+        "uuid": "dbcabc57675c5f14"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "1",
+          "x": 755,
+          "y": 699
+        },
+        {
+          "number": "2",
+          "name": "2",
+          "x": 795,
+          "y": 699
+        }
+      ],
+      "placement": {
+        "x": 775,
+        "y": 699,
+        "bbox": {
+          "minX": 764.5,
+          "minY": 694.5,
+          "maxX": 785.5,
+          "maxY": 703.5
+        }
+      }
+    },
+    {
+      "id": "cmp-R18",
+      "uniqueId": "gge1198",
+      "ref": "R18",
+      "device": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "deviceUuid": "acc294b6661948399f609b41c77ed19f",
+        "name": "={Value}"
+      },
+      "footprint": "dbcabc57675c5f14",
+      "footprintRef": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "name": "R0402",
+        "uuid": "dbcabc57675c5f14"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "1",
+          "x": 995,
+          "y": 699
+        },
+        {
+          "number": "2",
+          "name": "2",
+          "x": 1035,
+          "y": 699
+        }
+      ],
+      "placement": {
+        "x": 1015,
+        "y": 699,
+        "bbox": {
+          "minX": 1004.5,
+          "minY": 694.5,
+          "maxX": 1025.5,
+          "maxY": 703.5
+        }
+      }
+    },
+    {
+      "id": "cmp-R21",
+      "uniqueId": "gge1201",
+      "ref": "R21",
+      "device": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "deviceUuid": "8d912bef85304b6481c5976d553ece96",
+        "name": "={Value}"
+      },
+      "footprint": "0aecfecd2ee489ed",
+      "footprintRef": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "name": "R0603",
+        "uuid": "0aecfecd2ee489ed"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "1",
+          "x": 675,
+          "y": 719
+        },
+        {
+          "number": "2",
+          "name": "2",
+          "x": 715,
+          "y": 719
+        }
+      ],
+      "placement": {
+        "x": 695,
+        "y": 719,
+        "bbox": {
+          "minX": 684.5,
+          "minY": 714.5,
+          "maxX": 705.5,
+          "maxY": 723.5
+        }
+      }
+    },
+    {
+      "id": "cmp-R22",
+      "uniqueId": "gge1202",
+      "ref": "R22",
+      "device": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "deviceUuid": "c3b9baa5ef2e4070a4c0f9e9cd04fe6e",
+        "name": "={Value}"
+      },
+      "footprint": "dbcabc57675c5f14",
+      "footprintRef": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "name": "R0402",
+        "uuid": "dbcabc57675c5f14"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "1",
+          "x": 40,
+          "y": 250
+        },
+        {
+          "number": "2",
+          "name": "2",
+          "x": 80,
+          "y": 250
+        }
+      ],
+      "placement": {
+        "x": 60,
+        "y": 250,
+        "bbox": {
+          "minX": 49.5,
+          "minY": 245.5,
+          "maxX": 70.5,
+          "maxY": 254.5
+        }
+      }
+    },
+    {
+      "id": "cmp-R23",
+      "uniqueId": "gge1203",
+      "ref": "R23",
+      "device": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "deviceUuid": "c3b9baa5ef2e4070a4c0f9e9cd04fe6e",
+        "name": "={Value}"
+      },
+      "footprint": "dbcabc57675c5f14",
+      "footprintRef": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "name": "R0402",
+        "uuid": "dbcabc57675c5f14"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "1",
+          "x": 40,
+          "y": 285
+        },
+        {
+          "number": "2",
+          "name": "2",
+          "x": 80,
+          "y": 285
+        }
+      ],
+      "placement": {
+        "x": 60,
+        "y": 285,
+        "bbox": {
+          "minX": 49.5,
+          "minY": 280.5,
+          "maxX": 70.5,
+          "maxY": 289.5
+        }
+      }
+    },
+    {
+      "id": "cmp-R24",
+      "uniqueId": "gge1204",
+      "ref": "R24",
+      "device": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "deviceUuid": "c3b9baa5ef2e4070a4c0f9e9cd04fe6e",
+        "name": "={Value}"
+      },
+      "footprint": "dbcabc57675c5f14",
+      "footprintRef": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "name": "R0402",
+        "uuid": "dbcabc57675c5f14"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "1",
+          "x": 40,
+          "y": 320
+        },
+        {
+          "number": "2",
+          "name": "2",
+          "x": 80,
+          "y": 320
+        }
+      ],
+      "placement": {
+        "x": 60,
+        "y": 320,
+        "bbox": {
+          "minX": 49.5,
+          "minY": 315.5,
+          "maxX": 70.5,
+          "maxY": 324.5
+        }
+      }
+    },
+    {
+      "id": "cmp-R4",
+      "uniqueId": "gge1184",
+      "ref": "R4",
+      "device": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "deviceUuid": "65abbad5fa864933b552e0f016ece0db",
+        "name": "={Value}"
+      },
+      "footprint": "dbcabc57675c5f14",
+      "footprintRef": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "name": "R0402",
+        "uuid": "dbcabc57675c5f14"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "1",
+          "x": 285,
+          "y": 619
+        },
+        {
+          "number": "2",
+          "name": "2",
+          "x": 325,
+          "y": 619
+        }
+      ],
+      "placement": {
+        "x": 305,
+        "y": 619,
+        "bbox": {
+          "minX": 294.5,
+          "minY": 614.5,
+          "maxX": 315.5,
+          "maxY": 623.5
+        }
+      }
+    },
+    {
+      "id": "cmp-R5",
+      "uniqueId": "gge1185",
+      "ref": "R5",
+      "device": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "deviceUuid": "65abbad5fa864933b552e0f016ece0db",
+        "name": "={Value}"
+      },
+      "footprint": "dbcabc57675c5f14",
+      "footprintRef": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "name": "R0402",
+        "uuid": "dbcabc57675c5f14"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "1",
+          "x": 365,
+          "y": 619
+        },
+        {
+          "number": "2",
+          "name": "2",
+          "x": 405,
+          "y": 619
+        }
+      ],
+      "placement": {
+        "x": 385,
+        "y": 619,
+        "bbox": {
+          "minX": 374.5,
+          "minY": 614.5,
+          "maxX": 395.5,
+          "maxY": 623.5
+        }
+      }
+    },
+    {
+      "id": "cmp-R6",
+      "uniqueId": "gge1186",
+      "ref": "R6",
+      "device": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "deviceUuid": "c3b9baa5ef2e4070a4c0f9e9cd04fe6e",
+        "name": "={Value}"
+      },
+      "footprint": "dbcabc57675c5f14",
+      "footprintRef": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "name": "R0402",
+        "uuid": "dbcabc57675c5f14"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "1",
+          "x": 675,
+          "y": 619
+        },
+        {
+          "number": "2",
+          "name": "2",
+          "x": 715,
+          "y": 619
+        }
+      ],
+      "placement": {
+        "x": 695,
+        "y": 619,
+        "bbox": {
+          "minX": 684.5,
+          "minY": 614.5,
+          "maxX": 705.5,
+          "maxY": 623.5
+        }
+      }
+    },
+    {
+      "id": "cmp-R7",
+      "uniqueId": "gge1187",
+      "ref": "R7",
+      "device": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "deviceUuid": "c3b9baa5ef2e4070a4c0f9e9cd04fe6e",
+        "name": "={Value}"
+      },
+      "footprint": "dbcabc57675c5f14",
+      "footprintRef": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "name": "R0402",
+        "uuid": "dbcabc57675c5f14"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "1",
+          "x": 835,
+          "y": 619
+        },
+        {
+          "number": "2",
+          "name": "2",
+          "x": 875,
+          "y": 619
+        }
+      ],
+      "placement": {
+        "x": 855,
+        "y": 619,
+        "bbox": {
+          "minX": 844.5,
+          "minY": 614.5,
+          "maxX": 865.5,
+          "maxY": 623.5
+        }
+      }
+    },
+    {
+      "id": "cmp-R8",
+      "uniqueId": "gge1188",
+      "ref": "R8",
+      "device": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "deviceUuid": "a60160c6e65140998078961749427162",
+        "name": "={Value}"
+      },
+      "footprint": "dbcabc57675c5f14",
+      "footprintRef": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "name": "R0402",
+        "uuid": "dbcabc57675c5f14"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "1",
+          "x": 205,
+          "y": 649
+        },
+        {
+          "number": "2",
+          "name": "2",
+          "x": 245,
+          "y": 649
+        }
+      ],
+      "placement": {
+        "x": 225,
+        "y": 649,
+        "bbox": {
+          "minX": 214.5,
+          "minY": 644.5,
+          "maxX": 235.5,
+          "maxY": 653.5
+        }
+      }
+    },
+    {
+      "id": "cmp-R9",
+      "uniqueId": "gge1189",
+      "ref": "R9",
+      "device": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "deviceUuid": "a60160c6e65140998078961749427162",
+        "name": "={Value}"
+      },
+      "footprint": "dbcabc57675c5f14",
+      "footprintRef": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "name": "R0402",
+        "uuid": "dbcabc57675c5f14"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "1",
+          "x": 755,
+          "y": 649
+        },
+        {
+          "number": "2",
+          "name": "2",
+          "x": 795,
+          "y": 649
+        }
+      ],
+      "placement": {
+        "x": 775,
+        "y": 649,
+        "bbox": {
+          "minX": 764.5,
+          "minY": 644.5,
+          "maxX": 785.5,
+          "maxY": 653.5
+        }
+      }
+    },
+    {
+      "id": "cmp-SW10",
+      "uniqueId": "gge1137",
+      "ref": "SW10",
+      "device": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "deviceUuid": "de12659d0a124061ba3ba701e38372ee",
+        "name": "={Manufacturer Part}"
+      },
+      "footprint": "17d7bff6638d02ef",
+      "footprintRef": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "name": "SW-TH_3P-L12.8-W5.8-P5.08_DM-00PW-100-1",
+        "uuid": "17d7bff6638d02ef"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "1",
+          "x": 945,
+          "y": 205
+        },
+        {
+          "number": "2",
+          "name": "2",
+          "x": 975,
+          "y": 205
+        },
+        {
+          "number": "3",
+          "name": "3",
+          "connectionState": "unconnected",
+          "x": 1005,
+          "y": 205
+        }
+      ],
+      "placement": {
+        "x": 975,
+        "y": 235,
+        "bbox": {
+          "minX": 924.5,
+          "minY": 224.5,
+          "maxX": 1025.5,
+          "maxY": 275.5
+        }
+      }
+    },
+    {
+      "id": "cmp-SW6",
+      "uniqueId": "gge1140",
+      "ref": "SW6",
+      "device": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "deviceUuid": "9b1d934c3e3a4920af227bab22a915b2",
+        "name": "={Manufacturer Part}"
+      },
+      "footprint": "7ee2fec189c397e8",
+      "footprintRef": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "name": "SW-SMD_4P-L5.1-W5.1-P3.70-LS6.5-TL_H1.5",
+        "uuid": "7ee2fec189c397e8"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "A",
+          "x": 1065,
+          "y": 305
+        },
+        {
+          "number": "2",
+          "name": "B",
+          "connectionState": "unconnected",
+          "x": 1105,
+          "y": 305
+        },
+        {
+          "number": "3",
+          "name": "C",
+          "x": 1065,
+          "y": 275
+        },
+        {
+          "number": "4",
+          "name": "D",
+          "connectionState": "unconnected",
+          "x": 1105,
+          "y": 275
+        }
+      ],
+      "placement": {
+        "x": 1085,
+        "y": 295,
+        "bbox": {
+          "minX": 1074.5,
+          "minY": 274.5,
+          "maxX": 1095.5,
+          "maxY": 305.5
+        }
+      }
+    },
+    {
+      "id": "cmp-SW7",
+      "uniqueId": "gge1141",
+      "ref": "SW7",
+      "device": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "deviceUuid": "9b1d934c3e3a4920af227bab22a915b2",
+        "name": "={Manufacturer Part}"
+      },
+      "footprint": "7ee2fec189c397e8",
+      "footprintRef": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "name": "SW-SMD_4P-L5.1-W5.1-P3.70-LS6.5-TL_H1.5",
+        "uuid": "7ee2fec189c397e8"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "A",
+          "x": 925,
+          "y": 315
+        },
+        {
+          "number": "2",
+          "name": "B",
+          "connectionState": "unconnected",
+          "x": 965,
+          "y": 315
+        },
+        {
+          "number": "3",
+          "name": "C",
+          "x": 925,
+          "y": 285
+        },
+        {
+          "number": "4",
+          "name": "D",
+          "connectionState": "unconnected",
+          "x": 965,
+          "y": 285
+        }
+      ],
+      "placement": {
+        "x": 945,
+        "y": 305,
+        "bbox": {
+          "minX": 934.5,
+          "minY": 284.5,
+          "maxX": 955.5,
+          "maxY": 315.5
+        }
+      }
+    },
+    {
+      "id": "cmp-SW8",
+      "uniqueId": "gge1132",
+      "ref": "SW8",
+      "device": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "deviceUuid": "9bdb4dbabdc245a082d241d517706a13",
+        "name": "={Manufacturer Part}"
+      },
+      "footprint": "b5ae275a23e2e5d5",
+      "footprintRef": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "name": "SW-SMD_SIQ-02FVS3_1",
+        "uuid": "b5ae275a23e2e5d5"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "EH",
+          "connectionState": "unconnected",
+          "x": 180,
+          "y": 270
+        },
+        {
+          "number": "2",
+          "name": "EH",
+          "connectionState": "unconnected",
+          "x": 180,
+          "y": 280
+        },
+        {
+          "number": "3",
+          "name": "EH",
+          "connectionState": "unconnected",
+          "x": 180,
+          "y": 290
+        },
+        {
+          "number": "4",
+          "name": "EH",
+          "connectionState": "unconnected",
+          "x": 80,
+          "y": 290
+        },
+        {
+          "number": "5",
+          "name": "EH",
+          "connectionState": "unconnected",
+          "x": 80,
+          "y": 280
+        },
+        {
+          "number": "6",
+          "name": "EH",
+          "connectionState": "unconnected",
+          "x": 80,
+          "y": 270
+        },
+        {
+          "number": "A",
+          "name": "A",
+          "x": 110,
+          "y": 230
+        },
+        {
+          "number": "B",
+          "name": "B",
+          "x": 150,
+          "y": 230
+        },
+        {
+          "number": "C",
+          "name": "C",
+          "x": 140,
+          "y": 230
+        },
+        {
+          "number": "S",
+          "name": "S",
+          "x": 120,
+          "y": 230
+        }
+      ],
+      "placement": {
+        "x": 130,
+        "y": 260,
+        "bbox": {
+          "minX": 99.5,
+          "minY": 249.5,
+          "maxX": 160.5,
+          "maxY": 300.5
+        }
+      }
+    },
+    {
+      "id": "cmp-SW9",
+      "uniqueId": "gge1136",
+      "ref": "SW9",
+      "device": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "deviceUuid": "de12659d0a124061ba3ba701e38372ee",
+        "name": "={Manufacturer Part}"
+      },
+      "footprint": "17d7bff6638d02ef",
+      "footprintRef": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "name": "SW-TH_3P-L12.8-W5.8-P5.08_DM-00PW-100-1",
+        "uuid": "17d7bff6638d02ef"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "1",
+          "x": 235,
+          "y": 55
+        },
+        {
+          "number": "2",
+          "name": "2",
+          "x": 265,
+          "y": 55
+        },
+        {
+          "number": "3",
+          "name": "3",
+          "connectionState": "unconnected",
+          "x": 295,
+          "y": 55
+        }
+      ],
+      "placement": {
+        "x": 265,
+        "y": 85,
+        "bbox": {
+          "minX": 214.5,
+          "minY": 74.5,
+          "maxX": 315.5,
+          "maxY": 125.5
+        }
+      }
+    },
+    {
+      "id": "cmp-U1",
+      "uniqueId": "gge1126",
+      "ref": "U1",
+      "device": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "deviceUuid": "5f1260ab52cf4c34abc5b794733313bf",
+        "name": "={Manufacturer Part}"
+      },
+      "footprint": "e61bbc68339c236b",
+      "footprintRef": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "name": "UFQFPN-48_L7.0-W7.0-P0.50-BL-EP",
+        "uuid": "e61bbc68339c236b"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "VBAT",
+          "x": 450,
+          "y": 535
+        },
+        {
+          "number": "10",
+          "name": "PA0",
+          "x": 630,
+          "y": 445
+        },
+        {
+          "number": "11",
+          "name": "PA1",
+          "x": 630,
+          "y": 455
+        },
+        {
+          "number": "12",
+          "name": "PA2",
+          "x": 630,
+          "y": 465
+        },
+        {
+          "number": "13",
+          "name": "PA3",
+          "x": 630,
+          "y": 475
+        },
+        {
+          "number": "14",
+          "name": "PA4",
+          "connectionState": "unconnected",
+          "x": 630,
+          "y": 485
+        },
+        {
+          "number": "15",
+          "name": "PA5",
+          "connectionState": "unconnected",
+          "x": 630,
+          "y": 495
+        },
+        {
+          "number": "16",
+          "name": "PA6",
+          "x": 630,
+          "y": 505
+        },
+        {
+          "number": "17",
+          "name": "PA7",
+          "x": 630,
+          "y": 515
+        },
+        {
+          "number": "18",
+          "name": "PB0",
+          "x": 630,
+          "y": 615
+        },
+        {
+          "number": "19",
+          "name": "PB1",
+          "connectionState": "unconnected",
+          "x": 630,
+          "y": 625
+        },
+        {
+          "number": "2",
+          "name": "PC13",
+          "x": 450,
+          "y": 615
+        },
+        {
+          "number": "20",
+          "name": "PB2",
+          "connectionState": "unconnected",
+          "x": 630,
+          "y": 635
+        },
+        {
+          "number": "21",
+          "name": "PB10",
+          "x": 630,
+          "y": 715
+        },
+        {
+          "number": "22",
+          "name": "VCAP1",
+          "x": 450,
+          "y": 445
+        },
+        {
+          "number": "23",
+          "name": "VSS",
+          "x": 450,
+          "y": 665
+        },
+        {
+          "number": "24",
+          "name": "VDD",
+          "x": 450,
+          "y": 755
+        },
+        {
+          "number": "25",
+          "name": "PB12",
+          "x": 630,
+          "y": 725
+        },
+        {
+          "number": "26",
+          "name": "PB13",
+          "x": 630,
+          "y": 735
+        },
+        {
+          "number": "27",
+          "name": "PB14",
+          "x": 630,
+          "y": 745
+        },
+        {
+          "number": "28",
+          "name": "PB15",
+          "x": 630,
+          "y": 755
+        },
+        {
+          "number": "29",
+          "name": "PA8",
+          "x": 630,
+          "y": 525
+        },
+        {
+          "number": "3",
+          "name": "PC14/OSC32IN",
+          "connectionState": "unconnected",
+          "x": 450,
+          "y": 625
+        },
+        {
+          "number": "30",
+          "name": "PA9",
+          "x": 630,
+          "y": 535
+        },
+        {
+          "number": "31",
+          "name": "PA10",
+          "connectionState": "unconnected",
+          "x": 630,
+          "y": 545
+        },
+        {
+          "number": "32",
+          "name": "PA11",
+          "x": 630,
+          "y": 555
+        },
+        {
+          "number": "33",
+          "name": "PA12",
+          "x": 630,
+          "y": 565
+        },
+        {
+          "number": "34",
+          "name": "PA13",
+          "x": 630,
+          "y": 575
+        },
+        {
+          "number": "35",
+          "name": "VSS",
+          "x": 450,
+          "y": 675
+        },
+        {
+          "number": "36",
+          "name": "VDD",
+          "x": 450,
+          "y": 735
+        },
+        {
+          "number": "37",
+          "name": "PA14",
+          "x": 630,
+          "y": 585
+        },
+        {
+          "number": "38",
+          "name": "PA15",
+          "x": 630,
+          "y": 595
+        },
+        {
+          "number": "39",
+          "name": "PB3",
+          "x": 630,
+          "y": 645
+        },
+        {
+          "number": "4",
+          "name": "PC15/OSC32OUT",
+          "connectionState": "unconnected",
+          "x": 450,
+          "y": 635
+        },
+        {
+          "number": "40",
+          "name": "PB4",
+          "x": 630,
+          "y": 655
+        },
+        {
+          "number": "41",
+          "name": "PB5",
+          "x": 630,
+          "y": 665
+        },
+        {
+          "number": "42",
+          "name": "PB6",
+          "x": 630,
+          "y": 675
+        },
+        {
+          "number": "43",
+          "name": "PB7",
+          "x": 630,
+          "y": 685
+        },
+        {
+          "number": "44",
+          "name": "BOOT0",
+          "x": 450,
+          "y": 465
+        },
+        {
+          "number": "45",
+          "name": "PB8",
+          "connectionState": "unconnected",
+          "x": 630,
+          "y": 695
+        },
+        {
+          "number": "46",
+          "name": "PB9",
+          "connectionState": "unconnected",
+          "x": 630,
+          "y": 705
+        },
+        {
+          "number": "47",
+          "name": "VSS",
+          "x": 450,
+          "y": 685
+        },
+        {
+          "number": "48",
+          "name": "VDD",
+          "x": 450,
+          "y": 715
+        },
+        {
+          "number": "49",
+          "name": "PAD",
+          "x": 450,
+          "y": 495
+        },
+        {
+          "number": "5",
+          "name": "PH0-OSC_IN",
+          "x": 450,
+          "y": 585
+        },
+        {
+          "number": "6",
+          "name": "PH1-OSC_OUT",
+          "x": 450,
+          "y": 565
+        },
+        {
+          "number": "7",
+          "name": "NRST",
+          "x": 450,
+          "y": 475
+        },
+        {
+          "number": "8",
+          "name": "VSSA/VREF-",
+          "x": 450,
+          "y": 515
+        },
+        {
+          "number": "9",
+          "name": "VDDA/VREF+",
+          "x": 450,
+          "y": 525
+        }
+      ],
+      "placement": {
+        "x": 540,
+        "y": 595,
+        "bbox": {
+          "minX": 469.5,
+          "minY": 429.5,
+          "maxX": 610.5,
+          "maxY": 770.5
+        }
+      }
+    },
+    {
+      "id": "cmp-U4",
+      "uniqueId": "gge1135",
+      "ref": "U4",
+      "device": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "deviceUuid": "cd7363eaedd94bee8c1772e3f4515a6e",
+        "name": "={Manufacturer Part}"
+      },
+      "footprint": "bed18e0852d0ed36",
+      "footprintRef": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "name": "TQFN-16_L3.0-W3.0-P0.50-BL-EP1.5",
+        "uuid": "bed18e0852d0ed36"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "DIN",
+          "x": 45,
+          "y": 135
+        },
+        {
+          "number": "10",
+          "name": "OUTN",
+          "x": 175,
+          "y": 75
+        },
+        {
+          "number": "11",
+          "name": "GND",
+          "x": 175,
+          "y": 85
+        },
+        {
+          "number": "12",
+          "name": "N.C.",
+          "connectionState": "unconnected",
+          "x": 175,
+          "y": 95
+        },
+        {
+          "number": "13",
+          "name": "N.C.",
+          "connectionState": "unconnected",
+          "x": 175,
+          "y": 105
+        },
+        {
+          "number": "14",
+          "name": "LRCLK",
+          "x": 175,
+          "y": 115
+        },
+        {
+          "number": "15",
+          "name": "GND",
+          "x": 175,
+          "y": 125
+        },
+        {
+          "number": "16",
+          "name": "BCLK",
+          "x": 175,
+          "y": 135
+        },
+        {
+          "number": "17",
+          "name": "EP",
+          "x": 110,
+          "y": 45
+        },
+        {
+          "number": "2",
+          "name": "GAIN_SLOT",
+          "x": 45,
+          "y": 125
+        },
+        {
+          "number": "3",
+          "name": "GND",
+          "x": 45,
+          "y": 115
+        },
+        {
+          "number": "4",
+          "name": "SD_MODE#",
+          "x": 45,
+          "y": 105
+        },
+        {
+          "number": "5",
+          "name": "N.C.",
+          "connectionState": "unconnected",
+          "x": 45,
+          "y": 95
+        },
+        {
+          "number": "6",
+          "name": "N.C.",
+          "connectionState": "unconnected",
+          "x": 45,
+          "y": 85
+        },
+        {
+          "number": "7",
+          "name": "VDD",
+          "x": 45,
+          "y": 75
+        },
+        {
+          "number": "8",
+          "name": "VDD",
+          "x": 45,
+          "y": 65
+        },
+        {
+          "number": "9",
+          "name": "OUTP",
+          "x": 175,
+          "y": 65
+        }
+      ],
+      "placement": {
+        "x": 110,
+        "y": 100,
+        "bbox": {
+          "minX": 54.5,
+          "minY": 54.5,
+          "maxX": 165.5,
+          "maxY": 145.5
+        }
+      }
+    },
+    {
+      "id": "cmp-U6",
+      "uniqueId": "gge1139",
+      "ref": "U6",
+      "device": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "deviceUuid": "9fb96a65b8544f0094a7bd859ea5b38b",
+        "name": "={Manufacturer Part}"
+      },
+      "footprint": "a853e8ad21cd5e0b",
+      "footprintRef": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "name": "SC-70-6_L2.0-W1.3-P0.65-LS2.2-BL",
+        "uuid": "a853e8ad21cd5e0b"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "VIN",
+          "x": 1065,
+          "y": 255
+        },
+        {
+          "number": "2",
+          "name": "GND",
+          "x": 1065,
+          "y": 245
+        },
+        {
+          "number": "3",
+          "name": "CE#",
+          "x": 1065,
+          "y": 235
+        },
+        {
+          "number": "4",
+          "name": "NC",
+          "connectionState": "unconnected",
+          "x": 1145,
+          "y": 235
+        },
+        {
+          "number": "5",
+          "name": "ST",
+          "noConnected": true,
+          "x": 1145,
+          "y": 245
+        },
+        {
+          "number": "6",
+          "name": "VOUT",
+          "x": 1145,
+          "y": 255
+        }
+      ],
+      "placement": {
+        "x": 1105,
+        "y": 245,
+        "bbox": {
+          "minX": 1074.5,
+          "minY": 224.5,
+          "maxX": 1135.5,
+          "maxY": 265.5
+        }
+      }
+    },
+    {
+      "id": "cmp-Y1",
+      "uniqueId": "gge1178",
+      "ref": "Y1",
+      "device": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "deviceUuid": "e36f0e80df844063811b61132b87f7d4",
+        "name": "={Value}"
+      },
+      "footprint": "61c6f5bac7517976",
+      "footprintRef": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "name": "CRYSTAL-SMD_L5.0-W3.2",
+        "uuid": "61c6f5bac7517976"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "1",
+          "x": 1005,
+          "y": 372.5
+        },
+        {
+          "number": "2",
+          "name": "2",
+          "x": 1045,
+          "y": 372.5
+        }
+      ],
+      "placement": {
+        "x": 1025,
+        "y": 372.5,
+        "bbox": {
+          "minX": 1014.5,
+          "minY": 365,
+          "maxX": 1035.5,
+          "maxY": 380
+        }
+      }
+    }
+  ],
+  "nets": [
+    {
+      "id": "net-0039f0477f340726cccdd43e8f879969491d1b26f19c5ebb1584e1291e635969",
+      "name": "LEDB_K",
+      "scope": "local",
+      "role": "signal"
+    },
+    {
+      "id": "net-01513d5a83f844b7072d0fc42adadc899ff06db7b587ebf8279d6d48e9f6e91b",
+      "name": "VBUS_DET",
+      "scope": "local",
+      "role": "signal"
+    },
+    {
+      "id": "net-038b493d1b8a1dda5acf7b9c619463a3a38ed41fc765e571dab6f971dc07a8ef",
+      "name": "LED_G",
+      "scope": "local",
+      "role": "signal"
+    },
+    {
+      "id": "net-0653630c4fe9206add577a7ec2d9362cd45a1543bd50136587406cfc1e2fa677",
+      "name": "LEDG_K",
+      "scope": "local",
+      "role": "signal"
+    },
+    {
+      "id": "net-0e7819b1c4ffc6ba3adae1211bc2fa3be052bd59de4a5e81e09c8287b87b97ca",
+      "name": "BOOT0",
+      "scope": "local",
+      "role": "signal"
+    },
+    {
+      "id": "net-114f767b71ead940feae8dd82c865fa54b8b6a3764dc56aae00bf728c2966257",
+      "name": "VSYS",
+      "scope": "local",
+      "role": "signal"
+    },
+    {
+      "id": "net-11d9518a2a0e3c6ba18de071afcc7df074f5ddaedc8f40d921b78624e6b42a43",
+      "name": "LCD_LEDP",
+      "scope": "local",
+      "role": "signal"
+    },
+    {
+      "id": "net-12b9e27638bf9521d1064db38c9e04b2d000e36f3d021cf300dcbabb65b787f6",
+      "name": "ENC_B",
+      "scope": "local",
+      "role": "signal"
+    },
+    {
+      "id": "net-154453f30cf020d5f8efba8bc4e4ecb7f973a2537fc8b75e331e1c1d1fc76eb1",
+      "name": "LCD_CS",
+      "scope": "local",
+      "role": "signal"
+    },
+    {
+      "id": "net-16e9799b5a570ba0df03c382bd4a51a9e66917736f796e6381c4607c63d86411",
+      "name": "BTN_BRAKE",
+      "scope": "local",
+      "role": "signal"
+    },
+    {
+      "id": "net-1c09567ff92a39cbd7838d9b0cad5f3fbc3d68bd98f312f64c21c426e4d3aeeb",
+      "name": "USB_DP",
+      "scope": "local",
+      "role": "signal"
+    },
+    {
+      "id": "net-2b0dd44871ec5162ae482adc3144c1b6b61ed558f79c6aa1ab470192cdb23f2f",
+      "name": "CHRG_A",
+      "scope": "local",
+      "role": "signal"
+    },
+    {
+      "id": "net-2f02b6519fedd3c89b7121c9eadd8efbafbe327a4f5bf3d32f1c001b73c49542",
+      "name": "LCD_MOSI",
+      "scope": "local",
+      "role": "signal"
+    },
+    {
+      "id": "net-34ae97deaa9825bd81fe06d303b9d53e4d8b40a0d203c8578f6e9764a3711a92",
+      "name": "SWCLK",
+      "scope": "local",
+      "role": "signal"
+    },
+    {
+      "id": "net-4f3f8ce95f5893d7d9415c06f40638d3335c16cf99334c9f1b4d1f2425502d6d",
+      "name": "STDBY_N",
+      "scope": "local",
+      "role": "signal"
+    },
+    {
+      "id": "net-4f6c1916d829c767458fcde7b0f4e3cb150d09caf93aa3693fa6c91958321ad6",
+      "name": "CC1",
+      "scope": "local",
+      "role": "signal"
+    },
+    {
+      "id": "net-4fa9c745750ba4a175c10b7488e7f2ecff596b3e86ed114c86e79d3609266615",
+      "name": "SWDIO",
+      "scope": "local",
+      "role": "signal"
+    },
+    {
+      "id": "net-5168b9f7e9666b04b55cc1c4c977284772f34d736f8add412e3e30c11e0e99b8",
+      "name": "OSC_OUT",
+      "scope": "local",
+      "role": "signal"
+    },
+    {
+      "id": "net-51af3606b9d8756b00ff1678273fc755821783976d5d6e9697a2d3118c855b22",
+      "name": "LED_R",
+      "scope": "local",
+      "role": "signal"
+    },
+    {
+      "id": "net-5aaa1fdcceb28e108b9433de5b43299f4f92b332a51ed55f0e04708c71d81412",
+      "name": "BAT_RAW",
+      "scope": "local",
+      "role": "signal"
+    },
+    {
+      "id": "net-6d3e900bbd3236a99553de210d0dbb71b2b2908a6befc5ee47cbc592299b42bd",
+      "name": "VBUS_5V",
+      "scope": "global",
+      "role": "power"
+    },
+    {
+      "id": "net-6f4d49ef305c2b34150388bce659b65008a44d96b5f7d2a879422dbd50d174a8",
+      "name": "SPK_P",
+      "scope": "local",
+      "role": "signal"
+    },
+    {
+      "id": "net-716b93ab6ecae2eac734ee4afd37ed8f0107dfec9e1bbbe3026cd70672691e60",
+      "name": "VCAP",
+      "scope": "local",
+      "role": "signal"
+    },
+    {
+      "id": "net-733d3378484f026771c0f36a98c60958ae534b83c3ae75b20aa39c324ac55f3d",
+      "name": "LCD_BSW",
+      "scope": "local",
+      "role": "signal"
+    },
+    {
+      "id": "net-7484d9b8b8e8daf95105e5408b63f9f918cbba396a0a3c8dfac7224d138c22c7",
+      "name": "ENC_A",
+      "scope": "local",
+      "role": "signal"
+    },
+    {
+      "id": "net-853c380a1ef43e99eba7e8efa7172f88f1bc9ec199acd12bdb177b92a57ef323",
+      "name": "BTN_START",
+      "scope": "local",
+      "role": "signal"
+    },
+    {
+      "id": "net-87895de11fc2a144f10d2a35988e0fedcfbcadfef0e3b637092750ae14bc8325",
+      "name": "BTN_THROTTLE",
+      "scope": "local",
+      "role": "signal"
+    },
+    {
+      "id": "net-8dfd61dc830e363dc92cf54b85ca2a0baf39da510b22018993046a77402e372c",
+      "name": "CHRG_N",
+      "scope": "local",
+      "role": "signal"
+    },
+    {
+      "id": "net-9352a1eb04dfc52c98b2a871db61b1df28ba494c8ef90992482bca05f385b103",
+      "name": "LCD_SCK",
+      "scope": "local",
+      "role": "signal"
+    },
+    {
+      "id": "net-a037a1a29ea5709531f3d2093105987660915c0d3d16ac2e6156c80dd6582ecf",
+      "name": "LCD_PWR",
+      "scope": "local",
+      "role": "signal"
+    },
+    {
+      "id": "net-a270e56acb75796c97d711509c372b021003a5d5f9f0754ea3a46420bd230ac5",
+      "name": "NRST",
+      "scope": "local",
+      "role": "signal"
+    },
+    {
+      "id": "net-a45edac3da4f9eef34c379d222eceedbf5e94c8c58d8e8241109c3a00adac688",
+      "name": "SPK_N",
+      "scope": "local",
+      "role": "signal"
+    },
+    {
+      "id": "net-ac4c44eeab5d57e8476b38022e165cc5aec10ac00e675c2afb0cc799155f4c5b",
+      "name": "USB_DM",
+      "scope": "local",
+      "role": "signal"
+    },
+    {
+      "id": "net-ac9cb53d8cadc139722d04a0faf0781e54395a394f7f8927551a760663bf8a5e",
+      "name": "LEDR_K",
+      "scope": "local",
+      "role": "signal"
+    },
+    {
+      "id": "net-b4a449c3201a792475aa911d16dd7714997d6ba789f0b16770357d0c251677cb",
+      "name": "3V3",
+      "scope": "global",
+      "role": "power"
+    },
+    {
+      "id": "net-b57613b99510f83bcec6e35e3358380cb864a5c401969912add5caa74230d305",
+      "name": "OSC_IN",
+      "scope": "local",
+      "role": "signal"
+    },
+    {
+      "id": "net-bc86e9a0cc1d5b31cd231e9acd210823d34f43f8243d882ff5cf7c3211691e9d",
+      "name": "LCD_LEDA",
+      "scope": "local",
+      "role": "signal"
+    },
+    {
+      "id": "net-bfdba2eeec2032052eafb58c388d631193f533640cb47e581e0def755eabad3f",
+      "name": "ENC_SW",
+      "scope": "local",
+      "role": "signal"
+    },
+    {
+      "id": "net-c22f69bc5ef610d415d3cdfbaec45e7854c134d474b74403ef8c93267420f37a",
+      "name": "BTN_MODE",
+      "scope": "local",
+      "role": "signal"
+    },
+    {
+      "id": "net-c89c45192f1af65640179292f1f8f0a3a35d1ca0df538578f5f74ae93d39d8e7",
+      "name": "I2S_LRCK",
+      "scope": "local",
+      "role": "signal"
+    },
+    {
+      "id": "net-c8f0f5ec42eec2a1a3d2bce0468d728c58f87771d64508e4f9a1e6b517b07025",
+      "name": "CE_N",
+      "scope": "local",
+      "role": "signal"
+    },
+    {
+      "id": "net-cc0a63156f8c07072bb683572468f02ed22af4cb646785f6c981163aceace05c",
+      "name": "GAIN",
+      "scope": "local",
+      "role": "signal"
+    },
+    {
+      "id": "net-ccdd8d41edbac58e6d53310d1fccffd0f92fee7ae510446f885743c5226f1b30",
+      "name": "GND",
+      "scope": "global",
+      "role": "ground"
+    },
+    {
+      "id": "net-d9014db5c7671730102f33f0cc0d642f9a2bb597c9a89d1862fc795f31a16d11",
+      "name": "BAT_SENSE",
+      "scope": "local",
+      "role": "signal"
+    },
+    {
+      "id": "net-de5e48d53e6558a240741e356f8f4c1f1baa286d1a9713e8f87542665e5bb293",
+      "name": "I2S_DIN",
+      "scope": "local",
+      "role": "signal"
+    },
+    {
+      "id": "net-e3c4b3be56ec0e8e48c92811ff82fe14ccbbe2b780a407cf43a070b53aca9294",
+      "name": "I2S_BCLK",
+      "scope": "local",
+      "role": "signal"
+    },
+    {
+      "id": "net-e5f4077aeb9560a3e6de9d3b6dcd3b4172b299801763b84061224b5cf923f5b5",
+      "name": "LCD_RST",
+      "scope": "local",
+      "role": "signal"
+    },
+    {
+      "id": "net-e65f8f5784e2e1a45927aa7568223d42b7e69ca040739adb599ca73736bcbc5e",
+      "name": "STDBY_A",
+      "scope": "local",
+      "role": "signal"
+    },
+    {
+      "id": "net-ea4b50e0cd94c487783901bfd5f643e06559fe80fe90a0807c379226bf8e6256",
+      "name": "LED_B",
+      "scope": "local",
+      "role": "signal"
+    },
+    {
+      "id": "net-f4d3497dad1ed43a45ca44a41eeaebe17f62d08419b531a00a5e0f55c5fcf982",
+      "name": "LCD_DC",
+      "scope": "local",
+      "role": "signal"
+    },
+    {
+      "id": "net-fd219854e55180b6a3ca7ca2a92ccef7b8589e35c1a11fd55db55bb64e3f7d95",
+      "name": "CC2",
+      "scope": "local",
+      "role": "signal"
+    }
+  ],
+  "connections": [
+    {
+      "componentId": "cmp-C10",
+      "pinNumber": "1",
+      "netId": "net-b4a449c3201a792475aa911d16dd7714997d6ba789f0b16770357d0c251677cb",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-C10",
+      "pinNumber": "2",
+      "netId": "net-ccdd8d41edbac58e6d53310d1fccffd0f92fee7ae510446f885743c5226f1b30",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-C11",
+      "pinNumber": "1",
+      "netId": "net-b4a449c3201a792475aa911d16dd7714997d6ba789f0b16770357d0c251677cb",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-C11",
+      "pinNumber": "2",
+      "netId": "net-ccdd8d41edbac58e6d53310d1fccffd0f92fee7ae510446f885743c5226f1b30",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-C12",
+      "pinNumber": "1",
+      "netId": "net-b4a449c3201a792475aa911d16dd7714997d6ba789f0b16770357d0c251677cb",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-C12",
+      "pinNumber": "2",
+      "netId": "net-ccdd8d41edbac58e6d53310d1fccffd0f92fee7ae510446f885743c5226f1b30",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-C15",
+      "pinNumber": "1",
+      "netId": "net-b57613b99510f83bcec6e35e3358380cb864a5c401969912add5caa74230d305",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-C15",
+      "pinNumber": "2",
+      "netId": "net-ccdd8d41edbac58e6d53310d1fccffd0f92fee7ae510446f885743c5226f1b30",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-C16",
+      "pinNumber": "1",
+      "netId": "net-5168b9f7e9666b04b55cc1c4c977284772f34d736f8add412e3e30c11e0e99b8",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-C16",
+      "pinNumber": "2",
+      "netId": "net-ccdd8d41edbac58e6d53310d1fccffd0f92fee7ae510446f885743c5226f1b30",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-C23",
+      "pinNumber": "1",
+      "netId": "net-87895de11fc2a144f10d2a35988e0fedcfbcadfef0e3b637092750ae14bc8325",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-C23",
+      "pinNumber": "2",
+      "netId": "net-ccdd8d41edbac58e6d53310d1fccffd0f92fee7ae510446f885743c5226f1b30",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-C24",
+      "pinNumber": "1",
+      "netId": "net-16e9799b5a570ba0df03c382bd4a51a9e66917736f796e6381c4607c63d86411",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-C24",
+      "pinNumber": "2",
+      "netId": "net-ccdd8d41edbac58e6d53310d1fccffd0f92fee7ae510446f885743c5226f1b30",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-C25",
+      "pinNumber": "1",
+      "netId": "net-853c380a1ef43e99eba7e8efa7172f88f1bc9ec199acd12bdb177b92a57ef323",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-C25",
+      "pinNumber": "2",
+      "netId": "net-ccdd8d41edbac58e6d53310d1fccffd0f92fee7ae510446f885743c5226f1b30",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-C27",
+      "pinNumber": "1",
+      "netId": "net-01513d5a83f844b7072d0fc42adadc899ff06db7b587ebf8279d6d48e9f6e91b",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-C27",
+      "pinNumber": "2",
+      "netId": "net-ccdd8d41edbac58e6d53310d1fccffd0f92fee7ae510446f885743c5226f1b30",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-C31",
+      "pinNumber": "1",
+      "netId": "net-e5f4077aeb9560a3e6de9d3b6dcd3b4172b299801763b84061224b5cf923f5b5",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-C31",
+      "pinNumber": "2",
+      "netId": "net-ccdd8d41edbac58e6d53310d1fccffd0f92fee7ae510446f885743c5226f1b30",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-C4",
+      "pinNumber": "1",
+      "netId": "net-b4a449c3201a792475aa911d16dd7714997d6ba789f0b16770357d0c251677cb",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-C4",
+      "pinNumber": "2",
+      "netId": "net-ccdd8d41edbac58e6d53310d1fccffd0f92fee7ae510446f885743c5226f1b30",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-C5",
+      "pinNumber": "1",
+      "netId": "net-b4a449c3201a792475aa911d16dd7714997d6ba789f0b16770357d0c251677cb",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-C5",
+      "pinNumber": "2",
+      "netId": "net-ccdd8d41edbac58e6d53310d1fccffd0f92fee7ae510446f885743c5226f1b30",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-C7",
+      "pinNumber": "1",
+      "netId": "net-a270e56acb75796c97d711509c372b021003a5d5f9f0754ea3a46420bd230ac5",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-C7",
+      "pinNumber": "2",
+      "netId": "net-ccdd8d41edbac58e6d53310d1fccffd0f92fee7ae510446f885743c5226f1b30",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-C8",
+      "pinNumber": "1",
+      "netId": "net-716b93ab6ecae2eac734ee4afd37ed8f0107dfec9e1bbbe3026cd70672691e60",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-C8",
+      "pinNumber": "2",
+      "netId": "net-ccdd8d41edbac58e6d53310d1fccffd0f92fee7ae510446f885743c5226f1b30",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-C9",
+      "pinNumber": "1",
+      "netId": "net-b4a449c3201a792475aa911d16dd7714997d6ba789f0b16770357d0c251677cb",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-C9",
+      "pinNumber": "2",
+      "netId": "net-ccdd8d41edbac58e6d53310d1fccffd0f92fee7ae510446f885743c5226f1b30",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-D1",
+      "pinNumber": "1",
+      "netId": "net-2b0dd44871ec5162ae482adc3144c1b6b61ed558f79c6aa1ab470192cdb23f2f",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-D1",
+      "pinNumber": "2",
+      "netId": "net-8dfd61dc830e363dc92cf54b85ca2a0baf39da510b22018993046a77402e372c",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-D2",
+      "pinNumber": "1",
+      "netId": "net-e65f8f5784e2e1a45927aa7568223d42b7e69ca040739adb599ca73736bcbc5e",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-D2",
+      "pinNumber": "2",
+      "netId": "net-4f3f8ce95f5893d7d9415c06f40638d3335c16cf99334c9f1b4d1f2425502d6d",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-D3",
+      "pinNumber": "1",
+      "netId": "net-b4a449c3201a792475aa911d16dd7714997d6ba789f0b16770357d0c251677cb",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-D3",
+      "pinNumber": "2",
+      "netId": "net-ac9cb53d8cadc139722d04a0faf0781e54395a394f7f8927551a760663bf8a5e",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-D4",
+      "pinNumber": "1",
+      "netId": "net-b4a449c3201a792475aa911d16dd7714997d6ba789f0b16770357d0c251677cb",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-D4",
+      "pinNumber": "2",
+      "netId": "net-0653630c4fe9206add577a7ec2d9362cd45a1543bd50136587406cfc1e2fa677",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-D5",
+      "pinNumber": "1",
+      "netId": "net-0039f0477f340726cccdd43e8f879969491d1b26f19c5ebb1584e1291e635969",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-D5",
+      "pinNumber": "2",
+      "netId": "net-b4a449c3201a792475aa911d16dd7714997d6ba789f0b16770357d0c251677cb",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-FPC1",
+      "pinNumber": "1",
+      "netId": "net-11d9518a2a0e3c6ba18de071afcc7df074f5ddaedc8f40d921b78624e6b42a43",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-FPC1",
+      "pinNumber": "10",
+      "netId": "net-ccdd8d41edbac58e6d53310d1fccffd0f92fee7ae510446f885743c5226f1b30",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-FPC1",
+      "pinNumber": "2",
+      "netId": "net-ccdd8d41edbac58e6d53310d1fccffd0f92fee7ae510446f885743c5226f1b30",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-FPC1",
+      "pinNumber": "3",
+      "netId": "net-e5f4077aeb9560a3e6de9d3b6dcd3b4172b299801763b84061224b5cf923f5b5",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-FPC1",
+      "pinNumber": "4",
+      "netId": "net-f4d3497dad1ed43a45ca44a41eeaebe17f62d08419b531a00a5e0f55c5fcf982",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-FPC1",
+      "pinNumber": "5",
+      "netId": "net-2f02b6519fedd3c89b7121c9eadd8efbafbe327a4f5bf3d32f1c001b73c49542",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-FPC1",
+      "pinNumber": "6",
+      "netId": "net-9352a1eb04dfc52c98b2a871db61b1df28ba494c8ef90992482bca05f385b103",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-FPC1",
+      "pinNumber": "7",
+      "netId": "net-b4a449c3201a792475aa911d16dd7714997d6ba789f0b16770357d0c251677cb",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-FPC1",
+      "pinNumber": "8",
+      "netId": "net-154453f30cf020d5f8efba8bc4e4ecb7f973a2537fc8b75e331e1c1d1fc76eb1",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-FPC1",
+      "pinNumber": "9",
+      "netId": "net-ccdd8d41edbac58e6d53310d1fccffd0f92fee7ae510446f885743c5226f1b30",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-J1",
+      "pinNumber": "17",
+      "netId": "net-ccdd8d41edbac58e6d53310d1fccffd0f92fee7ae510446f885743c5226f1b30",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-J1",
+      "pinNumber": "18",
+      "netId": "net-ccdd8d41edbac58e6d53310d1fccffd0f92fee7ae510446f885743c5226f1b30",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-J1",
+      "pinNumber": "19",
+      "netId": "net-ccdd8d41edbac58e6d53310d1fccffd0f92fee7ae510446f885743c5226f1b30",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-J1",
+      "pinNumber": "20",
+      "netId": "net-ccdd8d41edbac58e6d53310d1fccffd0f92fee7ae510446f885743c5226f1b30",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-J1",
+      "pinNumber": "A1",
+      "netId": "net-ccdd8d41edbac58e6d53310d1fccffd0f92fee7ae510446f885743c5226f1b30",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-J1",
+      "pinNumber": "A12",
+      "netId": "net-ccdd8d41edbac58e6d53310d1fccffd0f92fee7ae510446f885743c5226f1b30",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-J1",
+      "pinNumber": "A4",
+      "netId": "net-6d3e900bbd3236a99553de210d0dbb71b2b2908a6befc5ee47cbc592299b42bd",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-J1",
+      "pinNumber": "A5",
+      "netId": "net-4f6c1916d829c767458fcde7b0f4e3cb150d09caf93aa3693fa6c91958321ad6",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-J1",
+      "pinNumber": "A6",
+      "netId": "net-1c09567ff92a39cbd7838d9b0cad5f3fbc3d68bd98f312f64c21c426e4d3aeeb",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-J1",
+      "pinNumber": "A7",
+      "netId": "net-ac4c44eeab5d57e8476b38022e165cc5aec10ac00e675c2afb0cc799155f4c5b",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-J1",
+      "pinNumber": "A9",
+      "netId": "net-6d3e900bbd3236a99553de210d0dbb71b2b2908a6befc5ee47cbc592299b42bd",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-J1",
+      "pinNumber": "B1",
+      "netId": "net-ccdd8d41edbac58e6d53310d1fccffd0f92fee7ae510446f885743c5226f1b30",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-J1",
+      "pinNumber": "B12",
+      "netId": "net-ccdd8d41edbac58e6d53310d1fccffd0f92fee7ae510446f885743c5226f1b30",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-J1",
+      "pinNumber": "B4",
+      "netId": "net-6d3e900bbd3236a99553de210d0dbb71b2b2908a6befc5ee47cbc592299b42bd",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-J1",
+      "pinNumber": "B5",
+      "netId": "net-fd219854e55180b6a3ca7ca2a92ccef7b8589e35c1a11fd55db55bb64e3f7d95",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-J1",
+      "pinNumber": "B6",
+      "netId": "net-1c09567ff92a39cbd7838d9b0cad5f3fbc3d68bd98f312f64c21c426e4d3aeeb",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-J1",
+      "pinNumber": "B7",
+      "netId": "net-ac4c44eeab5d57e8476b38022e165cc5aec10ac00e675c2afb0cc799155f4c5b",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-J1",
+      "pinNumber": "B9",
+      "netId": "net-6d3e900bbd3236a99553de210d0dbb71b2b2908a6befc5ee47cbc592299b42bd",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-J3",
+      "pinNumber": "1",
+      "netId": "net-b4a449c3201a792475aa911d16dd7714997d6ba789f0b16770357d0c251677cb",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-J3",
+      "pinNumber": "2",
+      "netId": "net-ccdd8d41edbac58e6d53310d1fccffd0f92fee7ae510446f885743c5226f1b30",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-J4",
+      "pinNumber": "1",
+      "netId": "net-6f4d49ef305c2b34150388bce659b65008a44d96b5f7d2a879422dbd50d174a8",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-J4",
+      "pinNumber": "2",
+      "netId": "net-a45edac3da4f9eef34c379d222eceedbf5e94c8c58d8e8241109c3a00adac688",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-J5",
+      "pinNumber": "1",
+      "netId": "net-b4a449c3201a792475aa911d16dd7714997d6ba789f0b16770357d0c251677cb",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-J5",
+      "pinNumber": "2",
+      "netId": "net-4fa9c745750ba4a175c10b7488e7f2ecff596b3e86ed114c86e79d3609266615",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-J5",
+      "pinNumber": "3",
+      "netId": "net-34ae97deaa9825bd81fe06d303b9d53e4d8b40a0d203c8578f6e9764a3711a92",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-J5",
+      "pinNumber": "4",
+      "netId": "net-a270e56acb75796c97d711509c372b021003a5d5f9f0754ea3a46420bd230ac5",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-J5",
+      "pinNumber": "5",
+      "netId": "net-ccdd8d41edbac58e6d53310d1fccffd0f92fee7ae510446f885743c5226f1b30",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-JP1",
+      "pinNumber": "1",
+      "netId": "net-b4a449c3201a792475aa911d16dd7714997d6ba789f0b16770357d0c251677cb",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-JP1",
+      "pinNumber": "2",
+      "netId": "net-0e7819b1c4ffc6ba3adae1211bc2fa3be052bd59de4a5e81e09c8287b87b97ca",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-JP2",
+      "pinNumber": "1",
+      "netId": "net-cc0a63156f8c07072bb683572468f02ed22af4cb646785f6c981163aceace05c",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-JP2",
+      "pinNumber": "2",
+      "netId": "net-ccdd8d41edbac58e6d53310d1fccffd0f92fee7ae510446f885743c5226f1b30",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-Q3",
+      "pinNumber": "1",
+      "netId": "net-733d3378484f026771c0f36a98c60958ae534b83c3ae75b20aa39c324ac55f3d",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-Q3",
+      "pinNumber": "2",
+      "netId": "net-b4a449c3201a792475aa911d16dd7714997d6ba789f0b16770357d0c251677cb",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-Q3",
+      "pinNumber": "3",
+      "netId": "net-bc86e9a0cc1d5b31cd231e9acd210823d34f43f8243d882ff5cf7c3211691e9d",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-R10",
+      "pinNumber": "1",
+      "netId": "net-0039f0477f340726cccdd43e8f879969491d1b26f19c5ebb1584e1291e635969",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-R10",
+      "pinNumber": "2",
+      "netId": "net-ea4b50e0cd94c487783901bfd5f643e06559fe80fe90a0807c379226bf8e6256",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-R11",
+      "pinNumber": "1",
+      "netId": "net-4f6c1916d829c767458fcde7b0f4e3cb150d09caf93aa3693fa6c91958321ad6",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-R11",
+      "pinNumber": "2",
+      "netId": "net-ccdd8d41edbac58e6d53310d1fccffd0f92fee7ae510446f885743c5226f1b30",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-R12",
+      "pinNumber": "1",
+      "netId": "net-fd219854e55180b6a3ca7ca2a92ccef7b8589e35c1a11fd55db55bb64e3f7d95",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-R12",
+      "pinNumber": "2",
+      "netId": "net-ccdd8d41edbac58e6d53310d1fccffd0f92fee7ae510446f885743c5226f1b30",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-R16",
+      "pinNumber": "1",
+      "netId": "net-a037a1a29ea5709531f3d2093105987660915c0d3d16ac2e6156c80dd6582ecf",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-R16",
+      "pinNumber": "2",
+      "netId": "net-733d3378484f026771c0f36a98c60958ae534b83c3ae75b20aa39c324ac55f3d",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-R17",
+      "pinNumber": "1",
+      "netId": "net-6d3e900bbd3236a99553de210d0dbb71b2b2908a6befc5ee47cbc592299b42bd",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-R17",
+      "pinNumber": "2",
+      "netId": "net-01513d5a83f844b7072d0fc42adadc899ff06db7b587ebf8279d6d48e9f6e91b",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-R18",
+      "pinNumber": "1",
+      "netId": "net-01513d5a83f844b7072d0fc42adadc899ff06db7b587ebf8279d6d48e9f6e91b",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-R18",
+      "pinNumber": "2",
+      "netId": "net-ccdd8d41edbac58e6d53310d1fccffd0f92fee7ae510446f885743c5226f1b30",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-R21",
+      "pinNumber": "1",
+      "netId": "net-bc86e9a0cc1d5b31cd231e9acd210823d34f43f8243d882ff5cf7c3211691e9d",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-R21",
+      "pinNumber": "2",
+      "netId": "net-11d9518a2a0e3c6ba18de071afcc7df074f5ddaedc8f40d921b78624e6b42a43",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-R22",
+      "pinNumber": "1",
+      "netId": "net-7484d9b8b8e8daf95105e5408b63f9f918cbba396a0a3c8dfac7224d138c22c7",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-R22",
+      "pinNumber": "2",
+      "netId": "net-b4a449c3201a792475aa911d16dd7714997d6ba789f0b16770357d0c251677cb",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-R23",
+      "pinNumber": "1",
+      "netId": "net-12b9e27638bf9521d1064db38c9e04b2d000e36f3d021cf300dcbabb65b787f6",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-R23",
+      "pinNumber": "2",
+      "netId": "net-b4a449c3201a792475aa911d16dd7714997d6ba789f0b16770357d0c251677cb",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-R24",
+      "pinNumber": "1",
+      "netId": "net-bfdba2eeec2032052eafb58c388d631193f533640cb47e581e0def755eabad3f",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-R24",
+      "pinNumber": "2",
+      "netId": "net-b4a449c3201a792475aa911d16dd7714997d6ba789f0b16770357d0c251677cb",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-R4",
+      "pinNumber": "1",
+      "netId": "net-6d3e900bbd3236a99553de210d0dbb71b2b2908a6befc5ee47cbc592299b42bd",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-R4",
+      "pinNumber": "2",
+      "netId": "net-2b0dd44871ec5162ae482adc3144c1b6b61ed558f79c6aa1ab470192cdb23f2f",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-R5",
+      "pinNumber": "1",
+      "netId": "net-6d3e900bbd3236a99553de210d0dbb71b2b2908a6befc5ee47cbc592299b42bd",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-R5",
+      "pinNumber": "2",
+      "netId": "net-e65f8f5784e2e1a45927aa7568223d42b7e69ca040739adb599ca73736bcbc5e",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-R6",
+      "pinNumber": "1",
+      "netId": "net-b4a449c3201a792475aa911d16dd7714997d6ba789f0b16770357d0c251677cb",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-R6",
+      "pinNumber": "2",
+      "netId": "net-a270e56acb75796c97d711509c372b021003a5d5f9f0754ea3a46420bd230ac5",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-R7",
+      "pinNumber": "1",
+      "netId": "net-0e7819b1c4ffc6ba3adae1211bc2fa3be052bd59de4a5e81e09c8287b87b97ca",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-R7",
+      "pinNumber": "2",
+      "netId": "net-ccdd8d41edbac58e6d53310d1fccffd0f92fee7ae510446f885743c5226f1b30",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-R8",
+      "pinNumber": "1",
+      "netId": "net-ac9cb53d8cadc139722d04a0faf0781e54395a394f7f8927551a760663bf8a5e",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-R8",
+      "pinNumber": "2",
+      "netId": "net-51af3606b9d8756b00ff1678273fc755821783976d5d6e9697a2d3118c855b22",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-R9",
+      "pinNumber": "1",
+      "netId": "net-0653630c4fe9206add577a7ec2d9362cd45a1543bd50136587406cfc1e2fa677",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-R9",
+      "pinNumber": "2",
+      "netId": "net-038b493d1b8a1dda5acf7b9c619463a3a38ed41fc765e571dab6f971dc07a8ef",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-SW10",
+      "pinNumber": "1",
+      "netId": "net-ccdd8d41edbac58e6d53310d1fccffd0f92fee7ae510446f885743c5226f1b30",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-SW10",
+      "pinNumber": "2",
+      "netId": "net-16e9799b5a570ba0df03c382bd4a51a9e66917736f796e6381c4607c63d86411",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-SW6",
+      "pinNumber": "1",
+      "netId": "net-853c380a1ef43e99eba7e8efa7172f88f1bc9ec199acd12bdb177b92a57ef323",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-SW6",
+      "pinNumber": "3",
+      "netId": "net-ccdd8d41edbac58e6d53310d1fccffd0f92fee7ae510446f885743c5226f1b30",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-SW7",
+      "pinNumber": "1",
+      "netId": "net-c22f69bc5ef610d415d3cdfbaec45e7854c134d474b74403ef8c93267420f37a",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-SW7",
+      "pinNumber": "3",
+      "netId": "net-ccdd8d41edbac58e6d53310d1fccffd0f92fee7ae510446f885743c5226f1b30",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-SW8",
+      "pinNumber": "A",
+      "netId": "net-7484d9b8b8e8daf95105e5408b63f9f918cbba396a0a3c8dfac7224d138c22c7",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-SW8",
+      "pinNumber": "B",
+      "netId": "net-12b9e27638bf9521d1064db38c9e04b2d000e36f3d021cf300dcbabb65b787f6",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-SW8",
+      "pinNumber": "C",
+      "netId": "net-ccdd8d41edbac58e6d53310d1fccffd0f92fee7ae510446f885743c5226f1b30",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-SW8",
+      "pinNumber": "S",
+      "netId": "net-bfdba2eeec2032052eafb58c388d631193f533640cb47e581e0def755eabad3f",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-SW9",
+      "pinNumber": "1",
+      "netId": "net-ccdd8d41edbac58e6d53310d1fccffd0f92fee7ae510446f885743c5226f1b30",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-SW9",
+      "pinNumber": "2",
+      "netId": "net-87895de11fc2a144f10d2a35988e0fedcfbcadfef0e3b637092750ae14bc8325",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-U1",
+      "pinNumber": "1",
+      "netId": "net-b4a449c3201a792475aa911d16dd7714997d6ba789f0b16770357d0c251677cb",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-U1",
+      "pinNumber": "10",
+      "netId": "net-51af3606b9d8756b00ff1678273fc755821783976d5d6e9697a2d3118c855b22",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-U1",
+      "pinNumber": "11",
+      "netId": "net-038b493d1b8a1dda5acf7b9c619463a3a38ed41fc765e571dab6f971dc07a8ef",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-U1",
+      "pinNumber": "12",
+      "netId": "net-ea4b50e0cd94c487783901bfd5f643e06559fe80fe90a0807c379226bf8e6256",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-U1",
+      "pinNumber": "13",
+      "netId": "net-d9014db5c7671730102f33f0cc0d642f9a2bb597c9a89d1862fc795f31a16d11",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-U1",
+      "pinNumber": "16",
+      "netId": "net-7484d9b8b8e8daf95105e5408b63f9f918cbba396a0a3c8dfac7224d138c22c7",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-U1",
+      "pinNumber": "17",
+      "netId": "net-12b9e27638bf9521d1064db38c9e04b2d000e36f3d021cf300dcbabb65b787f6",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-U1",
+      "pinNumber": "18",
+      "netId": "net-bfdba2eeec2032052eafb58c388d631193f533640cb47e581e0def755eabad3f",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-U1",
+      "pinNumber": "2",
+      "netId": "net-853c380a1ef43e99eba7e8efa7172f88f1bc9ec199acd12bdb177b92a57ef323",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-U1",
+      "pinNumber": "21",
+      "netId": "net-87895de11fc2a144f10d2a35988e0fedcfbcadfef0e3b637092750ae14bc8325",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-U1",
+      "pinNumber": "22",
+      "netId": "net-716b93ab6ecae2eac734ee4afd37ed8f0107dfec9e1bbbe3026cd70672691e60",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-U1",
+      "pinNumber": "23",
+      "netId": "net-ccdd8d41edbac58e6d53310d1fccffd0f92fee7ae510446f885743c5226f1b30",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-U1",
+      "pinNumber": "24",
+      "netId": "net-b4a449c3201a792475aa911d16dd7714997d6ba789f0b16770357d0c251677cb",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-U1",
+      "pinNumber": "25",
+      "netId": "net-c89c45192f1af65640179292f1f8f0a3a35d1ca0df538578f5f74ae93d39d8e7",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-U1",
+      "pinNumber": "26",
+      "netId": "net-e3c4b3be56ec0e8e48c92811ff82fe14ccbbe2b780a407cf43a070b53aca9294",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-U1",
+      "pinNumber": "27",
+      "netId": "net-16e9799b5a570ba0df03c382bd4a51a9e66917736f796e6381c4607c63d86411",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-U1",
+      "pinNumber": "28",
+      "netId": "net-de5e48d53e6558a240741e356f8f4c1f1baa286d1a9713e8f87542665e5bb293",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-U1",
+      "pinNumber": "29",
+      "netId": "net-c22f69bc5ef610d415d3cdfbaec45e7854c134d474b74403ef8c93267420f37a",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-U1",
+      "pinNumber": "30",
+      "netId": "net-01513d5a83f844b7072d0fc42adadc899ff06db7b587ebf8279d6d48e9f6e91b",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-U1",
+      "pinNumber": "32",
+      "netId": "net-ac4c44eeab5d57e8476b38022e165cc5aec10ac00e675c2afb0cc799155f4c5b",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-U1",
+      "pinNumber": "33",
+      "netId": "net-1c09567ff92a39cbd7838d9b0cad5f3fbc3d68bd98f312f64c21c426e4d3aeeb",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-U1",
+      "pinNumber": "34",
+      "netId": "net-4fa9c745750ba4a175c10b7488e7f2ecff596b3e86ed114c86e79d3609266615",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-U1",
+      "pinNumber": "35",
+      "netId": "net-ccdd8d41edbac58e6d53310d1fccffd0f92fee7ae510446f885743c5226f1b30",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-U1",
+      "pinNumber": "36",
+      "netId": "net-b4a449c3201a792475aa911d16dd7714997d6ba789f0b16770357d0c251677cb",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-U1",
+      "pinNumber": "37",
+      "netId": "net-34ae97deaa9825bd81fe06d303b9d53e4d8b40a0d203c8578f6e9764a3711a92",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-U1",
+      "pinNumber": "38",
+      "netId": "net-154453f30cf020d5f8efba8bc4e4ecb7f973a2537fc8b75e331e1c1d1fc76eb1",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-U1",
+      "pinNumber": "39",
+      "netId": "net-9352a1eb04dfc52c98b2a871db61b1df28ba494c8ef90992482bca05f385b103",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-U1",
+      "pinNumber": "40",
+      "netId": "net-f4d3497dad1ed43a45ca44a41eeaebe17f62d08419b531a00a5e0f55c5fcf982",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-U1",
+      "pinNumber": "41",
+      "netId": "net-2f02b6519fedd3c89b7121c9eadd8efbafbe327a4f5bf3d32f1c001b73c49542",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-U1",
+      "pinNumber": "42",
+      "netId": "net-e5f4077aeb9560a3e6de9d3b6dcd3b4172b299801763b84061224b5cf923f5b5",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-U1",
+      "pinNumber": "43",
+      "netId": "net-a037a1a29ea5709531f3d2093105987660915c0d3d16ac2e6156c80dd6582ecf",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-U1",
+      "pinNumber": "44",
+      "netId": "net-0e7819b1c4ffc6ba3adae1211bc2fa3be052bd59de4a5e81e09c8287b87b97ca",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-U1",
+      "pinNumber": "47",
+      "netId": "net-ccdd8d41edbac58e6d53310d1fccffd0f92fee7ae510446f885743c5226f1b30",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-U1",
+      "pinNumber": "48",
+      "netId": "net-b4a449c3201a792475aa911d16dd7714997d6ba789f0b16770357d0c251677cb",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-U1",
+      "pinNumber": "49",
+      "netId": "net-ccdd8d41edbac58e6d53310d1fccffd0f92fee7ae510446f885743c5226f1b30",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-U1",
+      "pinNumber": "5",
+      "netId": "net-b57613b99510f83bcec6e35e3358380cb864a5c401969912add5caa74230d305",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-U1",
+      "pinNumber": "6",
+      "netId": "net-5168b9f7e9666b04b55cc1c4c977284772f34d736f8add412e3e30c11e0e99b8",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-U1",
+      "pinNumber": "7",
+      "netId": "net-a270e56acb75796c97d711509c372b021003a5d5f9f0754ea3a46420bd230ac5",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-U1",
+      "pinNumber": "8",
+      "netId": "net-ccdd8d41edbac58e6d53310d1fccffd0f92fee7ae510446f885743c5226f1b30",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-U1",
+      "pinNumber": "9",
+      "netId": "net-b4a449c3201a792475aa911d16dd7714997d6ba789f0b16770357d0c251677cb",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-U4",
+      "pinNumber": "1",
+      "netId": "net-de5e48d53e6558a240741e356f8f4c1f1baa286d1a9713e8f87542665e5bb293",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-U4",
+      "pinNumber": "10",
+      "netId": "net-a45edac3da4f9eef34c379d222eceedbf5e94c8c58d8e8241109c3a00adac688",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-U4",
+      "pinNumber": "11",
+      "netId": "net-ccdd8d41edbac58e6d53310d1fccffd0f92fee7ae510446f885743c5226f1b30",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-U4",
+      "pinNumber": "14",
+      "netId": "net-c89c45192f1af65640179292f1f8f0a3a35d1ca0df538578f5f74ae93d39d8e7",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-U4",
+      "pinNumber": "15",
+      "netId": "net-ccdd8d41edbac58e6d53310d1fccffd0f92fee7ae510446f885743c5226f1b30",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-U4",
+      "pinNumber": "16",
+      "netId": "net-e3c4b3be56ec0e8e48c92811ff82fe14ccbbe2b780a407cf43a070b53aca9294",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-U4",
+      "pinNumber": "17",
+      "netId": "net-ccdd8d41edbac58e6d53310d1fccffd0f92fee7ae510446f885743c5226f1b30",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-U4",
+      "pinNumber": "2",
+      "netId": "net-cc0a63156f8c07072bb683572468f02ed22af4cb646785f6c981163aceace05c",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-U4",
+      "pinNumber": "3",
+      "netId": "net-ccdd8d41edbac58e6d53310d1fccffd0f92fee7ae510446f885743c5226f1b30",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-U4",
+      "pinNumber": "4",
+      "netId": "net-b4a449c3201a792475aa911d16dd7714997d6ba789f0b16770357d0c251677cb",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-U4",
+      "pinNumber": "7",
+      "netId": "net-114f767b71ead940feae8dd82c865fa54b8b6a3764dc56aae00bf728c2966257",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-U4",
+      "pinNumber": "8",
+      "netId": "net-114f767b71ead940feae8dd82c865fa54b8b6a3764dc56aae00bf728c2966257",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-U4",
+      "pinNumber": "9",
+      "netId": "net-6f4d49ef305c2b34150388bce659b65008a44d96b5f7d2a879422dbd50d174a8",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-U6",
+      "pinNumber": "1",
+      "netId": "net-5aaa1fdcceb28e108b9433de5b43299f4f92b332a51ed55f0e04708c71d81412",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-U6",
+      "pinNumber": "2",
+      "netId": "net-ccdd8d41edbac58e6d53310d1fccffd0f92fee7ae510446f885743c5226f1b30",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-U6",
+      "pinNumber": "3",
+      "netId": "net-c8f0f5ec42eec2a1a3d2bce0468d728c58f87771d64508e4f9a1e6b517b07025",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-U6",
+      "pinNumber": "6",
+      "netId": "net-114f767b71ead940feae8dd82c865fa54b8b6a3764dc56aae00bf728c2966257",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-Y1",
+      "pinNumber": "1",
+      "netId": "net-b57613b99510f83bcec6e35e3358380cb864a5c401969912add5caa74230d305",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-Y1",
+      "pinNumber": "2",
+      "netId": "net-5168b9f7e9666b04b55cc1c4c977284772f34d736f8add412e3e30c11e0e99b8",
+      "kind": "netlist"
+    }
+  ],
+  "issues": [
+    {
+      "code": "unconnected-pin",
+      "severity": "warning",
+      "componentId": "cmp-J1",
+      "pinNumber": "A8",
+      "message": "J1 pin A8 has no net and no NC marker"
+    },
+    {
+      "code": "unconnected-pin",
+      "severity": "warning",
+      "componentId": "cmp-J1",
+      "pinNumber": "B8",
+      "message": "J1 pin B8 has no net and no NC marker"
+    },
+    {
+      "code": "unconnected-pin",
+      "severity": "warning",
+      "componentId": "cmp-J3",
+      "pinNumber": "3",
+      "message": "J3 pin 3 has no net and no NC marker"
+    },
+    {
+      "code": "unconnected-pin",
+      "severity": "warning",
+      "componentId": "cmp-J3",
+      "pinNumber": "4",
+      "message": "J3 pin 4 has no net and no NC marker"
+    },
+    {
+      "code": "unconnected-pin",
+      "severity": "warning",
+      "componentId": "cmp-J4",
+      "pinNumber": "3",
+      "message": "J4 pin 3 has no net and no NC marker"
+    },
+    {
+      "code": "unconnected-pin",
+      "severity": "warning",
+      "componentId": "cmp-J4",
+      "pinNumber": "4",
+      "message": "J4 pin 4 has no net and no NC marker"
+    },
+    {
+      "code": "unconnected-pin",
+      "severity": "warning",
+      "componentId": "cmp-SW10",
+      "pinNumber": "3",
+      "message": "SW10 pin 3 has no net and no NC marker"
+    },
+    {
+      "code": "unconnected-pin",
+      "severity": "warning",
+      "componentId": "cmp-SW6",
+      "pinNumber": "2",
+      "message": "SW6 pin 2 has no net and no NC marker"
+    },
+    {
+      "code": "unconnected-pin",
+      "severity": "warning",
+      "componentId": "cmp-SW6",
+      "pinNumber": "4",
+      "message": "SW6 pin 4 has no net and no NC marker"
+    },
+    {
+      "code": "unconnected-pin",
+      "severity": "warning",
+      "componentId": "cmp-SW7",
+      "pinNumber": "2",
+      "message": "SW7 pin 2 has no net and no NC marker"
+    },
+    {
+      "code": "unconnected-pin",
+      "severity": "warning",
+      "componentId": "cmp-SW7",
+      "pinNumber": "4",
+      "message": "SW7 pin 4 has no net and no NC marker"
+    },
+    {
+      "code": "unconnected-pin",
+      "severity": "warning",
+      "componentId": "cmp-SW8",
+      "pinNumber": "1",
+      "message": "SW8 pin 1 has no net and no NC marker"
+    },
+    {
+      "code": "unconnected-pin",
+      "severity": "warning",
+      "componentId": "cmp-SW8",
+      "pinNumber": "2",
+      "message": "SW8 pin 2 has no net and no NC marker"
+    },
+    {
+      "code": "unconnected-pin",
+      "severity": "warning",
+      "componentId": "cmp-SW8",
+      "pinNumber": "3",
+      "message": "SW8 pin 3 has no net and no NC marker"
+    },
+    {
+      "code": "unconnected-pin",
+      "severity": "warning",
+      "componentId": "cmp-SW8",
+      "pinNumber": "4",
+      "message": "SW8 pin 4 has no net and no NC marker"
+    },
+    {
+      "code": "unconnected-pin",
+      "severity": "warning",
+      "componentId": "cmp-SW8",
+      "pinNumber": "5",
+      "message": "SW8 pin 5 has no net and no NC marker"
+    },
+    {
+      "code": "unconnected-pin",
+      "severity": "warning",
+      "componentId": "cmp-SW8",
+      "pinNumber": "6",
+      "message": "SW8 pin 6 has no net and no NC marker"
+    },
+    {
+      "code": "unconnected-pin",
+      "severity": "warning",
+      "componentId": "cmp-SW9",
+      "pinNumber": "3",
+      "message": "SW9 pin 3 has no net and no NC marker"
+    },
+    {
+      "code": "unconnected-pin",
+      "severity": "warning",
+      "componentId": "cmp-U1",
+      "pinNumber": "14",
+      "message": "U1 pin 14 has no net and no NC marker"
+    },
+    {
+      "code": "unconnected-pin",
+      "severity": "warning",
+      "componentId": "cmp-U1",
+      "pinNumber": "15",
+      "message": "U1 pin 15 has no net and no NC marker"
+    },
+    {
+      "code": "unconnected-pin",
+      "severity": "warning",
+      "componentId": "cmp-U1",
+      "pinNumber": "19",
+      "message": "U1 pin 19 has no net and no NC marker"
+    },
+    {
+      "code": "unconnected-pin",
+      "severity": "warning",
+      "componentId": "cmp-U1",
+      "pinNumber": "20",
+      "message": "U1 pin 20 has no net and no NC marker"
+    },
+    {
+      "code": "unconnected-pin",
+      "severity": "warning",
+      "componentId": "cmp-U1",
+      "pinNumber": "3",
+      "message": "U1 pin 3 has no net and no NC marker"
+    },
+    {
+      "code": "unconnected-pin",
+      "severity": "warning",
+      "componentId": "cmp-U1",
+      "pinNumber": "31",
+      "message": "U1 pin 31 has no net and no NC marker"
+    },
+    {
+      "code": "unconnected-pin",
+      "severity": "warning",
+      "componentId": "cmp-U1",
+      "pinNumber": "4",
+      "message": "U1 pin 4 has no net and no NC marker"
+    },
+    {
+      "code": "unconnected-pin",
+      "severity": "warning",
+      "componentId": "cmp-U1",
+      "pinNumber": "45",
+      "message": "U1 pin 45 has no net and no NC marker"
+    },
+    {
+      "code": "unconnected-pin",
+      "severity": "warning",
+      "componentId": "cmp-U1",
+      "pinNumber": "46",
+      "message": "U1 pin 46 has no net and no NC marker"
+    },
+    {
+      "code": "unconnected-pin",
+      "severity": "warning",
+      "componentId": "cmp-U4",
+      "pinNumber": "12",
+      "message": "U4 pin 12 has no net and no NC marker"
+    },
+    {
+      "code": "unconnected-pin",
+      "severity": "warning",
+      "componentId": "cmp-U4",
+      "pinNumber": "13",
+      "message": "U4 pin 13 has no net and no NC marker"
+    },
+    {
+      "code": "unconnected-pin",
+      "severity": "warning",
+      "componentId": "cmp-U4",
+      "pinNumber": "5",
+      "message": "U4 pin 5 has no net and no NC marker"
+    },
+    {
+      "code": "unconnected-pin",
+      "severity": "warning",
+      "componentId": "cmp-U4",
+      "pinNumber": "6",
+      "message": "U4 pin 6 has no net and no NC marker"
+    },
+    {
+      "code": "unconnected-pin",
+      "severity": "warning",
+      "componentId": "cmp-U6",
+      "pinNumber": "4",
+      "message": "U6 pin 4 has no net and no NC marker"
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+﻿make: Entering directory 'E:/6_harness/car-edc/f4_vcp_dash/build-gcc'
+
+--- f4_vcp_dash build OK --------------------------------------
+   text	   data	    bss	    dec	    hex	filename
+  61972	    572	  80316	 142860	  22e0c	build/f4_vcp_dash.elf
+  board: val (-DBOARD_SELECT=1)
+  audio: off ()
+  engine: off
+  race  : off ()
+  elf : build/f4_vcp_dash.elf
+  bin : build/f4_vcp_dash.bin
+  hex : build/f4_vcp_dash.hex
+---------------------------------------------------------------
+make: Leaving directory 'E:/6_harness/car-edc/f4_vcp_dash/build-gcc'
+make: Entering directory 'E:/6_harness/car-edc/f4_vcp_dash/build-gcc'
+
+--- f4_vcp_dash build OK --------------------------------------
+   text	   data	    bss	    dec	    hex	filename
+  71008	    608	  70080	 141696	  22980	build_race/f4_vcp_dash_race_f411.elf
+  board: val (-DBOARD_SELECT=1)
+  audio: off ()
+  engine: off
+  race  : on (-DRACE_DEMO)
+  elf : build_race/f4_vcp_dash_race_f411.elf
+  bin : build_race/f4_vcp_dash_race_f411.bin
+  hex : build_race/f4_vcp_dash_race_f411.hex
+---------------------------------------------------------------
+make: Leaving directory 'E:/6_harness/car-edc/f4_vcp_dash/build-gcc'
+make: Entering directory 'E:/6_harness/car-edc/f4_vcp_dash/build-gcc'
+
+--- f4_vcp_dash build OK --------------------------------------
+   text	   data	    bss	    dec	    hex	filename
+  61528	    564	  80276	 142368	  22c20	build_formal/f4_vcp_dash.elf
+  board: formal (-DBOARD_SELECT=2)
+  audio: off ()
+  engine: off
+  race  : off ()
+  elf : build_formal/f4_vcp_dash.elf
+  bin : build_formal/f4_vcp_dash.bin
+  hex : build_formal/f4_vcp_dash.hex
+---------------------------------------------------------------
+make: Leaving directory 'E:/6_harness/car-edc/f4_vcp_dash/build-gcc'
+make: Entering directory 'E:/6_harness/car-edc/f4_vcp_dash/build-gcc'
+
+--- f4_vcp_dash build OK --------------------------------------
+   text	   data	    bss	    dec	    hex	filename
+  71004	    608	  70080	 141692	  2297c	build_formal_race/f4_vcp_dash_race_f411.elf
+  board: formal (-DBOARD_SELECT=2)
+  audio: off ()
+  engine: off
+  race  : on (-DRACE_DEMO)
+  elf : build_formal_race/f4_vcp_dash_race_f411.elf
+  bin : build_formal_race/f4_vcp_dash_race_f411.bin
+  hex : build_formal_race/f4_vcp_dash_race_f411.hex
+---------------------------------------------------------------
+make: Leaving directory 'E:/6_harness/car-edc/f4_vcp_dash/build-gcc'

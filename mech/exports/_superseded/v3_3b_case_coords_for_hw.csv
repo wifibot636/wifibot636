@@ -1,0 +1,24 @@
+# car-edc V3.3b deck-control coordinates for hw-eda (case / board / EDA frames, mm)
+# frames: CASE origin = front lower-left, +x right, +y up (towards the screen), z 0=back 22=front
+#         board_x = case_x - 30 ; board_y = case_y - 20   (no rotation, no mirror)
+#         eda_x   = board_x + 27.5 ; eda_y = 17.5 - board_y
+# PCB 55 x 35 R2 centred at case (30,20) -> board (0,0) -> eda (27.5,17.5)
+# v3.3b = v3.3 with the dial shifted right so the disc / encoder body no longer
+# overlap the inward envelopes of the left-wall parts J1 (USB-C, x<=8.5) and
+# SW1 (power slide, x<=10.5).  Shell geometry unchanged.
+item,case_x,case_y,board_x,board_y,eda_x,eda_y,size_or_note
+SW8_DIAL_center,18.25,8.7,-11.75,-11.3,15.75,28.8,"disc D14.5 x2.0 z20-22; body 11.1x10 z18-20; body bbox case x12.7-23.8 y3.7-13.7; dial axis +z (flat on PCB front)"
+SW8_DIAL_keepout,18.25,8.7,-11.75,-11.3,15.75,28.8,"keep-out circle r7.55 (disc r7.25 + 0.3); no components above PCB inside"
+SW8_ENC_BODY_bbox,18.25,8.7,-11.75,-11.3,15.75,28.8,"expected footprint bbox x12.7-23.8 / y3.7-13.7; leave >=0.5 to SW1 body at x=10.5"
+SW10_BRAKE,30.0,9.0,0.0,-11.0,27.5,28.5,"body rotated 90 deg = 5.8(x) x 12.8(y), z18-25.3; body bbox x27.1-32.9 y2.6-15.4"
+SW10_BRAKE_lever,30.0,9.0,0.0,-11.0,27.5,28.5,"printed lever arm +y: y9.0->14.9, width 4.0 (x28-32), z25.3-31.3; tip 1.6 below screen frame (y16.5)"
+SW9_THROTTLE,50.0,9.0,20.0,-11.0,47.5,28.5,"body rotated 90 deg = 5.8(x) x 12.8(y), z18-25.3; body bbox x47.1-52.9 y2.6-15.4"
+SW9_THROTTLE_lever,50.0,9.0,20.0,-11.0,47.5,28.5,"printed lever arm +y: y9.0->14.9, width 4.0 (x48-52), z25.3-31.3"
+SW6_IGNITION,36.5,12.5,6.5,-7.5,34.0,25.0,"tact TS-1187A-B-I-B 5.1x5.1 H4.5, cap top z22.5; bbox x33.95-39.05 y9.95-15.05"
+SW7_MODE,41.5,5.5,11.5,-14.5,39.0,32.0,"tact TS-1187A-B-I-B 5.1x5.1 H4.5, cap top z22.5; bbox x38.95-44.05 y2.95-8.05"
+LEFT_J1_USB_C16P,2.5,6.5,-27.5,-13.5,0.0,31.0,"16P recept, opening 9.0x3.5 (y4.75-8.25, z16-19.5), body inward to x=8.5, z18-21.5"
+LEFT_SW1_POWER_SLIDE,2.5,14.0,-27.5,-6.0,0.0,23.5,"slide switch 13x6, opening footprint y11-17, body inward to x=10.5, z18-23; 13mm axis orientation to confirm"
+NOTE_collision,"encoder body x_min 12.7 vs SW1 x<=10.5 -> 2.2 clear; disc x_min 11.0 -> 0.5 clear; disc vs J1 2.5 clear; disc vs brake body 1.6 clear"
+NOTE_spacing,"ignition-brake body 1.05 / ignition-brake lever sweep 1.45 / mode-throttle body 3.05 / tact pair 1.9"
+NOTE_deleted,"V1/V2 keys SW2 SW3 SW12 SW13 and J3 remain DELETED on the V3 board"
+NOTE_shell,"shell identical to v3.2-A (60x40x22, 2xM2 (4.7,36)/(55.3,36), USB-C + power switch left wall, SWD window case y13.4-26.6)"

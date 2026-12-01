@@ -1,0 +1,3 @@
+﻿
+{"ok":true,"value":{"ok":true,"errors":[],"touched":["copperThickness1oz:Board Outline","copperThickness1oz:Slot Region","copperThickness2oz:Board Outline","copperThickness2oz:Slot Region"],"ruleSave":true,"save":true,"total":262,"byType":{"Connection Error | SMD Pad":249,"Connection Error | TH Pad":10,"Connection Error | ":3},"nonConn":[],"pass":false},"logs":[],"durationMs":9179}
+

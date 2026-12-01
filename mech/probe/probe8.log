@@ -1,0 +1,22 @@
+probe8
+[ 2.87s] == A plain rectangle via CreateLine ==
+[ 3.06s]   select '前视基准面' -> True
+[ 4.00s]   created=[True, True, True, True] lines=4 regions=1
+[ 4.75s]   rect4: extrude=<COMObject <unknown>> fc=20 activesk=None
+[ 4.75s] == B centered rectangle ==
+[ 5.29s]   select '前视基准面' -> True
+[ 7.41s]   lines=6 regions=1
+[ 8.20s]   centerrect: extrude=<COMObject <unknown>> fc=22 activesk=None
+[ 8.20s] == C 12-gon via CreateLine, positive coords ==
+[ 8.25s]   select '前视基准面' -> True
+[ 9.97s]   created=[True, True, True, True, True, True, True, True, True, True, True, True] lines=12 regions=1
+[10.45s]   12gon: extrude=<COMObject <unknown>> fc=24 activesk=None
+[10.46s] == D rounded rect with CreateArc ==
+[10.52s]   select '前视基准面' -> True
+[11.35s]   arc a_br dir=1 ok
+[11.40s]   arc a_tr dir=1 ok
+[11.44s]   arc a_tl dir=1 ok
+[11.50s]   arc a_bl dir=1 ok
+[11.59s]   lines=4 arcs=4 regions=1
+[11.80s]   roundrect: extrude=None fc=25 activesk=<COMObject <unknown>>
+[11.80s] DONE

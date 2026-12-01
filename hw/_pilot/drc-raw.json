@@ -1,0 +1,5447 @@
+﻿{
+  "id": "req_207",
+  "ok": true,
+  "result": {
+    "passed": true,
+    "nativePassed": true,
+    "strict": false,
+    "fatal": 0,
+    "summary": {
+      "fatal": 0,
+      "error": 0,
+      "warn": 325,
+      "info": 0,
+      "unknown": 0,
+      "total": 325
+    },
+    "violations": [
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "ONENETNAME",
+        "raw": {
+          "net": "VCAP、VCAP",
+          "primitives": [
+            {
+              "name": "$5N24",
+              "primitiveId": "d2754b1721056f0a",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "ONENETNAME",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "OBJECTOUTSIDESHEET",
+        "raw": {
+          "primitives": [
+            {
+              "name": "VSYS",
+              "primitiveId": "edafd24f8beb1c81",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "OBJECTOUTSIDESHEET",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "C29",
+              "primitiveId": "4ef7864785169cd7",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "C5",
+              "primitiveId": "2cfa3d5b9e0b6463",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "C17",
+              "primitiveId": "bd5671ff1d2c880b",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "C19",
+              "primitiveId": "3fed7a9a991988be",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "C31",
+              "primitiveId": "dc09213b6df5448e",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "C6",
+              "primitiveId": "6d496f478035692b",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "C7",
+              "primitiveId": "a25cd5af4dffa112",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "C9",
+              "primitiveId": "0b59a751cde2230a",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "C10",
+              "primitiveId": "f50101a9f9bd7d1b",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "C11",
+              "primitiveId": "5027a371fc49b2b4",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "C12",
+              "primitiveId": "273794f5efe399d4",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "C13",
+              "primitiveId": "5abc097227cef509",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "C14",
+              "primitiveId": "cd28be04d7b1f0e1",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "C18",
+              "primitiveId": "f2dfe3221b042dd2",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "C20",
+              "primitiveId": "13a069090da54804",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "C21",
+              "primitiveId": "9c56fd23446da4db",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "C22",
+              "primitiveId": "3023d68651257fe9",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "C23",
+              "primitiveId": "27aecc00fd40e7b8",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "C24",
+              "primitiveId": "770429b5884bd251",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "C25",
+              "primitiveId": "aab0b2c21c2853b0",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "C26",
+              "primitiveId": "2918a041ab9a9c06",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "C27",
+              "primitiveId": "e1c8b19f22bbc0aa",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "C30",
+              "primitiveId": "e1db96dea166ee6d",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "SW1",
+              "primitiveId": "4acc9684c21796ce",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "D1",
+              "primitiveId": "521adff5cbadf6ce",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "D3",
+              "primitiveId": "d3b6115e45076fef",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "C15",
+              "primitiveId": "cfd0b63e5f769468",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "C16",
+              "primitiveId": "39725a8c1379e9fc",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "D2",
+              "primitiveId": "1c83327f0bdb9799",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "D4",
+              "primitiveId": "32c57bd7eaadb22a",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "D5",
+              "primitiveId": "b01513158582abf8",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "C1",
+              "primitiveId": "3350bdd938ce10d2",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "C2",
+              "primitiveId": "b5439a7164c1f01b",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "C4",
+              "primitiveId": "6b43283885632579",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "C28",
+              "primitiveId": "f406aeb07263a3fb",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "C8",
+              "primitiveId": "af0f18517edc115e",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "Y1",
+              "primitiveId": "45fcf1b629ccb75f",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "D6",
+              "primitiveId": "a15d9a03ddde5284",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "C3",
+              "primitiveId": "daddafbbe560a5b5",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "R1",
+              "primitiveId": "1da8736b600c834a",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "R2",
+              "primitiveId": "be57ec5d3c8aace2",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "R15",
+              "primitiveId": "bf746180bc185d62",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "R17",
+              "primitiveId": "b4f5c45d361c0700",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "R18",
+              "primitiveId": "58b446767fedcfd6",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "R19",
+              "primitiveId": "90f51edea5941bdf",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "R20",
+              "primitiveId": "c261843c1f03d2e0",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "R3",
+              "primitiveId": "7bd2e951069c105f",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "R4",
+              "primitiveId": "d59bfb6ed7141e00",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "R5",
+              "primitiveId": "8ff96a919834cc8d",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "R16",
+              "primitiveId": "83dd678df92deafb",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "R6",
+              "primitiveId": "18521593a414b61e",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "R7",
+              "primitiveId": "779ac06dba94416e",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "R8",
+              "primitiveId": "b104b9ed8771b1b7",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "R9",
+              "primitiveId": "d17e9e8297c76a90",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "R10",
+              "primitiveId": "480667931f105273",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "R11",
+              "primitiveId": "46693da145823953",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "R12",
+              "primitiveId": "23e6a41033d4a4ec",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "R13",
+              "primitiveId": "bff5e1f0d815896d",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "R14",
+              "primitiveId": "4341c536ec8e7bf4",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "R21",
+              "primitiveId": "e42aaac39fafcbf2",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "VBUS_5V",
+              "primitiveId": "a790cc48316d5901",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "VBUS_5V",
+              "primitiveId": "1c592f3a6c78e218",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "VBUS_5V",
+              "primitiveId": "12f9d57d3ce171b8",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "VBUS_5V",
+              "primitiveId": "0f8107f7ddef98be",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "VBUS_5V",
+              "primitiveId": "e25e05a17527fff5",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "VBUS_5V",
+              "primitiveId": "95d7d21e4ae6029d",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "VBUS_5V",
+              "primitiveId": "0d231b73a462b280",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "VBUS_5V",
+              "primitiveId": "90d9b26c9c97a9fd",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "VBUS_5V",
+              "primitiveId": "0f02a3e856daef51",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "VBUS_5V",
+              "primitiveId": "cc7dd98a56a264b0",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "VBUS_5V",
+              "primitiveId": "0abdd8bb47dd4595",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "VBUS_5V",
+              "primitiveId": "152f5249b301e523",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "BAT_RAW",
+              "primitiveId": "d91bf344d4a3f6e0",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "BAT_RAW",
+              "primitiveId": "7dc1afbdf7ab17e1",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "BAT_RAW",
+              "primitiveId": "9fada02f6b8cec3f",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "BAT_RAW",
+              "primitiveId": "1af87a3df053e2b5",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "BAT_RAW",
+              "primitiveId": "dead2c3686a98d12",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "BAT_RAW",
+              "primitiveId": "ef0dc6401059c52a",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "VSYS",
+              "primitiveId": "0789aad011b29a27",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "VSYS",
+              "primitiveId": "edafd24f8beb1c81",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "VSYS",
+              "primitiveId": "a3477066784e954f",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "VSYS",
+              "primitiveId": "3a22e2e5c946c0c0",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "VSYS",
+              "primitiveId": "ab9007515d7a7f3b",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "VCAP",
+              "primitiveId": "d2754b1721056f0a",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "VSYS",
+              "primitiveId": "ca992e0f607850e8",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "VSYS",
+              "primitiveId": "308b753901a5c1dd",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "VSYS",
+              "primitiveId": "3fda65b67f25c193",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "VSYS",
+              "primitiveId": "4c69443a987d635d",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "VSYS",
+              "primitiveId": "384e2c34eae23174",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "SYS",
+              "primitiveId": "a6b03258cf161250",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "SYS",
+              "primitiveId": "fc999e57e038aeae",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "SYS",
+              "primitiveId": "847f49e5dae523b8",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "SYS",
+              "primitiveId": "2c1a5f4089aa656a",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "SYS",
+              "primitiveId": "925edd73b8ed2f9e",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "GATE",
+              "primitiveId": "5fb1e03ffd7c4d2a",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "GATE",
+              "primitiveId": "3f8a093fb227e3e9",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "GATE",
+              "primitiveId": "5352d382c197ad6a",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "B_MINUS",
+              "primitiveId": "3efc034a8e2a7b1c",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "B_MINUS",
+              "primitiveId": "7f9ffdcfdf4524e9",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "B_MINUS",
+              "primitiveId": "312e94522a776319",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "B_MINUS",
+              "primitiveId": "01a46eb7c56b46e8",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "3V3",
+              "primitiveId": "f8c540d8c5662954",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "3V3",
+              "primitiveId": "a39c61587a457e23",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "3V3",
+              "primitiveId": "11673e68ad17369a",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "3V3",
+              "primitiveId": "ee2072f5f1e7da93",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "3V3",
+              "primitiveId": "14468b2654aff658",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "3V3",
+              "primitiveId": "4e61b6be21c064b5",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "3V3",
+              "primitiveId": "9cc367bba232d640",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "3V3",
+              "primitiveId": "6364463a7d18bf0e",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "3V3",
+              "primitiveId": "c4d1df2d7753a02e",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "3V3",
+              "primitiveId": "1a965ceebca78400",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "3V3",
+              "primitiveId": "1a0eccf40a75d90a",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "3V3",
+              "primitiveId": "01597ff5c6a2baa3",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "3V3",
+              "primitiveId": "d57c48aff545ef81",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "3V3",
+              "primitiveId": "51cb76210a9ed1c9",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "3V3",
+              "primitiveId": "f67e8225d6aca8d8",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "3V3",
+              "primitiveId": "5684daada3d6f2e6",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "3V3",
+              "primitiveId": "a877453fe16a064a",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "3V3",
+              "primitiveId": "86c11af29ca492cf",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "3V3",
+              "primitiveId": "da6072695d6fbb6b",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "3V3",
+              "primitiveId": "e7010746fb65a173",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "3V3",
+              "primitiveId": "7cd37eb7ef58e71a",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "3V3",
+              "primitiveId": "88ecdfe8ad5d9542",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "3V3",
+              "primitiveId": "139c43f2978f2507",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "3V3",
+              "primitiveId": "7e58b88ac810f373",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "3V3",
+              "primitiveId": "c86e20918e2ab400",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "3V3",
+              "primitiveId": "95b082f5b31341cd",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "3V3",
+              "primitiveId": "f5c778e5c2451117",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "CE_N",
+              "primitiveId": "0df0a21eb4764382",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "CE_N",
+              "primitiveId": "60e561d7027e5d11",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "CE_N",
+              "primitiveId": "d790e0c94d6b3dcc",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "PROT_VDD",
+              "primitiveId": "e1f5b07515dd492e",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "PROT_VDD",
+              "primitiveId": "ea6fe8578da85c54",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "PROT_VDD",
+              "primitiveId": "d6e6d0982086e65a",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "PROT_VM",
+              "primitiveId": "9ce207ad48bec06c",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "PROT_VM",
+              "primitiveId": "be807584ff8ae16c",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "PROT_DOUT",
+              "primitiveId": "7407c292cab2c279",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "PROT_DOUT",
+              "primitiveId": "14b57ee072af81e3",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "PROT_COUT",
+              "primitiveId": "a61a745aebb62639",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "PROT_COUT",
+              "primitiveId": "c1a3c6e0aa10b609",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "PROT_D",
+              "primitiveId": "376058a1a255eb38",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "PROT_D",
+              "primitiveId": "874e7eb4fbfb9729",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "VBUS_DET",
+              "primitiveId": "c1ba679dbc1956ef",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "VBUS_DET",
+              "primitiveId": "26fef4e29ce0dbe6",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "VBUS_DET",
+              "primitiveId": "20c08a49bd8fa1e8",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "VBUS_DET",
+              "primitiveId": "0add1fbc0c10e5f9",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "PROG_2K4",
+              "primitiveId": "520f861e32cf12cb",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "PROG_2K4",
+              "primitiveId": "8e26e4ab7b99d8f7",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "CHRG_A",
+              "primitiveId": "204c466788e65f94",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "CHRG_A",
+              "primitiveId": "bcceb48b6c7122f0",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "STDBY_A",
+              "primitiveId": "c8fe3fa8cf54d8fe",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "STDBY_A",
+              "primitiveId": "1c8a822ffd0ab170",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "CHRG_N",
+              "primitiveId": "8aea2ebf75366011",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "CHRG_N",
+              "primitiveId": "3879fc8ea154bd25",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "STDBY_N",
+              "primitiveId": "50753c87b0a1273a",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "STDBY_N",
+              "primitiveId": "77e17e40426a7563",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "NRST",
+              "primitiveId": "0ceac0831b15b15d",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "NRST",
+              "primitiveId": "544c18a84d43798f",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "NRST",
+              "primitiveId": "85950043ff2cb056",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "NRST",
+              "primitiveId": "3d80c4c9e3daaad4",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "BOOT0",
+              "primitiveId": "0c2fcdc247490019",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "BOOT0",
+              "primitiveId": "c7521f93754106a9",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "BOOT0",
+              "primitiveId": "8cb312c98d30d6e4",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "VCAP",
+              "primitiveId": "83dfc78b1445bcfd",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "OSC_IN",
+              "primitiveId": "a2ad733441f80336",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "OSC_IN",
+              "primitiveId": "d3c5978b0269bc86",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "OSC_IN",
+              "primitiveId": "c3391c58d55709ef",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "OSC_OUT",
+              "primitiveId": "ad00f4f13d9245ea",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "OSC_OUT",
+              "primitiveId": "aeefa3538dea124f",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "OSC_OUT",
+              "primitiveId": "e75b7590ff1e598c",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "USB_DP",
+              "primitiveId": "71f9676dc5340f29",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "USB_DP",
+              "primitiveId": "da96967445b43bb8",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "USB_DP",
+              "primitiveId": "614041362e1b5fd9",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "USB_DM",
+              "primitiveId": "c6a8a16b4add233d",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "USB_DM",
+              "primitiveId": "b23124e59f27493c",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "USB_DM",
+              "primitiveId": "67d5d811b85129ef",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "SWDIO",
+              "primitiveId": "e078b584a10eb79b",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "SWDIO",
+              "primitiveId": "a138d1958c18f661",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "SWCLK",
+              "primitiveId": "2df9c90e68e927dd",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "SWCLK",
+              "primitiveId": "980df1c4c4ca4a3d",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "CC1",
+              "primitiveId": "6e85b114bb93101b",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "CC1",
+              "primitiveId": "6a36eff1381dd24f",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "CC2",
+              "primitiveId": "36ddb1652ca278cd",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "CC2",
+              "primitiveId": "94c26a52fcbe531c",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "BAT_SENSE",
+              "primitiveId": "8a7eba8da7fe8da9",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "BAT_SENSE",
+              "primitiveId": "eea238aab8ab225d",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "BAT_SENSE",
+              "primitiveId": "9014af004559c6b5",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "BAT_SENSE",
+              "primitiveId": "acb2f158775a7cb4",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "I2S_BCLK",
+              "primitiveId": "c805f98123f027f5",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "I2S_BCLK",
+              "primitiveId": "89350f91006db50d",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "I2S_LRCK",
+              "primitiveId": "1604cdbcbca1cc5e",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "I2S_LRCK",
+              "primitiveId": "28ef6137a83e91e9",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "I2S_DIN",
+              "primitiveId": "4ca1c0c07c231ca4",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "I2S_DIN",
+              "primitiveId": "81b68849ba92bddb",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "GAIN",
+              "primitiveId": "4657980347823203",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "GAIN",
+              "primitiveId": "74ee0978c08281d6",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "SPK_P",
+              "primitiveId": "91205700ad255491",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "SPK_P",
+              "primitiveId": "b14b95d4a6465e07",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "SPK_N",
+              "primitiveId": "6dacef18554c09d3",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "SPK_N",
+              "primitiveId": "f09dae130b4ba3dd",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "LCD_SCK",
+              "primitiveId": "2864cda5b5544aad",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "LCD_SCK",
+              "primitiveId": "7ef96a4d435c229b",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "LCD_MOSI",
+              "primitiveId": "18e45c53d8be9750",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "LCD_MOSI",
+              "primitiveId": "185caf0f5f7d5a19",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "LCD_RST",
+              "primitiveId": "822f97a1e4ae8900",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "LCD_RST",
+              "primitiveId": "c34b6a9b58edd0ab",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "LCD_RST",
+              "primitiveId": "a6c1b9751e695cae",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "LCD_DC",
+              "primitiveId": "382c444c3ecea26e",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "LCD_DC",
+              "primitiveId": "649c54f3fcf52aad",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "LCD_CS",
+              "primitiveId": "004807a81d71c343",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "LCD_CS",
+              "primitiveId": "d98f6abac4164b25",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "LCD_PWR",
+              "primitiveId": "9e6ed69dcad1941d",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "LCD_PWR",
+              "primitiveId": "cc8b35d8e185be99",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "LCD_BSW",
+              "primitiveId": "3ec2bd201210e3e8",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "LCD_BSW",
+              "primitiveId": "41bafa9261728e25",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "LCD_LEDA",
+              "primitiveId": "725dfdd5d1ea19c0",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "LCD_LEDA",
+              "primitiveId": "0e133827cc007007",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "LCD_LEDP",
+              "primitiveId": "faed47112ea0d1fb",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "LCD_LEDP",
+              "primitiveId": "0f3020628e2cfed1",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "LED_R",
+              "primitiveId": "82b539d2d18e5957",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "LED_R",
+              "primitiveId": "0b1704f108c6fc17",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "LED_G",
+              "primitiveId": "055b37cbf21b4541",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "LED_G",
+              "primitiveId": "5d7767e58d4af8c5",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "LED_B",
+              "primitiveId": "948fd68149c181b4",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "LED_B",
+              "primitiveId": "b732647fec075396",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "LEDR_K",
+              "primitiveId": "00bc6426b3c2e622",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "LEDR_K",
+              "primitiveId": "d25008fda4f33567",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "LEDG_K",
+              "primitiveId": "a5df2bec301d9a8d",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "LEDG_K",
+              "primitiveId": "f910d2bd8d1b9043",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "LEDB_K",
+              "primitiveId": "1dc5227c37f08d60",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "LEDB_K",
+              "primitiveId": "3116fb62e17dc3cd",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "BTN_THROTTLE",
+              "primitiveId": "853c4c8abd0fede0",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "BTN_THROTTLE",
+              "primitiveId": "a93e3dd306c81a22",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "BTN_THROTTLE",
+              "primitiveId": "c4ba5a09b4b4779c",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "BTN_BRAKE",
+              "primitiveId": "ddd5d53d40228381",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "BTN_BRAKE",
+              "primitiveId": "e7878af9352caa21",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "BTN_BRAKE",
+              "primitiveId": "b294d957c89baa01",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "BTN_START",
+              "primitiveId": "da7724cf75c7add4",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "BTN_START",
+              "primitiveId": "97f178ae3f0653d9",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "BTN_START",
+              "primitiveId": "88a874b6e7103504",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "BTN_MODE",
+              "primitiveId": "230a5530e98a31ff",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "BTN_MODE",
+              "primitiveId": "26eef83cede279fe",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "ENC_A",
+              "primitiveId": "8c68b4d927c8ff14",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "ENC_A",
+              "primitiveId": "9154fe1e866e52d6",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "ENC_B",
+              "primitiveId": "e7c8fd2069d0789d",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "ENC_B",
+              "primitiveId": "5685b6c029940c74",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "ENC_SW",
+              "primitiveId": "f66444b3b7bd75e7",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "ENC_SW",
+              "primitiveId": "fc08ff4111609318",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "GND",
+              "primitiveId": "63ab6e2e1ee975c7",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "GND",
+              "primitiveId": "53ccf0b0fa4084ab",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "GND",
+              "primitiveId": "b11dfb41d087b0f8",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "GND",
+              "primitiveId": "81b144e616afd2d5",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "GND",
+              "primitiveId": "64370f44dde6ff3c",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "GND",
+              "primitiveId": "31d13ffaa2a1d6f4",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "GND",
+              "primitiveId": "abfd67588f95465f",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "GND",
+              "primitiveId": "981831ba400b70af",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "GND",
+              "primitiveId": "8f8892ff98e8fae5",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "GND",
+              "primitiveId": "f1b47036a0828b6f",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "GND",
+              "primitiveId": "6f21b54b8b28fa50",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "GND",
+              "primitiveId": "dab3567c1ab1be24",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "GND",
+              "primitiveId": "a77702bf85e03991",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "GND",
+              "primitiveId": "1145003eaf4576da",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "GND",
+              "primitiveId": "f8d6c279194faf10",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "GND",
+              "primitiveId": "c67c6e486dd00f30",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "GND",
+              "primitiveId": "14a205772e6f9e71",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "GND",
+              "primitiveId": "73f81fe269d2dea5",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "GND",
+              "primitiveId": "4f7560f4f411c4a0",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "GND",
+              "primitiveId": "1c5c67938db6f544",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "GND",
+              "primitiveId": "47f7f182ac64c3bf",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "GND",
+              "primitiveId": "a8c77debe8d14084",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "GND",
+              "primitiveId": "47ca4511845cd8bc",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "GND",
+              "primitiveId": "622a7d54c2af5d6f",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "GND",
+              "primitiveId": "98124fe93269bc98",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "GND",
+              "primitiveId": "0acbf052fe190f3a",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "GND",
+              "primitiveId": "bde13b885290940f",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "GND",
+              "primitiveId": "b01b7c86d451fc79",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "GND",
+              "primitiveId": "c1e980a04cc77f09",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "GND",
+              "primitiveId": "e2c420c802da0829",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "GND",
+              "primitiveId": "dc76b351fafaed52",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "GND",
+              "primitiveId": "487f1430978b191f",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "GND",
+              "primitiveId": "1301de6bdadefa41",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "GND",
+              "primitiveId": "65b537760f2c6958",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "GND",
+              "primitiveId": "d4f668b1a22af7ca",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "GND",
+              "primitiveId": "c50420673b468790",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "GND",
+              "primitiveId": "b15c513aefe9be5e",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "GND",
+              "primitiveId": "b804efed820b7a95",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "GND",
+              "primitiveId": "7f2151e1de04d57a",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "GND",
+              "primitiveId": "58d1b911160670a9",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "GND",
+              "primitiveId": "6b8a91f3cc4a6780",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "GND",
+              "primitiveId": "c44d50bf47af912d",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "GND",
+              "primitiveId": "3b62652f31b1afdd",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "GND",
+              "primitiveId": "afbe9f0257b559d3",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "GND",
+              "primitiveId": "b31cc2f84fade942",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "GND",
+              "primitiveId": "7538fe8c7072acc1",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "GND",
+              "primitiveId": "8651232a11640596",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "GND",
+              "primitiveId": "f578cddecd9462fc",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "GND",
+              "primitiveId": "5f78bfef6a6974f9",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "GND",
+              "primitiveId": "8aca5687063d224f",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "GND",
+              "primitiveId": "921a0b8dd4b6e7b9",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "GND",
+              "primitiveId": "67663306ba10f37c",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "GND",
+              "primitiveId": "d818114c98f96e57",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "GND",
+              "primitiveId": "af6363ae98868cc6",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "GND",
+              "primitiveId": "afdf2426ea6dc032",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "GND",
+              "primitiveId": "7d4d0368783246c5",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "GND",
+              "primitiveId": "8a66a1e49d7f699f",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "GND",
+              "primitiveId": "11301443a0a013a7",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "GND",
+              "primitiveId": "b9bc45d4a642ac44",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "GND",
+              "primitiveId": "f20338f0d72124c2",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "GND",
+              "primitiveId": "b822ca7e7c93d3c1",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "GND",
+              "primitiveId": "0b6813478e09c8ef",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "GND",
+              "primitiveId": "55cbbe675af65f9c",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "GND",
+              "primitiveId": "eb88c25bb2d4e8c9",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "GND",
+              "primitiveId": "ba8086e335bf465f",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "GND",
+              "primitiveId": "b8c86d9185e11768",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "GND",
+              "primitiveId": "8b094245fff318e2",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "GND",
+              "primitiveId": "26d53e710e00458c",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "GND",
+              "primitiveId": "b2af7d6f98d0fa69",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "GND",
+              "primitiveId": "bae64e6836cc056a",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "GND",
+              "primitiveId": "fee1dbb028b5b770",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "raw": {
+          "primitives": [
+            {
+              "name": "GND",
+              "primitiveId": "8dcb5356c5c617e7",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "NETOBJECTONGRID",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "ATTRMATCHCODE",
+        "raw": {
+          "primitives": [
+            {
+              "name": "Q2($5I65)",
+              "primitiveId": "48ff953b5e78030d",
+              "sheet": "260d00fb47e8bb63"
+            },
+            {
+              "name": "D6($5I100)",
+              "primitiveId": "a15d9a03ddde5284",
+              "sheet": "260d00fb47e8bb63"
+            },
+            {
+              "name": "R13($5I114)",
+              "primitiveId": "bff5e1f0d815896d",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "ATTRMATCHCODE",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "CHECKFLOATPIN",
+        "raw": {
+          "primitives": [
+            {
+              "designator": "J1",
+              "name": "A8",
+              "primitiveId": "de048f2afa92e3e5-e25",
+              "sheet": "260d00fb47e8bb63"
+            },
+            {
+              "designator": "J1",
+              "name": "B8",
+              "primitiveId": "de048f2afa92e3e5-e57",
+              "sheet": "260d00fb47e8bb63"
+            },
+            {
+              "designator": "JP2",
+              "name": "2",
+              "primitiveId": "33178195a6f38efd-e9",
+              "sheet": "260d00fb47e8bb63"
+            },
+            {
+              "designator": "U1",
+              "name": "14",
+              "primitiveId": "ff0b8989757620f4-e19",
+              "sheet": "260d00fb47e8bb63"
+            },
+            {
+              "designator": "U1",
+              "name": "15",
+              "primitiveId": "ff0b8989757620f4-e23",
+              "sheet": "260d00fb47e8bb63"
+            },
+            {
+              "designator": "U1",
+              "name": "31",
+              "primitiveId": "ff0b8989757620f4-e39",
+              "sheet": "260d00fb47e8bb63"
+            },
+            {
+              "designator": "U1",
+              "name": "19",
+              "primitiveId": "ff0b8989757620f4-e83",
+              "sheet": "260d00fb47e8bb63"
+            },
+            {
+              "designator": "U1",
+              "name": "20",
+              "primitiveId": "ff0b8989757620f4-e87",
+              "sheet": "260d00fb47e8bb63"
+            },
+            {
+              "designator": "U1",
+              "name": "45",
+              "primitiveId": "ff0b8989757620f4-e119",
+              "sheet": "260d00fb47e8bb63"
+            },
+            {
+              "designator": "U1",
+              "name": "46",
+              "primitiveId": "ff0b8989757620f4-e123",
+              "sheet": "260d00fb47e8bb63"
+            },
+            {
+              "designator": "U1",
+              "name": "3",
+              "primitiveId": "ff0b8989757620f4-e151",
+              "sheet": "260d00fb47e8bb63"
+            },
+            {
+              "designator": "U1",
+              "name": "4",
+              "primitiveId": "ff0b8989757620f4-e155",
+              "sheet": "260d00fb47e8bb63"
+            },
+            {
+              "designator": "U3",
+              "name": "4",
+              "primitiveId": "e4ae2280cd06be7e-e17",
+              "sheet": "260d00fb47e8bb63"
+            },
+            {
+              "designator": "U5",
+              "name": "4",
+              "primitiveId": "281c20ddecab49a7-e17",
+              "sheet": "260d00fb47e8bb63"
+            },
+            {
+              "designator": "SW8",
+              "name": "1",
+              "primitiveId": "ab2cd32356495c85-e20",
+              "sheet": "260d00fb47e8bb63"
+            },
+            {
+              "designator": "SW8",
+              "name": "2",
+              "primitiveId": "ab2cd32356495c85-e24",
+              "sheet": "260d00fb47e8bb63"
+            },
+            {
+              "designator": "SW8",
+              "name": "3",
+              "primitiveId": "ab2cd32356495c85-e28",
+              "sheet": "260d00fb47e8bb63"
+            },
+            {
+              "designator": "SW8",
+              "name": "4",
+              "primitiveId": "ab2cd32356495c85-e32",
+              "sheet": "260d00fb47e8bb63"
+            },
+            {
+              "designator": "SW8",
+              "name": "5",
+              "primitiveId": "ab2cd32356495c85-e36",
+              "sheet": "260d00fb47e8bb63"
+            },
+            {
+              "designator": "SW8",
+              "name": "6",
+              "primitiveId": "ab2cd32356495c85-e40",
+              "sheet": "260d00fb47e8bb63"
+            },
+            {
+              "designator": "U4",
+              "name": "5",
+              "primitiveId": "9782be9da5827c00-e21",
+              "sheet": "260d00fb47e8bb63"
+            },
+            {
+              "designator": "U4",
+              "name": "6",
+              "primitiveId": "9782be9da5827c00-e25",
+              "sheet": "260d00fb47e8bb63"
+            },
+            {
+              "designator": "U4",
+              "name": "12",
+              "primitiveId": "9782be9da5827c00-e49",
+              "sheet": "260d00fb47e8bb63"
+            },
+            {
+              "designator": "U4",
+              "name": "13",
+              "primitiveId": "9782be9da5827c00-e53",
+              "sheet": "260d00fb47e8bb63"
+            },
+            {
+              "designator": "SW9",
+              "name": "3",
+              "primitiveId": "7fe473c883c38c9a-e13",
+              "sheet": "260d00fb47e8bb63"
+            },
+            {
+              "designator": "SW10",
+              "name": "3",
+              "primitiveId": "d9602a77f1f7f117-e13",
+              "sheet": "260d00fb47e8bb63"
+            },
+            {
+              "designator": "SW1",
+              "name": "3",
+              "primitiveId": "4acc9684c21796ce-e20",
+              "sheet": "260d00fb47e8bb63"
+            },
+            {
+              "designator": "U6",
+              "name": "4",
+              "primitiveId": "43260cd71b9c180f-e17",
+              "sheet": "260d00fb47e8bb63"
+            },
+            {
+              "designator": "U6",
+              "name": "5",
+              "primitiveId": "43260cd71b9c180f-e21",
+              "sheet": "260d00fb47e8bb63"
+            },
+            {
+              "designator": "SW6",
+              "name": "2",
+              "primitiveId": "0ce4d76aa4975d2a-e10",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "CHECKFLOATPIN",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "CHECKFLOATPIN",
+        "raw": {
+          "primitives": [
+            {
+              "designator": "SW6",
+              "name": "4",
+              "primitiveId": "0ce4d76aa4975d2a-e18",
+              "sheet": "260d00fb47e8bb63"
+            },
+            {
+              "designator": "SW7",
+              "name": "2",
+              "primitiveId": "16f9673f7c01369c-e10",
+              "sheet": "260d00fb47e8bb63"
+            },
+            {
+              "designator": "SW7",
+              "name": "4",
+              "primitiveId": "16f9673f7c01369c-e18",
+              "sheet": "260d00fb47e8bb63"
+            },
+            {
+              "designator": "J2",
+              "name": "3",
+              "primitiveId": "6e057d5e978d6815-e13",
+              "sheet": "260d00fb47e8bb63"
+            },
+            {
+              "designator": "J2",
+              "name": "4",
+              "primitiveId": "6e057d5e978d6815-e17",
+              "sheet": "260d00fb47e8bb63"
+            },
+            {
+              "designator": "J4",
+              "name": "3",
+              "primitiveId": "878a6b4e11695880-e13",
+              "sheet": "260d00fb47e8bb63"
+            },
+            {
+              "designator": "J4",
+              "name": "4",
+              "primitiveId": "878a6b4e11695880-e17",
+              "sheet": "260d00fb47e8bb63"
+            }
+          ],
+          "rule": "CHECKFLOATPIN",
+          "type": "warn"
+        }
+      }
+    ],
+    "countsAvailable": true,
+    "detailsAvailable": true
+  },
+  "type": "response",
+  "version": "v1"
+}

@@ -1,0 +1,2326 @@
+{
+ "version": "v3.3f-j1-support-pad",
+ "note": "v3.3b deck layout with corrected hw envelopes: encoder body is rot90 (10x11.1) and the A/S/C/B pads sit on a r7.72 ring OUTSIDE the body bbox (on board, outside the r7.55 keep-out); SW1 is the real 8.8x3.8 SS12D00G3 (1 A replacement pending).  Shell geometry unchanged, review only",
+ "shell_same_as": "v3.2-A-final-H4.5",
+ "power_switch_opening_variants": {
+  "A_low_profile_front_mount": {
+   "assumption": "hw picks a 1 A slide switch with body height <= 4.0 mm so it fits in front of the PCB",
+   "opening": {
+    "y": [
+     11.0,
+     24.0
+    ],
+    "z": [
+     15.0,
+     21.5
+    ],
+    "y_size": 13.0,
+    "z_size": 6.5
+   },
+   "status": "recorded only - not cut"
+  },
+  "B_back_mount_SS-12D10L3": {
+   "assumption": "SS-12D10L3 mounted from the back side, body z10.0..16.4, lever centre z13.2 (all numerics pending hw)",
+   "opening": {
+    "y": [
+     11.0,
+     24.0
+    ],
+    "z": [
+     10.5,
+     13.5
+    ],
+    "y_size": 13.0,
+    "z_size": 3.0
+   },
+   "status": "recorded only - not cut"
+  },
+  "checks": {
+   "J1_usb_c_opening": {
+    "y": [
+     4.75,
+     8.25
+    ],
+    "z": [
+     16.0,
+     19.5
+    ]
+   },
+   "A_to_J1_gap_y": 2.75,
+   "A_to_J1_gap_z": 5.5,
+   "B_to_J1_gap_y": 2.75,
+   "B_to_J1_gap_z": 2.5,
+   "grip_zone_y": [
+    0.0,
+    10.0
+   ],
+   "A_outside_grip_zone": true,
+   "B_outside_grip_zone": true,
+   "B_body_x_span": [
+    2.5,
+    9.2
+   ],
+   "battery_x_span": [
+    8.0,
+    48.0
+   ],
+   "B_body_battery_overlap_x": 1.2,
+   "B_body_battery_overlap_z": 6.1,
+   "B_verdict": "battery interference 1.2 mm in x (switch body x8.0..9.2 vs battery x_min 8.0) --> needs the battery shifted right by >= 1.4 mm, or a switch body that stays at x <= 8.0 (not possible when the body is pressed against the inner wall) - pending hw"
+  },
+  "note": "SUPERSEDED by power_switch_2a (Lead m02663) - kept for traceability; do not cut"
+ },
+ "power_switch_2a": {
+  "decision": "Lead m02663 - option 2a: low-profile SMD switch K3-1203S-E1 (H0.7) + P-MOS AO3401A carries the 1 A load; the switch only drives the gate",
+  "part": "K3-1203S-E1 (C92661), body 7.89 x 5.04 x 0.7",
+  "pmos": "AO3401A (C15127, SOT-23) + 100k",
+  "opening": {
+   "status": "PENDING",
+   "y_size": 6.0,
+   "z_size": 3.5,
+   "center_y": 14.0,
+   "center_z_tentative": 18.35,
+   "note": "final y/z/wall-side numbers wait for hw lever z / direction / travel"
+  },
+  "envelope": {
+   "body_z": [
+    18.0,
+    18.7
+   ],
+   "note": "body sits on the PCB front face z18; inward x extent to be finalised by hw placement"
+  },
+  "status": "recorded only - shell STL not re-cut"
+ },
+ "slider_cap": {
+  "file": "E:\\6_harness\\car-edc\\mech\\exports\\case_v3_3e_slider_cap.STL",
+  "size": [
+   5.0,
+   3.0,
+   2.5
+  ],
+  "outer_xy": {
+   "x": [
+    -1.0,
+    2.0
+   ],
+   "y": [
+    12.7,
+    17.7
+   ]
+  },
+  "pocket": {
+   "x": [
+    0.35,
+    1.75
+   ],
+   "y": [
+    13.85,
+    16.55
+   ],
+   "depth_from_bottom": 1.5
+  },
+  "protrude_outside_wall": 1.0,
+  "cap_top_z": 21.9,
+  "lever_travel_model": "2.0 mm along y",
+  "status": "modelled; pocket depth / knob height to be confirmed on the real switch before printing"
+ },
+ "deck_front_check": {
+  "question": "Q2 / R20 are planned on the PCB front side near SYS/VSYS - need their case coordinates to confirm they do not sit under the front shell / screen module",
+  "rule": "front-side parts must stay inside the open deck (case y 2.5..16.5) or outside the screen-module footprint (case x10..50 / y16.25..38.25)",
+  "status": "pending hw coordinates"
+ },
+ "power_switch_opening": {
+  "spec": "13.0 (along y) x 6.5 (along z) at case y11.0..24.0, z15.0..21.5 (Lead m02511)",
+  "status": "RECORDED ONLY (variant A) - shell STL not re-cut yet, because the switch z placement is pending hw confirmation",
+  "old_spec": "13 x 6 at case y11..17 (model had a 4x4 cut at y12..16 / z15.5..19.5)"
+ },
+ "envelope_update": {
+  "encoder_body": "rot90 bbox case x13.25..23.25 / y3.15..14.25",
+  "encoder_pads": "ring r7.8 (hw pad ring 7.72), case x25.97, y4.70/7.23/10.17/12.70",
+  "pads_to_keepout": 0.17,
+  "pads_shape": "rect 1.2(x) x 1.3(y), outer edge case x26.57 (hw-eda m02652)",
+  "keepout_recommendation": "keep r7.55 as the component keep-out but allow the pad ring (case x<=26.6) inside it; do not treat the pads as components",
+  "brake_body_clearance_actual": 0.53,
+  "note": "pads may be outside the body bbox but must stay on the board, outside keep-out r7.55 and clear of parts",
+  "sw1": "C319013 SS-12D10L3 12.7x6.7x6.4, inward x<=9.2, body y11.15..23.85; z18..22 TENTATIVE - z placement pending hw confirmation"
+ },
+ "deviation_from_lead": {
+  "dial_center_x": {
+   "lead": 16.5,
+   "used": 18.25,
+   "why": "the disc (r7.25) is wider than the encoder body (half width 5.55): at x=16.5 the disc reaches x=9.25 and still hits the SW1 power-slide body (inward to x=10.5, up to z23, disc bottom z20).  Disc x_min must be >= 11.0 -> centre >= 18.25, which also keeps 0.55 to the screen frame and leaves 1.60 to the brake body."
+  }
+ },
+ "params": {
+  "W": 60.0,
+  "H": 40.0,
+  "D": 22.0,
+  "R": 3.0,
+  "WALL": 1.5,
+  "BAT_CX": 28.0,
+  "BAT_CY": 20.0,
+  "DIAL_CX": 18.25,
+  "DIAL_CY": 8.7,
+  "DIAL_R": 7.25,
+  "DIAL_Z0": 20.0,
+  "DIAL_Z1": 22.0,
+  "ENC_W": 11.1,
+  "ENC_H": 10.0,
+  "ENC_Z0": 18.0,
+  "ENC_Z1": 20.0,
+  "keys": {
+   "brake": [
+    30.0,
+    9.0
+   ],
+   "throttle": [
+    50.0,
+    9.0
+   ],
+   "ignition": [
+    36.5,
+    12.5
+   ],
+   "mode": [
+    41.5,
+    5.5
+   ]
+  },
+  "sw_body_xy": [
+   5.8,
+   12.8
+  ],
+  "sw_body_z": [
+   18.0,
+   25.3
+  ],
+  "lever_arm_xy": [
+   4.0,
+   5.9
+  ],
+  "lever_y": [
+   9.0,
+   14.9
+  ],
+  "lever_z": [
+   25.3,
+   31.3
+  ],
+  "tact_xy": [
+   5.1,
+   5.1
+  ],
+  "tact_h": 4.5,
+  "POST_XY": [
+   [
+    4.7,
+    36.0
+   ],
+   [
+    55.3,
+    36.0
+   ]
+  ]
+ },
+ "back_shell": {
+  "path": "E:\\6_harness\\car-edc\\mech\\exports\\case_v3_3f_back_shell.STL",
+  "n_tri": 9054,
+  "size": [
+   60.0,
+   40.0,
+   18.0
+  ],
+  "volume_cm3": 11.58,
+  "watertight": {
+   "n_tri": 9054,
+   "n_edges": 13581,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "watertight": true
+  }
+ },
+ "front_shell": {
+  "path": "E:\\6_harness\\car-edc\\mech\\exports\\case_v3_3f_front_shell.STL",
+  "n_tri": 2050,
+  "size": [
+   60.0,
+   40.0,
+   4.0
+  ],
+  "volume_cm3": 2.653,
+  "watertight": {
+   "n_tri": 2050,
+   "n_edges": 3075,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "watertight": true
+  }
+ },
+ "checks": [
+  {
+   "name": "back plate solid",
+   "point": [
+    20.0,
+    20.0,
+    0.3
+   ],
+   "expect": true,
+   "got": true,
+   "ok": true
+  },
+  {
+   "name": "back speaker recess open",
+   "point": [
+    38.0,
+    13.0,
+    0.5
+   ],
+   "expect": false,
+   "got": false,
+   "ok": true
+  },
+  {
+   "name": "back grille hole open",
+   "point": [
+    30.0,
+    15.6,
+    1.25
+   ],
+   "expect": false,
+   "got": false,
+   "ok": true
+  },
+  {
+   "name": "back pogo hole open",
+   "point": [
+    5.2,
+    20.0,
+    1.25
+   ],
+   "expect": false,
+   "got": false,
+   "ok": true
+  },
+  {
+   "name": "back pogo wall between pins",
+   "point": [
+    5.2,
+    21.27,
+    1.25
+   ],
+   "expect": true,
+   "got": true,
+   "ok": true
+  },
+  {
+   "name": "back chamber empty",
+   "point": [
+    30.0,
+    30.0,
+    3.0
+   ],
+   "expect": false,
+   "got": false,
+   "ok": true
+  },
+  {
+   "name": "back chamber lid solid",
+   "point": [
+    30.0,
+    30.0,
+    6.1
+   ],
+   "expect": true,
+   "got": true,
+   "ok": true
+  },
+  {
+   "name": "back cavity empty",
+   "point": [
+    20.0,
+    20.0,
+    10.0
+   ],
+   "expect": false,
+   "got": false,
+   "ok": true
+  },
+  {
+   "name": "back right wall solid (no dial slot)",
+   "point": [
+    59.3,
+    10.0,
+    13.4
+   ],
+   "expect": true,
+   "got": true,
+   "ok": true
+  },
+  {
+   "name": "back right wall solid low",
+   "point": [
+    59.3,
+    10.0,
+    8.0
+   ],
+   "expect": true,
+   "got": true,
+   "ok": true
+  },
+  {
+   "name": "back post solid",
+   "point": [
+    6.7,
+    36.0,
+    8.0
+   ],
+   "expect": true,
+   "got": true,
+   "ok": true
+  },
+  {
+   "name": "back post pilot open",
+   "point": [
+    4.7,
+    36.0,
+    14.0
+   ],
+   "expect": false,
+   "got": false,
+   "ok": true
+  },
+  {
+   "name": "back usb-c open",
+   "point": [
+    0.7,
+    6.0,
+    17.0
+   ],
+   "expect": false,
+   "got": false,
+   "ok": true
+  },
+  {
+   "name": "front rim solid",
+   "point": [
+    1.0,
+    21.0,
+    18.5
+   ],
+   "expect": true,
+   "got": true,
+   "ok": true
+  },
+  {
+   "name": "front deck open",
+   "point": [
+    20.0,
+    8.0,
+    18.5
+   ],
+   "expect": false,
+   "got": false,
+   "ok": true
+  },
+  {
+   "name": "front window open",
+   "point": [
+    30.0,
+    27.25,
+    21.0
+   ],
+   "expect": false,
+   "got": false,
+   "ok": true
+  },
+  {
+   "name": "front bezel solid",
+   "point": [
+    30.0,
+    38.5,
+    21.0
+   ],
+   "expect": true,
+   "got": true,
+   "ok": true
+  },
+  {
+   "name": "front bezel at old RGB spot solid",
+   "point": [
+    4.0,
+    21.0,
+    21.7
+   ],
+   "expect": true,
+   "got": true,
+   "ok": true
+  },
+  {
+   "name": "front screen frame solid",
+   "point": [
+    6.0,
+    27.25,
+    19.0
+   ],
+   "expect": true,
+   "got": true,
+   "ok": true
+  },
+  {
+   "name": "front screw hole open",
+   "point": [
+    4.7,
+    36.0,
+    21.0
+   ],
+   "expect": false,
+   "got": false,
+   "ok": true
+  },
+  {
+   "name": "front usb-c open",
+   "point": [
+    0.7,
+    6.0,
+    19.0
+   ],
+   "expect": false,
+   "got": false,
+   "ok": true
+  },
+  {
+   "name": "front deck open at old SW3 (30,8.5)",
+   "point": [
+    30.0,
+    8.5,
+    18.5
+   ],
+   "expect": false,
+   "got": false,
+   "ok": true
+  },
+  {
+   "name": "front deck open at old SW13 (46,15)",
+   "point": [
+    46.0,
+    15.0,
+    18.5
+   ],
+   "expect": false,
+   "got": false,
+   "ok": true
+  },
+  {
+   "name": "back old slot now refilled",
+   "point": [
+    0.7,
+    14.0,
+    16.5
+   ],
+   "expect": true,
+   "got": true,
+   "ok": true
+  },
+  {
+   "name": "back power opening open",
+   "point": [
+    0.7,
+    15.2,
+    17.9
+   ],
+   "expect": false,
+   "got": false,
+   "ok": true
+  },
+  {
+   "name": "back wall below opening solid",
+   "point": [
+    0.7,
+    15.2,
+    16.5
+   ],
+   "expect": true,
+   "got": true,
+   "ok": true
+  },
+  {
+   "name": "front power opening open",
+   "point": [
+    0.7,
+    15.2,
+    19.0
+   ],
+   "expect": false,
+   "got": false,
+   "ok": true
+  },
+  {
+   "name": "front frame above opening solid",
+   "point": [
+    1.0,
+    17.5,
+    21.7
+   ],
+   "expect": true,
+   "got": true,
+   "ok": true
+  },
+  {
+   "name": "front deck open at v3.3b brake lever sweep",
+   "point": [
+    30.0,
+    13.0,
+    18.5
+   ],
+   "expect": false,
+   "got": false,
+   "ok": true
+  },
+  {
+   "name": "front deck open at v3.3b throttle lever sweep",
+   "point": [
+    50.0,
+    13.0,
+    18.5
+   ],
+   "expect": false,
+   "got": false,
+   "ok": true
+  },
+  {
+   "name": "front deck open at v3.3b mode tact (41.5,5.5)",
+   "point": [
+    41.5,
+    5.5,
+    18.5
+   ],
+   "expect": false,
+   "got": false,
+   "ok": true
+  },
+  {
+   "name": "front deck open at v3.3b ignition (36.5,12.5)",
+   "point": [
+    36.5,
+    12.5,
+    18.5
+   ],
+   "expect": false,
+   "got": false,
+   "ok": true
+  },
+  {
+   "name": "front deck open under dial (18.25,8.7)",
+   "point": [
+    18.25,
+    8.7,
+    18.5
+   ],
+   "expect": false,
+   "got": false,
+   "ok": true
+  },
+  {
+   "name": "front deck open at pad A (25.97,4.70)",
+   "point": [
+    25.97,
+    4.7,
+    18.2
+   ],
+   "expect": false,
+   "got": false,
+   "ok": true
+  },
+  {
+   "name": "front deck open at pad B (25.97,12.70)",
+   "point": [
+    25.97,
+    12.7,
+    18.2
+   ],
+   "expect": false,
+   "got": false,
+   "ok": true
+  },
+  {
+   "name": "front bezel right of screen frame solid",
+   "point": [
+    56.0,
+    27.25,
+    21.0
+   ],
+   "expect": true,
+   "got": true,
+   "ok": true
+  },
+  {
+   "name": "back j1 pad solid (inside pad)",
+   "point": [
+    4.5,
+    12.2,
+    16.0
+   ],
+   "expect": true,
+   "got": true,
+   "ok": true
+  },
+  {
+   "name": "back j1 pad below is void",
+   "point": [
+    4.5,
+    12.2,
+    15.2
+   ],
+   "expect": false,
+   "got": false,
+   "ok": true
+  },
+  {
+   "name": "back above pad y edge is void",
+   "point": [
+    4.5,
+    13.3,
+    16.0
+   ],
+   "expect": false,
+   "got": false,
+   "ok": true
+  },
+  {
+   "name": "back under notch (y<11.1) still void",
+   "point": [
+    4.5,
+    11.0,
+    16.0
+   ],
+   "expect": false,
+   "got": false,
+   "ok": true
+  },
+  {
+   "name": "front shell has no pad",
+   "point": [
+    4.5,
+    12.2,
+    16.0
+   ],
+   "expect": false,
+   "got": false,
+   "ok": true
+  }
+ ],
+ "checks_failed": 0,
+ "clearances": {
+  "dial_center": [
+   18.25,
+   8.7
+  ],
+  "dial_disc_bbox": [
+   11.0,
+   1.45,
+   25.5,
+   15.95
+  ],
+  "dial_disc_z": [
+   20.0,
+   22.0
+  ],
+  "dial_keepout_radius": 7.55,
+  "enc_body_bbox": [
+   13.25,
+   3.15,
+   23.25,
+   14.25
+  ],
+  "enc_body_z": [
+   18.0,
+   20.0
+  ],
+  "enc_pad_ring_radius": 7.8,
+  "enc_pad_ring_radius_actual": 7.72,
+  "enc_pad_xy_case": [
+   [
+    25.97,
+    4.7
+   ],
+   [
+    25.97,
+    7.23
+   ],
+   [
+    25.97,
+    10.17
+   ],
+   [
+    25.97,
+    12.7
+   ]
+  ],
+  "enc_pad_ring_minus_keepout": 0.17,
+  "enc_pad_size": [
+   1.2,
+   1.3
+  ],
+  "enc_pad_outer_x": 26.57,
+  "enc_pads_to_brake_body": 0.53,
+  "disc_to_left_wall_inner": 9.5,
+  "disc_to_screen_frame_bottom": 0.55,
+  "disc_overhang_bottom_rim": 1.05,
+  "disc_to_SW1_envelope": 1.8,
+  "disc_z_to_rim_top": 0.5,
+  "enc_body_to_left_wall_inner": 11.75,
+  "enc_body_to_J1_envelope": 4.75,
+  "enc_body_to_SW1_envelope": 4.05,
+  "sw1_part": "MSK12C02 / C431540 (SMD SPDT H1.4, 50 mA -> gate of AO3401A, 1 A through Q2)",
+  "sw1_body_bbox": [
+   2.5,
+   11.14,
+   8.08,
+   19.2
+  ],
+  "sw1_body_z": [
+   18.0,
+   19.4
+  ],
+  "sw1_knob_center": [
+   5.3,
+   15.2
+  ],
+  "sw1_knob_travel": "~2.0 mm along y (to be confirmed on the real part)",
+  "disc_to_SW1_body": 2.92,
+  "enc_body_to_SW1_body": 5.17,
+  "power_opening": {
+   "y": [
+    12.2,
+    18.2
+   ],
+   "z": [
+    17.8,
+    21.3
+   ]
+  },
+  "opening_to_J1_y": 1.2,
+  "opening_to_dial_disc_x": 7.5,
+  "wall_above_opening_z": 0.7,
+  "brake_center": [
+   30.0,
+   9.0
+  ],
+  "brake_body_bbox": [
+   27.1,
+   2.6,
+   32.9,
+   15.4
+  ],
+  "brake_lever_arm_bbox": [
+   27.5,
+   8.5,
+   32.5,
+   15.4
+  ],
+  "brake_body_on_pcb": true,
+  "brake_lever_tip_to_screen_frame_bottom": 1.6,
+  "brake_body_to_deck_bottom": 0.1,
+  "brake_body_to_dial_keepout": 1.3,
+  "brake_lever_sweep_to_dial_keepout": 1.7,
+  "throttle_center": [
+   50.0,
+   9.0
+  ],
+  "throttle_body_bbox": [
+   47.1,
+   2.6,
+   52.9,
+   15.4
+  ],
+  "throttle_lever_arm_bbox": [
+   47.5,
+   8.5,
+   52.5,
+   15.4
+  ],
+  "throttle_body_on_pcb": true,
+  "throttle_lever_tip_to_screen_frame_bottom": 1.6,
+  "throttle_body_to_deck_bottom": 0.1,
+  "throttle_body_to_dial_keepout": 21.3,
+  "throttle_lever_sweep_to_dial_keepout": 21.7,
+  "ignition_center": [
+   36.5,
+   12.5
+  ],
+  "ignition_bbox": [
+   33.95,
+   9.95,
+   39.05,
+   15.05
+  ],
+  "ignition_to_brake_body": 1.05,
+  "ignition_to_throttle_body": 8.05,
+  "ignition_to_brake_lever_sweep": 1.45,
+  "ignition_to_case_right_inner": 19.45,
+  "ignition_to_case_bottom_inner": 8.45,
+  "mode_center": [
+   41.5,
+   5.5
+  ],
+  "mode_bbox": [
+   38.95,
+   2.95,
+   44.05,
+   8.05
+  ],
+  "mode_to_brake_body": 6.05,
+  "mode_to_throttle_body": 3.05,
+  "mode_to_brake_lever_sweep": 6.466,
+  "mode_to_case_right_inner": 14.45,
+  "mode_to_case_bottom_inner": 1.45,
+  "brake_to_throttle_body_gap": 14.2,
+  "disc_to_brake_body": 1.6,
+  "tact_pair_gap": 1.9,
+  "pedal_order": "brake inner (x30) / throttle outer (x50); two centres 20 mm apart",
+  "lever_arm": {
+   "width": 4.0,
+   "y0": 9.0,
+   "y1": 14.9,
+   "direction": "+y (towards the screen), like a pedal",
+   "sweep_pad": 0.5
+  },
+  "tact_height": {
+   "part": "TS-1187A-B-I-B 5.1x5.1 P3.70 H4.5",
+   "height": 4.5,
+   "cap_top_z": 22.5,
+   "dial_top_z": 22.0,
+   "delta_proud": 0.5
+  },
+  "j1_support_pad": {
+   "x": [
+    1.5,
+    7.4
+   ],
+   "y": [
+    11.2,
+    12.9
+   ],
+   "z": [
+    15.5,
+    16.4
+   ],
+   "height": 0.9,
+   "top_flush_with_pcb_bottom_z": 16.4,
+   "pad_to_J1_envelope": 0.55,
+   "pad_to_battery": 0.6,
+   "pad_to_pwr_opening": 1.4,
+   "pad_to_assumed_notch_y": 0.1,
+   "note": "pad must stay clear of B-side SMT in x1.50-7.40 / y11.20-12.90; if the final J1 notch y-range moves >0.5 mm the pad y must follow"
+  },
+  "pad_checks_rule": {
+   "notch_corner_r_min": 0.5,
+   "notch_edge_to_j1_pads_min": 1.0,
+   "shell_pad_blocked_area": "x1.50-7.40 / y11.20-12.90 on the PCB B side"
+  }
+ },
+ "collision_check": {
+  "note": "pairwise minimum XY gap between envelopes with overlapping z; target >= 0.5 mm between independent parts (0 allowed where a part is designed to be pressed).  Pairs where BOTH sides are hw-eda parts on the left wall (J1/SW1) are reported as hw_internal and are not mech violations.",
+  "envelopes": {
+   "SW8_dial_disc": {
+    "bbox": [
+     11.0,
+     1.45,
+     25.5,
+     15.95
+    ],
+    "z": [
+     20.0,
+     22.0
+    ],
+    "source": "disc Ø14.5, z20..22"
+   },
+   "SW8_encoder_body": {
+    "bbox": [
+     13.25,
+     3.15,
+     23.25,
+     14.25
+    ],
+    "z": [
+     18.0,
+     20.0
+    ],
+    "source": "SIQ-02FVS3 rot90 body 10x11.1, case x13.25..23.25 / y3.15..14.25, z18..20 (hw-eda v0.3g)"
+   },
+   "SW8_pad_A": {
+    "bbox": [
+     25.37,
+     4.05,
+     26.57,
+     5.35
+    ],
+    "z": [
+     18.0,
+     18.4
+    ],
+    "source": "SIQ-02FVS3 switch pad A/S/C/B, RECT 1.2(x) x 1.3(y) centred at case x25.97, y4.70/7.23/10.17/12.70, z18 (hw-eda m02652); outer edge x26.57"
+   },
+   "SW8_pad_B": {
+    "bbox": [
+     25.37,
+     6.58,
+     26.57,
+     7.88
+    ],
+    "z": [
+     18.0,
+     18.4
+    ],
+    "source": "SIQ-02FVS3 switch pad A/S/C/B, RECT 1.2(x) x 1.3(y) centred at case x25.97, y4.70/7.23/10.17/12.70, z18 (hw-eda m02652); outer edge x26.57"
+   },
+   "SW8_pad_C": {
+    "bbox": [
+     25.37,
+     9.52,
+     26.57,
+     10.82
+    ],
+    "z": [
+     18.0,
+     18.4
+    ],
+    "source": "SIQ-02FVS3 switch pad A/S/C/B, RECT 1.2(x) x 1.3(y) centred at case x25.97, y4.70/7.23/10.17/12.70, z18 (hw-eda m02652); outer edge x26.57"
+   },
+   "SW8_pad_S": {
+    "bbox": [
+     25.37,
+     12.05,
+     26.57,
+     13.35
+    ],
+    "z": [
+     18.0,
+     18.4
+    ],
+    "source": "SIQ-02FVS3 switch pad A/S/C/B, RECT 1.2(x) x 1.3(y) centred at case x25.97, y4.70/7.23/10.17/12.70, z18 (hw-eda m02652); outer edge x26.57"
+   },
+   "SW_brake_body": {
+    "bbox": [
+     27.1,
+     2.6,
+     32.9,
+     15.4
+    ],
+    "z": [
+     18.0,
+     25.3
+    ],
+    "source": "12.8x5.8x7.3 micro switch, rotated 90deg"
+   },
+   "SW_brake_lever_sweep": {
+    "bbox": [
+     27.5,
+     8.5,
+     32.5,
+     15.4
+    ],
+    "z": [
+     25.3,
+     31.3
+    ],
+    "source": "printed lever arm 4x10 + 0.5 sweep pad, pointing +y"
+   },
+   "SW_throttle_body": {
+    "bbox": [
+     47.1,
+     2.6,
+     52.9,
+     15.4
+    ],
+    "z": [
+     18.0,
+     25.3
+    ],
+    "source": "12.8x5.8x7.3 micro switch, rotated 90deg"
+   },
+   "SW_throttle_lever_sweep": {
+    "bbox": [
+     47.5,
+     8.5,
+     52.5,
+     15.4
+    ],
+    "z": [
+     25.3,
+     31.3
+    ],
+    "source": "printed lever arm 4x10 + 0.5 sweep pad, pointing +y"
+   },
+   "SW_ignition_tact": {
+    "bbox": [
+     33.95,
+     9.95,
+     39.05,
+     15.05
+    ],
+    "z": [
+     18.0,
+     22.5
+    ],
+    "source": "TS-1187A-B-I-B 5.1x5.1 H4.5"
+   },
+   "SW_mode_tact": {
+    "bbox": [
+     38.95,
+     2.95,
+     44.05,
+     8.05
+    ],
+    "z": [
+     18.0,
+     22.5
+    ],
+    "source": "TS-1187A-B-I-B 5.1x5.1 H4.5"
+   },
+   "J1_USB_C16P": {
+    "bbox": [
+     1.5,
+     2.75,
+     8.5,
+     10.65
+    ],
+    "z": [
+     18.0,
+     21.5
+    ],
+    "source": "hw-eda v0.3g: case(2.5,6.5) opening 9x3.5, receptacle body inward to x=8.5 and up to y=10.65, z18..21.5"
+   },
+   "SW1_msk12c02_body": {
+    "bbox": [
+     2.5,
+     11.14,
+     8.08,
+     19.2
+    ],
+    "z": [
+     18.0,
+     19.4
+    ],
+    "source": "hw-eda m02722: MSK12C02 body 8.07x5.58x1.4 (z18..19.4), anchor case(4.42,15.2) rot90 side F"
+   },
+   "SW1_msk12c02_knob_sweep": {
+    "bbox": [
+     4.8,
+     13.95,
+     5.8,
+     16.45
+    ],
+    "z": [
+     19.4,
+     20.4
+    ],
+    "source": "knob 1.0(x) x 2.5(y) at case(5.3,15.2) + 2.0 mm y travel + 0.5 mm print clearance; height assumed 1.0 above the body (to be confirmed on the real part)"
+   },
+   "SW1_slider_cap_sweep": {
+    "bbox": [
+     -1.0,
+     12.7,
+     2.0,
+     17.7
+    ],
+    "z": [
+     19.4,
+     21.9
+    ],
+    "source": "printed slider cap 5 x 3 x 2.5, protrudes 1.0 mm outside the wall (-x), cap top z<=22"
+   },
+   "Q2_AO3401A": {
+    "bbox": [
+     4.35,
+     26.35,
+     7.65,
+     29.65
+    ],
+    "z": [
+     18.0,
+     19.1
+    ],
+    "source": "hw m02733: Q2 AO3401A SOT-23 at case(6,28), 3.3x3.3, h1.1"
+   },
+   "R20_100k": {
+    "bbox": [
+     7.75,
+     29.6,
+     9.25,
+     30.4
+    ],
+    "z": [
+     18.0,
+     18.5
+    ],
+    "source": "hw m02733: R20 0402 at case(8.5,30), 1.5x0.8, h0.5"
+   }
+  },
+  "pairs": [
+   {
+    "a": "SW8_dial_disc",
+    "b": "SW_brake_body",
+    "xy_gap": 1.6,
+    "z_overlap": 2.0,
+    "ok": true,
+    "target_ok": true,
+    "hw_internal": false
+   },
+   {
+    "a": "SW8_dial_disc",
+    "b": "SW_throttle_body",
+    "xy_gap": 21.6,
+    "z_overlap": 2.0,
+    "ok": true,
+    "target_ok": true,
+    "hw_internal": false
+   },
+   {
+    "a": "SW8_dial_disc",
+    "b": "SW_ignition_tact",
+    "xy_gap": 8.45,
+    "z_overlap": 2.0,
+    "ok": true,
+    "target_ok": true,
+    "hw_internal": false
+   },
+   {
+    "a": "SW8_dial_disc",
+    "b": "SW_mode_tact",
+    "xy_gap": 13.45,
+    "z_overlap": 2.0,
+    "ok": true,
+    "target_ok": true,
+    "hw_internal": false
+   },
+   {
+    "a": "SW8_dial_disc",
+    "b": "J1_USB_C16P",
+    "xy_gap": 2.5,
+    "z_overlap": 1.5,
+    "ok": true,
+    "target_ok": true,
+    "hw_internal": false
+   },
+   {
+    "a": "SW8_dial_disc",
+    "b": "SW1_msk12c02_knob_sweep",
+    "xy_gap": 5.2,
+    "z_overlap": 0.4,
+    "ok": true,
+    "target_ok": true,
+    "hw_internal": false
+   },
+   {
+    "a": "SW8_dial_disc",
+    "b": "SW1_slider_cap_sweep",
+    "xy_gap": 9.0,
+    "z_overlap": 1.9,
+    "ok": true,
+    "target_ok": true,
+    "hw_internal": false
+   },
+   {
+    "a": "SW8_encoder_body",
+    "b": "SW8_pad_A",
+    "xy_gap": 2.12,
+    "z_overlap": 0.4,
+    "ok": true,
+    "target_ok": true,
+    "hw_internal": false
+   },
+   {
+    "a": "SW8_encoder_body",
+    "b": "SW8_pad_B",
+    "xy_gap": 2.12,
+    "z_overlap": 0.4,
+    "ok": true,
+    "target_ok": true,
+    "hw_internal": false
+   },
+   {
+    "a": "SW8_encoder_body",
+    "b": "SW8_pad_C",
+    "xy_gap": 2.12,
+    "z_overlap": 0.4,
+    "ok": true,
+    "target_ok": true,
+    "hw_internal": false
+   },
+   {
+    "a": "SW8_encoder_body",
+    "b": "SW8_pad_S",
+    "xy_gap": 2.12,
+    "z_overlap": 0.4,
+    "ok": true,
+    "target_ok": true,
+    "hw_internal": false
+   },
+   {
+    "a": "SW8_encoder_body",
+    "b": "SW_brake_body",
+    "xy_gap": 3.85,
+    "z_overlap": 2.0,
+    "ok": true,
+    "target_ok": true,
+    "hw_internal": false
+   },
+   {
+    "a": "SW8_encoder_body",
+    "b": "SW_throttle_body",
+    "xy_gap": 23.85,
+    "z_overlap": 2.0,
+    "ok": true,
+    "target_ok": true,
+    "hw_internal": false
+   },
+   {
+    "a": "SW8_encoder_body",
+    "b": "SW_ignition_tact",
+    "xy_gap": 10.7,
+    "z_overlap": 2.0,
+    "ok": true,
+    "target_ok": true,
+    "hw_internal": false
+   },
+   {
+    "a": "SW8_encoder_body",
+    "b": "SW_mode_tact",
+    "xy_gap": 15.7,
+    "z_overlap": 2.0,
+    "ok": true,
+    "target_ok": true,
+    "hw_internal": false
+   },
+   {
+    "a": "SW8_encoder_body",
+    "b": "J1_USB_C16P",
+    "xy_gap": 4.75,
+    "z_overlap": 2.0,
+    "ok": true,
+    "target_ok": true,
+    "hw_internal": false
+   },
+   {
+    "a": "SW8_encoder_body",
+    "b": "SW1_msk12c02_body",
+    "xy_gap": 5.17,
+    "z_overlap": 1.4,
+    "ok": true,
+    "target_ok": true,
+    "hw_internal": false
+   },
+   {
+    "a": "SW8_encoder_body",
+    "b": "SW1_msk12c02_knob_sweep",
+    "xy_gap": 7.45,
+    "z_overlap": 0.6,
+    "ok": true,
+    "target_ok": true,
+    "hw_internal": false
+   },
+   {
+    "a": "SW8_encoder_body",
+    "b": "SW1_slider_cap_sweep",
+    "xy_gap": 11.25,
+    "z_overlap": 0.6,
+    "ok": true,
+    "target_ok": true,
+    "hw_internal": false
+   },
+   {
+    "a": "SW8_encoder_body",
+    "b": "Q2_AO3401A",
+    "xy_gap": 13.333,
+    "z_overlap": 1.1,
+    "ok": true,
+    "target_ok": true,
+    "hw_internal": false
+   },
+   {
+    "a": "SW8_encoder_body",
+    "b": "R20_100k",
+    "xy_gap": 15.863,
+    "z_overlap": 0.5,
+    "ok": true,
+    "target_ok": true,
+    "hw_internal": false
+   },
+   {
+    "a": "SW8_pad_A",
+    "b": "SW8_pad_B",
+    "xy_gap": 1.23,
+    "z_overlap": 0.4,
+    "ok": true,
+    "target_ok": true,
+    "hw_internal": false
+   },
+   {
+    "a": "SW8_pad_A",
+    "b": "SW8_pad_C",
+    "xy_gap": 4.17,
+    "z_overlap": 0.4,
+    "ok": true,
+    "target_ok": true,
+    "hw_internal": false
+   },
+   {
+    "a": "SW8_pad_A",
+    "b": "SW8_pad_S",
+    "xy_gap": 6.7,
+    "z_overlap": 0.4,
+    "ok": true,
+    "target_ok": true,
+    "hw_internal": false
+   },
+   {
+    "a": "SW8_pad_A",
+    "b": "SW_brake_body",
+    "xy_gap": 0.53,
+    "z_overlap": 0.4,
+    "ok": true,
+    "target_ok": true,
+    "hw_internal": false
+   },
+   {
+    "a": "SW8_pad_A",
+    "b": "SW_throttle_body",
+    "xy_gap": 20.53,
+    "z_overlap": 0.4,
+    "ok": true,
+    "target_ok": true,
+    "hw_internal": false
+   },
+   {
+    "a": "SW8_pad_A",
+    "b": "SW_ignition_tact",
+    "xy_gap": 8.696,
+    "z_overlap": 0.4,
+    "ok": true,
+    "target_ok": true,
+    "hw_internal": false
+   },
+   {
+    "a": "SW8_pad_A",
+    "b": "SW_mode_tact",
+    "xy_gap": 12.38,
+    "z_overlap": 0.4,
+    "ok": true,
+    "target_ok": true,
+    "hw_internal": false
+   },
+   {
+    "a": "SW8_pad_A",
+    "b": "J1_USB_C16P",
+    "xy_gap": 16.87,
+    "z_overlap": 0.4,
+    "ok": true,
+    "target_ok": true,
+    "hw_internal": false
+   },
+   {
+    "a": "SW8_pad_A",
+    "b": "SW1_msk12c02_body",
+    "xy_gap": 18.234,
+    "z_overlap": 0.4,
+    "ok": true,
+    "target_ok": true,
+    "hw_internal": false
+   },
+   {
+    "a": "SW8_pad_A",
+    "b": "Q2_AO3401A",
+    "xy_gap": 27.477,
+    "z_overlap": 0.4,
+    "ok": true,
+    "target_ok": true,
+    "hw_internal": false
+   },
+   {
+    "a": "SW8_pad_A",
+    "b": "R20_100k",
+    "xy_gap": 29.119,
+    "z_overlap": 0.4,
+    "ok": true,
+    "target_ok": true,
+    "hw_internal": false
+   },
+   {
+    "a": "SW8_pad_B",
+    "b": "SW8_pad_C",
+    "xy_gap": 1.64,
+    "z_overlap": 0.4,
+    "ok": true,
+    "target_ok": true,
+    "hw_internal": false
+   },
+   {
+    "a": "SW8_pad_B",
+    "b": "SW8_pad_S",
+    "xy_gap": 4.17,
+    "z_overlap": 0.4,
+    "ok": true,
+    "target_ok": true,
+    "hw_internal": false
+   },
+   {
+    "a": "SW8_pad_B",
+    "b": "SW_brake_body",
+    "xy_gap": 0.53,
+    "z_overlap": 0.4,
+    "ok": true,
+    "target_ok": true,
+    "hw_internal": false
+   },
+   {
+    "a": "SW8_pad_B",
+    "b": "SW_throttle_body",
+    "xy_gap": 20.53,
+    "z_overlap": 0.4,
+    "ok": true,
+    "target_ok": true,
+    "hw_internal": false
+   },
+   {
+    "a": "SW8_pad_B",
+    "b": "SW_ignition_tact",
+    "xy_gap": 7.665,
+    "z_overlap": 0.4,
+    "ok": true,
+    "target_ok": true,
+    "hw_internal": false
+   },
+   {
+    "a": "SW8_pad_B",
+    "b": "SW_mode_tact",
+    "xy_gap": 12.38,
+    "z_overlap": 0.4,
+    "ok": true,
+    "target_ok": true,
+    "hw_internal": false
+   },
+   {
+    "a": "SW8_pad_B",
+    "b": "J1_USB_C16P",
+    "xy_gap": 16.87,
+    "z_overlap": 0.4,
+    "ok": true,
+    "target_ok": true,
+    "hw_internal": false
+   },
+   {
+    "a": "SW8_pad_B",
+    "b": "SW1_msk12c02_body",
+    "xy_gap": 17.595,
+    "z_overlap": 0.4,
+    "ok": true,
+    "target_ok": true,
+    "hw_internal": false
+   },
+   {
+    "a": "SW8_pad_B",
+    "b": "Q2_AO3401A",
+    "xy_gap": 25.596,
+    "z_overlap": 0.4,
+    "ok": true,
+    "target_ok": true,
+    "hw_internal": false
+   },
+   {
+    "a": "SW8_pad_B",
+    "b": "R20_100k",
+    "xy_gap": 27.048,
+    "z_overlap": 0.4,
+    "ok": true,
+    "target_ok": true,
+    "hw_internal": false
+   },
+   {
+    "a": "SW8_pad_C",
+    "b": "SW8_pad_S",
+    "xy_gap": 1.23,
+    "z_overlap": 0.4,
+    "ok": true,
+    "target_ok": true,
+    "hw_internal": false
+   },
+   {
+    "a": "SW8_pad_C",
+    "b": "SW_brake_body",
+    "xy_gap": 0.53,
+    "z_overlap": 0.4,
+    "ok": true,
+    "target_ok": true,
+    "hw_internal": false
+   },
+   {
+    "a": "SW8_pad_C",
+    "b": "SW_throttle_body",
+    "xy_gap": 20.53,
+    "z_overlap": 0.4,
+    "ok": true,
+    "target_ok": true,
+    "hw_internal": false
+   },
+   {
+    "a": "SW8_pad_C",
+    "b": "SW_ignition_tact",
+    "xy_gap": 7.38,
+    "z_overlap": 0.4,
+    "ok": true,
+    "target_ok": true,
+    "hw_internal": false
+   },
+   {
+    "a": "SW8_pad_C",
+    "b": "SW_mode_tact",
+    "xy_gap": 12.467,
+    "z_overlap": 0.4,
+    "ok": true,
+    "target_ok": true,
+    "hw_internal": false
+   },
+   {
+    "a": "SW8_pad_C",
+    "b": "J1_USB_C16P",
+    "xy_gap": 16.87,
+    "z_overlap": 0.4,
+    "ok": true,
+    "target_ok": true,
+    "hw_internal": false
+   },
+   {
+    "a": "SW8_pad_C",
+    "b": "SW1_msk12c02_body",
+    "xy_gap": 17.293,
+    "z_overlap": 0.4,
+    "ok": true,
+    "target_ok": true,
+    "hw_internal": false
+   },
+   {
+    "a": "SW8_pad_C",
+    "b": "Q2_AO3401A",
+    "xy_gap": 23.562,
+    "z_overlap": 0.4,
+    "ok": true,
+    "target_ok": true,
+    "hw_internal": false
+   },
+   {
+    "a": "SW8_pad_C",
+    "b": "R20_100k",
+    "xy_gap": 24.75,
+    "z_overlap": 0.4,
+    "ok": true,
+    "target_ok": true,
+    "hw_internal": false
+   },
+   {
+    "a": "SW8_pad_S",
+    "b": "SW_brake_body",
+    "xy_gap": 0.53,
+    "z_overlap": 0.4,
+    "ok": true,
+    "target_ok": true,
+    "hw_internal": false
+   },
+   {
+    "a": "SW8_pad_S",
+    "b": "SW_throttle_body",
+    "xy_gap": 20.53,
+    "z_overlap": 0.4,
+    "ok": true,
+    "target_ok": true,
+    "hw_internal": false
+   },
+   {
+    "a": "SW8_pad_S",
+    "b": "SW_ignition_tact",
+    "xy_gap": 7.38,
+    "z_overlap": 0.4,
+    "ok": true,
+    "target_ok": true,
+    "hw_internal": false
+   },
+   {
+    "a": "SW8_pad_S",
+    "b": "SW_mode_tact",
+    "xy_gap": 13.01,
+    "z_overlap": 0.4,
+    "ok": true,
+    "target_ok": true,
+    "hw_internal": false
+   },
+   {
+    "a": "SW8_pad_S",
+    "b": "J1_USB_C16P",
+    "xy_gap": 16.928,
+    "z_overlap": 0.4,
+    "ok": true,
+    "target_ok": true,
+    "hw_internal": false
+   },
+   {
+    "a": "SW8_pad_S",
+    "b": "SW1_msk12c02_body",
+    "xy_gap": 17.29,
+    "z_overlap": 0.4,
+    "ok": true,
+    "target_ok": true,
+    "hw_internal": false
+   },
+   {
+    "a": "SW8_pad_S",
+    "b": "Q2_AO3401A",
+    "xy_gap": 21.977,
+    "z_overlap": 0.4,
+    "ok": true,
+    "target_ok": true,
+    "hw_internal": false
+   },
+   {
+    "a": "SW8_pad_S",
+    "b": "R20_100k",
+    "xy_gap": 22.889,
+    "z_overlap": 0.4,
+    "ok": true,
+    "target_ok": true,
+    "hw_internal": false
+   },
+   {
+    "a": "SW_brake_body",
+    "b": "SW_throttle_body",
+    "xy_gap": 14.2,
+    "z_overlap": 7.3,
+    "ok": true,
+    "target_ok": true,
+    "hw_internal": false
+   },
+   {
+    "a": "SW_brake_body",
+    "b": "SW_ignition_tact",
+    "xy_gap": 1.05,
+    "z_overlap": 4.5,
+    "ok": true,
+    "target_ok": true,
+    "hw_internal": false
+   },
+   {
+    "a": "SW_brake_body",
+    "b": "SW_mode_tact",
+    "xy_gap": 6.05,
+    "z_overlap": 4.5,
+    "ok": true,
+    "target_ok": true,
+    "hw_internal": false
+   },
+   {
+    "a": "SW_brake_body",
+    "b": "J1_USB_C16P",
+    "xy_gap": 18.6,
+    "z_overlap": 3.5,
+    "ok": true,
+    "target_ok": true,
+    "hw_internal": false
+   },
+   {
+    "a": "SW_brake_body",
+    "b": "SW1_msk12c02_body",
+    "xy_gap": 19.02,
+    "z_overlap": 1.4,
+    "ok": true,
+    "target_ok": true,
+    "hw_internal": false
+   },
+   {
+    "a": "SW_brake_body",
+    "b": "SW1_msk12c02_knob_sweep",
+    "xy_gap": 21.3,
+    "z_overlap": 1.0,
+    "ok": true,
+    "target_ok": true,
+    "hw_internal": false
+   },
+   {
+    "a": "SW_brake_body",
+    "b": "SW1_slider_cap_sweep",
+    "xy_gap": 25.1,
+    "z_overlap": 2.5,
+    "ok": true,
+    "target_ok": true,
+    "hw_internal": false
+   },
+   {
+    "a": "SW_brake_body",
+    "b": "Q2_AO3401A",
+    "xy_gap": 22.321,
+    "z_overlap": 1.1,
+    "ok": true,
+    "target_ok": true,
+    "hw_internal": false
+   },
+   {
+    "a": "SW_brake_body",
+    "b": "R20_100k",
+    "xy_gap": 22.809,
+    "z_overlap": 0.5,
+    "ok": true,
+    "target_ok": true,
+    "hw_internal": false
+   },
+   {
+    "a": "SW_brake_lever_sweep",
+    "b": "SW_throttle_lever_sweep",
+    "xy_gap": 15.0,
+    "z_overlap": 6.0,
+    "ok": true,
+    "target_ok": true,
+    "hw_internal": false
+   },
+   {
+    "a": "SW_throttle_body",
+    "b": "SW_ignition_tact",
+    "xy_gap": 8.05,
+    "z_overlap": 4.5,
+    "ok": true,
+    "target_ok": true,
+    "hw_internal": false
+   },
+   {
+    "a": "SW_throttle_body",
+    "b": "SW_mode_tact",
+    "xy_gap": 3.05,
+    "z_overlap": 4.5,
+    "ok": true,
+    "target_ok": true,
+    "hw_internal": false
+   },
+   {
+    "a": "SW_throttle_body",
+    "b": "J1_USB_C16P",
+    "xy_gap": 38.6,
+    "z_overlap": 3.5,
+    "ok": true,
+    "target_ok": true,
+    "hw_internal": false
+   },
+   {
+    "a": "SW_throttle_body",
+    "b": "SW1_msk12c02_body",
+    "xy_gap": 39.02,
+    "z_overlap": 1.4,
+    "ok": true,
+    "target_ok": true,
+    "hw_internal": false
+   },
+   {
+    "a": "SW_throttle_body",
+    "b": "SW1_msk12c02_knob_sweep",
+    "xy_gap": 41.3,
+    "z_overlap": 1.0,
+    "ok": true,
+    "target_ok": true,
+    "hw_internal": false
+   },
+   {
+    "a": "SW_throttle_body",
+    "b": "SW1_slider_cap_sweep",
+    "xy_gap": 45.1,
+    "z_overlap": 2.5,
+    "ok": true,
+    "target_ok": true,
+    "hw_internal": false
+   },
+   {
+    "a": "SW_throttle_body",
+    "b": "Q2_AO3401A",
+    "xy_gap": 40.941,
+    "z_overlap": 1.1,
+    "ok": true,
+    "target_ok": true,
+    "hw_internal": false
+   },
+   {
+    "a": "SW_throttle_body",
+    "b": "R20_100k",
+    "xy_gap": 40.426,
+    "z_overlap": 0.5,
+    "ok": true,
+    "target_ok": true,
+    "hw_internal": false
+   },
+   {
+    "a": "SW_ignition_tact",
+    "b": "SW_mode_tact",
+    "xy_gap": 1.9,
+    "z_overlap": 4.5,
+    "ok": true,
+    "target_ok": true,
+    "hw_internal": false
+   },
+   {
+    "a": "SW_ignition_tact",
+    "b": "J1_USB_C16P",
+    "xy_gap": 25.45,
+    "z_overlap": 3.5,
+    "ok": true,
+    "target_ok": true,
+    "hw_internal": false
+   },
+   {
+    "a": "SW_ignition_tact",
+    "b": "SW1_msk12c02_body",
+    "xy_gap": 25.87,
+    "z_overlap": 1.4,
+    "ok": true,
+    "target_ok": true,
+    "hw_internal": false
+   },
+   {
+    "a": "SW_ignition_tact",
+    "b": "SW1_msk12c02_knob_sweep",
+    "xy_gap": 28.15,
+    "z_overlap": 1.0,
+    "ok": true,
+    "target_ok": true,
+    "hw_internal": false
+   },
+   {
+    "a": "SW_ignition_tact",
+    "b": "SW1_slider_cap_sweep",
+    "xy_gap": 31.95,
+    "z_overlap": 2.5,
+    "ok": true,
+    "target_ok": true,
+    "hw_internal": false
+   },
+   {
+    "a": "SW_ignition_tact",
+    "b": "Q2_AO3401A",
+    "xy_gap": 28.625,
+    "z_overlap": 1.1,
+    "ok": true,
+    "target_ok": true,
+    "hw_internal": false
+   },
+   {
+    "a": "SW_ignition_tact",
+    "b": "R20_100k",
+    "xy_gap": 28.667,
+    "z_overlap": 0.5,
+    "ok": true,
+    "target_ok": true,
+    "hw_internal": false
+   },
+   {
+    "a": "SW_mode_tact",
+    "b": "J1_USB_C16P",
+    "xy_gap": 30.45,
+    "z_overlap": 3.5,
+    "ok": true,
+    "target_ok": true,
+    "hw_internal": false
+   },
+   {
+    "a": "SW_mode_tact",
+    "b": "SW1_msk12c02_body",
+    "xy_gap": 31.024,
+    "z_overlap": 1.4,
+    "ok": true,
+    "target_ok": true,
+    "hw_internal": false
+   },
+   {
+    "a": "SW_mode_tact",
+    "b": "SW1_msk12c02_knob_sweep",
+    "xy_gap": 33.671,
+    "z_overlap": 1.0,
+    "ok": true,
+    "target_ok": true,
+    "hw_internal": false
+   },
+   {
+    "a": "SW_mode_tact",
+    "b": "SW1_slider_cap_sweep",
+    "xy_gap": 37.241,
+    "z_overlap": 2.5,
+    "ok": true,
+    "target_ok": true,
+    "hw_internal": false
+   },
+   {
+    "a": "SW_mode_tact",
+    "b": "Q2_AO3401A",
+    "xy_gap": 36.257,
+    "z_overlap": 1.1,
+    "ok": true,
+    "target_ok": true,
+    "hw_internal": false
+   },
+   {
+    "a": "SW_mode_tact",
+    "b": "R20_100k",
+    "xy_gap": 36.695,
+    "z_overlap": 0.5,
+    "ok": true,
+    "target_ok": true,
+    "hw_internal": false
+   },
+   {
+    "a": "J1_USB_C16P",
+    "b": "SW1_msk12c02_body",
+    "xy_gap": 0.49,
+    "z_overlap": 1.4,
+    "ok": true,
+    "target_ok": false,
+    "hw_internal": true
+   },
+   {
+    "a": "J1_USB_C16P",
+    "b": "SW1_msk12c02_knob_sweep",
+    "xy_gap": 3.3,
+    "z_overlap": 1.0,
+    "ok": true,
+    "target_ok": true,
+    "hw_internal": true
+   },
+   {
+    "a": "J1_USB_C16P",
+    "b": "SW1_slider_cap_sweep",
+    "xy_gap": 2.05,
+    "z_overlap": 2.1,
+    "ok": true,
+    "target_ok": true,
+    "hw_internal": true
+   },
+   {
+    "a": "J1_USB_C16P",
+    "b": "Q2_AO3401A",
+    "xy_gap": 15.7,
+    "z_overlap": 1.1,
+    "ok": true,
+    "target_ok": true,
+    "hw_internal": true
+   },
+   {
+    "a": "J1_USB_C16P",
+    "b": "R20_100k",
+    "xy_gap": 18.95,
+    "z_overlap": 0.5,
+    "ok": true,
+    "target_ok": true,
+    "hw_internal": true
+   },
+   {
+    "a": "SW1_msk12c02_body",
+    "b": "Q2_AO3401A",
+    "xy_gap": 7.15,
+    "z_overlap": 1.1,
+    "ok": true,
+    "target_ok": true,
+    "hw_internal": true
+   },
+   {
+    "a": "SW1_msk12c02_body",
+    "b": "R20_100k",
+    "xy_gap": 10.4,
+    "z_overlap": 0.5,
+    "ok": true,
+    "target_ok": true,
+    "hw_internal": true
+   },
+   {
+    "a": "SW1_msk12c02_knob_sweep",
+    "b": "SW1_slider_cap_sweep",
+    "xy_gap": 2.8,
+    "z_overlap": 1.0,
+    "ok": true,
+    "target_ok": true,
+    "hw_internal": true
+   },
+   {
+    "a": "Q2_AO3401A",
+    "b": "R20_100k",
+    "xy_gap": 0.1,
+    "z_overlap": 0.5,
+    "ok": true,
+    "target_ok": false,
+    "hw_internal": true
+   }
+  ],
+  "tightest": [
+   {
+    "a": "Q2_AO3401A",
+    "b": "R20_100k",
+    "xy_gap": 0.1,
+    "z_overlap": 0.5,
+    "ok": true,
+    "target_ok": false,
+    "hw_internal": true
+   },
+   {
+    "a": "J1_USB_C16P",
+    "b": "SW1_msk12c02_body",
+    "xy_gap": 0.49,
+    "z_overlap": 1.4,
+    "ok": true,
+    "target_ok": false,
+    "hw_internal": true
+   },
+   {
+    "a": "SW8_pad_A",
+    "b": "SW_brake_body",
+    "xy_gap": 0.53,
+    "z_overlap": 0.4,
+    "ok": true,
+    "target_ok": true,
+    "hw_internal": false
+   },
+   {
+    "a": "SW8_pad_B",
+    "b": "SW_brake_body",
+    "xy_gap": 0.53,
+    "z_overlap": 0.4,
+    "ok": true,
+    "target_ok": true,
+    "hw_internal": false
+   },
+   {
+    "a": "SW8_pad_C",
+    "b": "SW_brake_body",
+    "xy_gap": 0.53,
+    "z_overlap": 0.4,
+    "ok": true,
+    "target_ok": true,
+    "hw_internal": false
+   },
+   {
+    "a": "SW8_pad_S",
+    "b": "SW_brake_body",
+    "xy_gap": 0.53,
+    "z_overlap": 0.4,
+    "ok": true,
+    "target_ok": true,
+    "hw_internal": false
+   },
+   {
+    "a": "SW_brake_body",
+    "b": "SW_ignition_tact",
+    "xy_gap": 1.05,
+    "z_overlap": 4.5,
+    "ok": true,
+    "target_ok": true,
+    "hw_internal": false
+   },
+   {
+    "a": "SW8_pad_A",
+    "b": "SW8_pad_B",
+    "xy_gap": 1.23,
+    "z_overlap": 0.4,
+    "ok": true,
+    "target_ok": true,
+    "hw_internal": false
+   }
+  ],
+  "violations": [],
+  "below_target": [],
+  "hw_internal_pairs": [
+   {
+    "a": "J1_USB_C16P",
+    "b": "SW1_msk12c02_body",
+    "xy_gap": 0.49,
+    "z_overlap": 1.4,
+    "ok": true,
+    "target_ok": false,
+    "hw_internal": true
+   },
+   {
+    "a": "J1_USB_C16P",
+    "b": "SW1_msk12c02_knob_sweep",
+    "xy_gap": 3.3,
+    "z_overlap": 1.0,
+    "ok": true,
+    "target_ok": true,
+    "hw_internal": true
+   },
+   {
+    "a": "J1_USB_C16P",
+    "b": "SW1_slider_cap_sweep",
+    "xy_gap": 2.05,
+    "z_overlap": 2.1,
+    "ok": true,
+    "target_ok": true,
+    "hw_internal": true
+   },
+   {
+    "a": "J1_USB_C16P",
+    "b": "Q2_AO3401A",
+    "xy_gap": 15.7,
+    "z_overlap": 1.1,
+    "ok": true,
+    "target_ok": true,
+    "hw_internal": true
+   },
+   {
+    "a": "J1_USB_C16P",
+    "b": "R20_100k",
+    "xy_gap": 18.95,
+    "z_overlap": 0.5,
+    "ok": true,
+    "target_ok": true,
+    "hw_internal": true
+   },
+   {
+    "a": "SW1_msk12c02_body",
+    "b": "Q2_AO3401A",
+    "xy_gap": 7.15,
+    "z_overlap": 1.1,
+    "ok": true,
+    "target_ok": true,
+    "hw_internal": true
+   },
+   {
+    "a": "SW1_msk12c02_body",
+    "b": "R20_100k",
+    "xy_gap": 10.4,
+    "z_overlap": 0.5,
+    "ok": true,
+    "target_ok": true,
+    "hw_internal": true
+   },
+   {
+    "a": "SW1_msk12c02_knob_sweep",
+    "b": "SW1_slider_cap_sweep",
+    "xy_gap": 2.8,
+    "z_overlap": 1.0,
+    "ok": true,
+    "target_ok": true,
+    "hw_internal": true
+   },
+   {
+    "a": "Q2_AO3401A",
+    "b": "R20_100k",
+    "xy_gap": 0.1,
+    "z_overlap": 0.5,
+    "ok": true,
+    "target_ok": false,
+    "hw_internal": true
+   }
+  ],
+  "mech_pairs_n": 90
+ },
+ "opening_cut": {
+  "opening": {
+   "y": [
+    12.2,
+    18.2
+   ],
+   "z": [
+    17.8,
+    21.3
+   ],
+   "y_size": 6.0,
+   "z_size": 3.5,
+   "through_wall": true,
+   "x": [
+    -0.5,
+    3.5
+   ]
+  },
+  "status": "CUT in both shell halves (back z17.8..18.0, front z18.0..21.3); replaces the old provisional 4x4 slot",
+  "clearance_to_J1_opening_y": 1.2,
+  "clearance_to_dial_disc_x": 7.5,
+  "remaining_wall_above_opening_z": 0.7,
+  "source": "hw-eda m02722 / Lead m02728 (provisional numbers to be confirmed on the real switch)"
+ },
+ "j1_support_pad": {
+  "version": "v3.3f",
+  "geometry": {
+   "x": [
+    1.5,
+    7.4
+   ],
+   "y": [
+    11.2,
+    12.9
+   ],
+   "z": [
+    15.5,
+    16.4
+   ],
+   "height": 0.9
+  },
+  "purpose": "local z-support for the PCB edge next to the J1 sunk USB-C board notch (9.2 x 4.9 at the left edge); only shell change compared with v3.3e",
+  "assumptions": {
+   "notch_y": [
+    1.9,
+    11.1
+   ],
+   "notch_x": [
+    2.5,
+    7.4
+   ],
+   "source": "hw布线中间结果 / Lead m02907; final notch coordinates pending hw"
+  },
+  "gating": "if the final notch y-range moves more than 0.5 mm, the pad y range must be moved accordingly and the back shell re-exported",
+  "pcb_b_side_keep_clear": {
+   "x": [
+    1.5,
+    7.4
+   ],
+   "y": [
+    11.2,
+    12.9
+   ],
+   "reason": "pad top is flush with the PCB bottom z16.4 - no bottom-side SMT there"
+  }
+ },
+ "deck_front_check_final": {
+  "Q2": {
+   "case": [
+    6.0,
+    28.0
+   ],
+   "bbox": [
+    4.35,
+    26.35,
+    7.65,
+    29.65
+   ],
+   "z": [
+    18.0,
+    19.1
+   ],
+   "to_screen_module_xy": 2.35,
+   "to_bezel_underside_z": 1.4,
+   "verdict": "OK - left of the screen-module footprint (x<10) and 1.4 mm below the bezel underside"
+  },
+  "R20": {
+   "case": [
+    8.5,
+    30.0
+   ],
+   "bbox": [
+    7.75,
+    29.6,
+    9.25,
+    30.4
+   ],
+   "z": [
+    18.0,
+    18.5
+   ],
+   "to_screen_module_xy": 0.75,
+   "to_bezel_underside_z": 2.0,
+   "verdict": "OK - 0.75 mm left of the screen-module footprint"
+  },
+  "verdict": "Q2 / R20 do not clash with the front shell or screen module"
+ },
+ "assembly_size": [
+  60.0,
+  40.0,
+  22.0
+ ]
+}

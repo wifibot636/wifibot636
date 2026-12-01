@@ -1,0 +1,18 @@
+# car-edc V3.3 deck-control coordinates for hw-eda (case / board / EDA frames, mm)
+# frames: CASE origin = front lower-left, +x right, +y up (towards the screen), z 0=back 22=front
+#         board_x = case_x - 30 ; board_y = case_y - 20   (no rotation, no mirror)
+#         eda_x   = board_x + 27.5 ; eda_y = 17.5 - board_y
+# PCB 55 x 35 R2 centred at case (30,20) -> board (0,0) -> eda (27.5,17.5)
+item,case_x,case_y,board_x,board_y,eda_x,eda_y,size_or_note
+SW8_DIAL_center,9.0,8.7,-21.0,-11.3,6.5,28.8,"disc D14.5 x2.0 z20-22; body 11.1x10 z18-20; body bbox case x3.45-14.55 y3.7-13.7; dial axis +z (flat on PCB front)"
+SW8_DIAL_keepout,9.0,8.7,-21.0,-11.3,6.5,28.8,"keep-out circle r7.55 (disc r7.25 + 0.3); no components above PCB inside this circle"
+SW10_BRAKE,26.0,9.0,-4.0,-11.0,23.5,28.5,"body rotated 90 deg = 5.8(x) x 12.8(y), z18-25.3; body bbox case x23.1-28.9 y2.6-15.4"
+SW10_BRAKE_lever,26.0,9.0,-4.0,-11.0,23.5,28.5,"printed lever arm +y: y9.0->14.9, width 4.0 (case x24-28), z25.3-31.3; tip 1.6 below screen frame (y16.5)"
+SW9_THROTTLE,46.0,9.0,16.0,-11.0,43.5,28.5,"body rotated 90 deg = 5.8(x) x 12.8(y), z18-25.3; body bbox case x43.1-48.9 y2.6-15.4"
+SW9_THROTTLE_lever,46.0,9.0,16.0,-11.0,43.5,28.5,"printed lever arm +y: y9.0->14.9, width 4.0 (case x44-48), z25.3-31.3"
+SW6_IGNITION,36.0,12.0,6.0,-8.0,33.5,25.5,"tact TS-1187A-B-I-B 5.1x5.1 H4.5, cap top z22.5"
+SW7_MODE,53.0,5.5,23.0,-14.5,50.5,32.0,"tact TS-1187A-B-I-B 5.1x5.1 H4.5, cap top z22.5"
+NOTE_layout,"dial left, brake inner x26, throttle outer x46; two long-lever micro switches rotated 90 deg, printed lever +y"
+NOTE_clearance,"disc-left wall 0.25 / disc-screen frame 0.55 / lever tip-screen frame 1.6 / ignition-brake body 4.55 / mode-throttle body 1.55 / mode-right wall 2.95"
+NOTE_deleted,"V1/V2 keys SW2 SW3 SW12 SW13 and J3 are DELETED on the V3 board (do not place)"
+NOTE_shell,"shell geometry identical to v3.2-A (60x40x22, 2xM2 (4.7,36)/(55.3,36), USB-C + power switch left wall, SWD window case y13.4-26.6)"

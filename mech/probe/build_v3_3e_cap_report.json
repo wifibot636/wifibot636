@@ -1,0 +1,45 @@
+{
+ "path": "E:\\6_harness\\car-edc\\mech\\exports\\case_v3_3e_slider_cap.STL",
+ "n_tri": 284,
+ "size": [
+  3.0,
+  5.0,
+  2.5
+ ],
+ "volume_cm3": 0.031,
+ "watertight": {
+  "n_tri": 284,
+  "n_edges": 426,
+  "open_edges": 0,
+  "nonmanifold_edges": 0,
+  "watertight": true
+ },
+ "outer": {
+  "x": [
+   -1.0,
+   2.0
+  ],
+  "y": [
+   12.7,
+   17.7
+  ],
+  "z": [
+   19.4,
+   21.9
+  ],
+  "corner_r": 0.6
+ },
+ "pocket": {
+  "x": [
+   0.35,
+   1.75
+  ],
+  "y": [
+   13.85,
+   16.55
+  ],
+  "depth": 1.5,
+  "open": "-z"
+ },
+ "note": "pocket clips over the MSK12C02 knob; knob height/travel to be confirmed on the real switch before printing"
+}

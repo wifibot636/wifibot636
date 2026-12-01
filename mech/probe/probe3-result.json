@@ -1,0 +1,82 @@
+{
+  "generated_at": "2026-11-25 22:24:17",
+  "elapsed_s": 10.03,
+  "planes": {
+    "front": "前视基准面",
+    "top": "上视基准面",
+    "right": "右视基准面"
+  },
+  "results": [
+    {
+      "name": "Q1 locate default planes by name",
+      "ok": true,
+      "secs": 0.282,
+      "value": {
+        "front": "前视基准面",
+        "top": "上视基准面",
+        "right": "右视基准面"
+      }
+    },
+    {
+      "name": "Q2 box 100x60x20 (Z direction test)",
+      "ok": false,
+      "secs": 2.099,
+      "error": "RuntimeError: FeatureExtrusion2 returned None"
+    },
+    {
+      "name": "Q3 start-offset extrusion T0=3 off=10 depth=5",
+      "ok": false,
+      "secs": 1.38,
+      "error": "RuntimeError: start-offset extrusion returned None"
+    },
+    {
+      "name": "Q4 through-all circle r5 at (40,20)",
+      "ok": false,
+      "secs": 0.408,
+      "error": "com_error 0x8002000F args=['-2147352561', '非选择性的参数。', 'None', 'None']"
+    },
+    {
+      "name": "Q5 blind cut 4x4 from Right plane depth 48.2",
+      "ok": false,
+      "secs": 0.924,
+      "error": "com_error 0x8002000F args=['-2147352561', '非选择性的参数。', 'None', 'None']"
+    },
+    {
+      "name": "Q6 blind cut 4x4 from Top plane depth 31.2",
+      "ok": false,
+      "secs": 1.249,
+      "error": "com_error 0x8002000F args=['-2147352561', '非选择性的参数。', 'None', 'None']"
+    },
+    {
+      "name": "Q7 STEP export",
+      "ok": true,
+      "secs": 1.769,
+      "value": "SaveAs3"
+    },
+    {
+      "name": "Q7 STL export",
+      "ok": false,
+      "secs": 0.039,
+      "error": "RuntimeError: all export variants failed for p3_model.stl"
+    },
+    {
+      "name": "Q7 SaveBMP",
+      "ok": true,
+      "secs": 0.041,
+      "value": true
+    },
+    {
+      "name": "Q9 inventory",
+      "ok": true,
+      "secs": 0.0,
+      "value": {
+        "p2_model.SLDPRT": 39396,
+        "p2_model.STEP": 4423,
+        "p2_model.bmp": 1440054,
+        "p3_model.bmp": 2100054,
+        "p3_model.step": 4423,
+        "p3_model.step_head": "ISO-10303-21;|\nHEADER;|\nFILE_DESCRIPTION (( 'STEP AP203' ),|"
+      }
+    }
+  ]
+}

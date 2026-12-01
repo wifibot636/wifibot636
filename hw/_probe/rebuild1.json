@@ -1,0 +1,2 @@
+
+{"ok":true,"value":{"err":["place-fallback J1","place-fallback J5"],"placed":62,"nudges":40,"pageUuid":"7329ec6cebaa7e41","overlaps":[],"pages":[["ab10761d22d2fc46","P1"],["7329ec6cebaa7e41","P2"]],"pageName":"P2","wires":208,"labels":143,"steps":["delP1=true","car-edc-hw-v1_sch.png=true","car-edc-hw-v1_sch.pdf=true","car-edc-hw-v1_netlist.txt=true"]},"logs":[],"durationMs":156164}

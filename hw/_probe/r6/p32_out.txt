@@ -1,0 +1,11 @@
+﻿
+{"ok":false,"error":{"code":"REQUEST_TIMEOUT","message":"invoke timed out after 239750ms (budget 240000ms; gave up waiting; the code may still be running in the render, and its result will be discarded)","cause":{"executionState":"UNKNOWN_OR_STILL_RUNNING","invocationId":"c3b468c9-2705-4026-bc76-f2473a5fb963"}}}
+lceda-pro.exe : REQUEST_TIMEOUT: invoke timed out after 239750ms (budget 240000ms; gave up waiting; the code may still 
+be running in the render, and its result will be discarded)
+所在位置 行:4 字符: 7
++ $out=(& $exe invoke --session $sid --code-file 'E:\6_harness\car-edc\ ...
++       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (REQUEST_TIMEOUT...l be discarded):String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+

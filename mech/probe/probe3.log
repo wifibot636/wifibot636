@@ -1,0 +1,35 @@
+[   0.08s] rev='32.0.1' docs=1
+[   1.81s] doc title='零件4'
+[   1.81s] --> Q1 locate default planes by name
+[   2.09s] OK   Q1 locate default planes by name (0.28s) {"front": "\u524d\u89c6\u57fa\u51c6\u9762", "top": "\u4e0a\u89c6\u57fa\u51c6\u9762", "right": "\u53f3\u89c6\u57fa\u51c6\u9762"}
+[   2.09s] --> Q2 box 100x60x20 (Z direction test)
+[   4.19s] FAIL Q2 box 100x60x20 (Z direction test) (2.10s): RuntimeError: FeatureExtrusion2 returned None
+[   4.19s]      Traceback (most recent call last): |   File "E:\6_harness\car-edc\mech\probe3.py", line 55, in run |     val = fn() |   File "E:\6_harness\car-edc\mech\probe3.py", line 171, in q2 |     raise RuntimeError("FeatureExtrusion2 returned None") | RuntimeError: FeatureExtrusion2 returned None | 
+[   4.20s] --> Q3 start-offset extrusion T0=3 off=10 depth=5
+[   5.58s] FAIL Q3 start-offset extrusion T0=3 off=10 depth=5 (1.38s): RuntimeError: start-offset extrusion returned None
+[   5.58s]      Traceback (most recent call last): |   File "E:\6_harness\car-edc\mech\probe3.py", line 55, in run |     val = fn() |   File "E:\6_harness\car-edc\mech\probe3.py", line 185, in q3 |     raise RuntimeError("start-offset extrusion returned None") | RuntimeError: start-offset extrusion returned None | 
+[   5.59s] --> Q4 through-all circle r5 at (40,20)
+[   5.99s] FAIL Q4 through-all circle r5 at (40,20) (0.41s): com_error 0x8002000F args=['-2147352561', '非选择性的参数。', 'None', 'None']
+[   6.00s]      Traceback (most recent call last): |   File "E:\6_harness\car-edc\mech\probe3.py", line 55, in run |     val = fn() |   File "E:\6_harness\car-edc\mech\probe3.py", line 198, in q4 |     f = cut(0, through_all=True) |   File "E:\6_harness\car-edc\mech\probe3.py", line 114, in cut |     return model.FeatureManager.FeatureCut4( |            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^ |         False, flip, False, 1 if through_all else 0, 0, depth_mm / 1000.0, 0.0, |         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ |         False, False, False, False, 0.0, 0.0, |         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ |         False, False, False, False, |         ^^^^^^^^^^^^^^^^^^
+[   6.00s] --> Q5 blind cut 4x4 from Right plane depth 48.2
+[   6.92s] FAIL Q5 blind cut 4x4 from Right plane depth 48.2 (0.92s): com_error 0x8002000F args=['-2147352561', '非选择性的参数。', 'None', 'None']
+[   6.92s]      Traceback (most recent call last): |   File "E:\6_harness\car-edc\mech\probe3.py", line 55, in run |     val = fn() |   File "E:\6_harness\car-edc\mech\probe3.py", line 213, in q5 |     f = cut(48.2) |   File "E:\6_harness\car-edc\mech\probe3.py", line 114, in cut |     return model.FeatureManager.FeatureCut4( |            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^ |         False, flip, False, 1 if through_all else 0, 0, depth_mm / 1000.0, 0.0, |         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ |         False, False, False, False, 0.0, 0.0, |         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ |         False, False, False, False, |         ^^^^^^^^^^^^^^^^^^^^^^^^^^^ |    
+[   6.92s] --> Q6 blind cut 4x4 from Top plane depth 31.2
+[   8.17s] FAIL Q6 blind cut 4x4 from Top plane depth 31.2 (1.25s): com_error 0x8002000F args=['-2147352561', '非选择性的参数。', 'None', 'None']
+[   8.17s]      Traceback (most recent call last): |   File "E:\6_harness\car-edc\mech\probe3.py", line 55, in run |     val = fn() |   File "E:\6_harness\car-edc\mech\probe3.py", line 229, in q6 |     f = cut(31.2) |   File "E:\6_harness\car-edc\mech\probe3.py", line 114, in cut |     return model.FeatureManager.FeatureCut4( |            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^ |         False, flip, False, 1 if through_all else 0, 0, depth_mm / 1000.0, 0.0, |         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ |         False, False, False, False, 0.0, 0.0, |         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ |         False, False, False, False, |         ^^^^^^^^^^^^^^^^^^^^^^^^^^^ |    
+[   8.18s] --> Q7 STEP export
+[   8.46s]    Extension.SaveAs(6x) raised com_error 0x80020005 args=['-2147352571', '类型不匹配。', 'None', '5']
+[   8.51s]    Extension.SaveAs(4x) raised com_error 0x8002000F args=['-2147352561', '非选择性的参数。', 'None', 'None']
+[   9.94s]    SaveAs3 -> 0 ok=True size=4423
+[   9.95s] OK   Q7 STEP export (1.77s) "SaveAs3"
+[   9.95s] --> Q7 STL export
+[   9.96s]    Extension.SaveAs(6x) raised com_error 0x80020005 args=['-2147352571', '类型不匹配。', 'None', '5']
+[   9.98s]    Extension.SaveAs(4x) raised com_error 0x8002000F args=['-2147352561', '非选择性的参数。', 'None', 'None']
+[   9.98s]    SaveAs3 -> 1 ok=False size=0
+[   9.98s] FAIL Q7 STL export (0.04s): RuntimeError: all export variants failed for p3_model.stl
+[   9.99s]      Traceback (most recent call last): |   File "E:\6_harness\car-edc\mech\probe3.py", line 55, in run |     val = fn() |   File "E:\6_harness\car-edc\mech\probe3.py", line 240, in <lambda> |     run("Q7 STL export", lambda: export(os.path.join(TMP, "p3_model.stl"))) |                                  ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ |   File "E:\6_harness\car-edc\mech\probe3.py", line 135, in export |     raise RuntimeError("all export variants failed for %s" % os.path.basename(path)) | RuntimeError: all export variants failed for p3_model.stl | 
+[   9.99s] --> Q7 SaveBMP
+[  10.03s] OK   Q7 SaveBMP (0.04s) true
+[  10.03s] --> Q9 inventory
+[  10.03s] OK   Q9 inventory (0.00s) {"p2_model.SLDPRT": 39396, "p2_model.STEP": 4423, "p2_model.bmp": 1440054, "p3_model.bmp": 2100054, "p3_model.step": 4423, "p3_model.step_head": "ISO-10303-21;|\nHEADER;|\nFILE_DESCRIPTION (( 'STEP AP203' ),|"}
+[  10.03s] done -> E:\6_harness\car-edc\mech\probe\probe3-result.json

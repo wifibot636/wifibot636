@@ -1,0 +1,11 @@
+const MM=39.3701;const out={};
+const pcb=(await eda.dmt_Pcb.getAllPcbsInfo())[0];
+const tab=await eda.dmt_EditorControl.openDocument(pcb.uuid);const tabId=tab.tabId||tab;
+await eda.dmt_EditorControl.activateDocument(tabId);await eda.dmt_EditorControl.waitForDocumentReady(tabId,60000);
+let all=await eda.pcb_PrimitiveComponent.getAll()||[];
+const j1=all.filter(c=>c.getState_Designator()==='J1')[0];
+out.j1=[j1.getState_X(),j1.getState_Y(),j1.getState_Rotation()];
+out.padCount = await eda.pcb_PrimitivePad.getAllPrimitiveId ? (await eda.pcb_PrimitivePad.getAllPrimitiveId()).length : 'n/a';
+const pads = await eda.pcb_PrimitivePad.getAll()||[];
+out.sample = pads.slice(0,3).map(p=>({id:p.getState_PrimitiveId?p.getState_PrimitiveId():null, net:p.getState_Net?p.getState_Net():null, x:p.getState_X?p.getState_X():null, y:p.getState_Y?p.getState_Y():null}));
+return out;

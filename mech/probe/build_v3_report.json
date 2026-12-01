@@ -1,0 +1,296 @@
+{
+ "back_shell": {
+  "path": "E:\\6_harness\\car-edc\\mech\\exports\\case_v3_back_shell.STL",
+  "n_tri": 7090,
+  "bbox_min": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "bbox_max": [
+   60.0,
+   40.0,
+   18.0
+  ],
+  "size": [
+   60.0,
+   40.0,
+   18.0
+  ],
+  "volume_cm3": 11.337,
+  "watertight": {
+   "n_tri": 7090,
+   "n_edges": 10635,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "watertight": true
+  }
+ },
+ "front_shell": {
+  "path": "E:\\6_harness\\car-edc\\mech\\exports\\case_v3_front_shell.STL",
+  "n_tri": 1658,
+  "bbox_min": [
+   0.0,
+   0.0,
+   18.0
+  ],
+  "bbox_max": [
+   60.0,
+   40.0,
+   22.0
+  ],
+  "size": [
+   60.0,
+   40.0,
+   4.0
+  ],
+  "volume_cm3": 2.639,
+  "watertight": {
+   "n_tri": 1658,
+   "n_edges": 2487,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "watertight": true
+  }
+ },
+ "checks": [
+  {
+   "name": "back plate solid",
+   "point": [
+    20.0,
+    20.0,
+    0.3
+   ],
+   "expect": true,
+   "got": true,
+   "ok": true
+  },
+  {
+   "name": "back speaker recess open",
+   "point": [
+    38.0,
+    13.0,
+    0.5
+   ],
+   "expect": false,
+   "got": false,
+   "ok": true
+  },
+  {
+   "name": "back grille hole open",
+   "point": [
+    30.0,
+    15.6,
+    1.25
+   ],
+   "expect": false,
+   "got": false,
+   "ok": true
+  },
+  {
+   "name": "back chamber empty",
+   "point": [
+    30.0,
+    30.0,
+    3.0
+   ],
+   "expect": false,
+   "got": false,
+   "ok": true
+  },
+  {
+   "name": "back chamber lid solid",
+   "point": [
+    30.0,
+    30.0,
+    6.1
+   ],
+   "expect": true,
+   "got": true,
+   "ok": true
+  },
+  {
+   "name": "back cavity empty",
+   "point": [
+    20.0,
+    20.0,
+    10.0
+   ],
+   "expect": false,
+   "got": false,
+   "ok": true
+  },
+  {
+   "name": "back post solid",
+   "point": [
+    6.7,
+    36.0,
+    8.0
+   ],
+   "expect": true,
+   "got": true,
+   "ok": true
+  },
+  {
+   "name": "back post pilot open",
+   "point": [
+    4.7,
+    36.0,
+    14.0
+   ],
+   "expect": false,
+   "got": false,
+   "ok": true
+  },
+  {
+   "name": "back wheel slot open",
+   "point": [
+    59.3,
+    10.0,
+    12.0
+   ],
+   "expect": false,
+   "got": false,
+   "ok": true
+  },
+  {
+   "name": "back usb-c open",
+   "point": [
+    0.7,
+    6.0,
+    17.0
+   ],
+   "expect": false,
+   "got": false,
+   "ok": true
+  },
+  {
+   "name": "back pwr slot open",
+   "point": [
+    0.7,
+    14.0,
+    17.0
+   ],
+   "expect": false,
+   "got": false,
+   "ok": true
+  },
+  {
+   "name": "back shell right wall solid (above wheel)",
+   "point": [
+    59.3,
+    10.0,
+    20.0
+   ],
+   "expect": false,
+   "got": false,
+   "ok": true
+  },
+  {
+   "name": "front rim solid",
+   "point": [
+    1.0,
+    21.0,
+    18.5
+   ],
+   "expect": true,
+   "got": true,
+   "ok": true
+  },
+  {
+   "name": "front deck open",
+   "point": [
+    20.0,
+    8.0,
+    18.5
+   ],
+   "expect": false,
+   "got": false,
+   "ok": true
+  },
+  {
+   "name": "front window open",
+   "point": [
+    30.0,
+    27.25,
+    21.0
+   ],
+   "expect": false,
+   "got": false,
+   "ok": true
+  },
+  {
+   "name": "front bezel solid",
+   "point": [
+    30.0,
+    38.5,
+    21.0
+   ],
+   "expect": true,
+   "got": true,
+   "ok": true
+  },
+  {
+   "name": "front screen frame solid",
+   "point": [
+    6.0,
+    27.25,
+    19.0
+   ],
+   "expect": true,
+   "got": true,
+   "ok": true
+  },
+  {
+   "name": "front screw hole open",
+   "point": [
+    4.7,
+    36.0,
+    21.0
+   ],
+   "expect": false,
+   "got": false,
+   "ok": true
+  },
+  {
+   "name": "front wheel slot open",
+   "point": [
+    59.3,
+    10.0,
+    19.0
+   ],
+   "expect": false,
+   "got": false,
+   "ok": true
+  },
+  {
+   "name": "front usb-c open",
+   "point": [
+    0.7,
+    6.0,
+    19.0
+   ],
+   "expect": false,
+   "got": false,
+   "ok": true
+  },
+  {
+   "name": "front pwr slot open",
+   "point": [
+    0.7,
+    14.0,
+    19.0
+   ],
+   "expect": false,
+   "got": false,
+   "ok": true
+  }
+ ],
+ "checks_failed": 0,
+ "assembly_size": [
+  60.0,
+  40.0,
+  22.0
+ ],
+ "speaker_chamber_cm3": 6.6
+}

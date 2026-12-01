@@ -1,0 +1,100 @@
+321|
+322|
+323|def _open_slot():
+324|    return m.rect(OPEN_X0, OPEN_Y0, OPEN_X1, OPEN_Y1)
+325|
+326|
+327|OLD_SLOT_WALL = None   # filled at first use (back wall part of the old slot)
+328|OLD_SLOT_RIM = None    # filled at first use (front rim strip of the old slot)
+329|
+330|
+331|def back_region_e(z):
+332|    """v3.3e back shell: refill the superseded slot inside the wall, cut the new."""
+333|    global OLD_SLOT_WALL
+334|    if OLD_SLOT_WALL is None:
+335|        OLD_SLOT_WALL = m.rect(0.0, 12.0, 1.5, 16.0)   # 1.5 mm wall only
+336|    r = m.u(b32.back_region(z), OLD_SLOT_WALL)
+337|    if OPEN_Z0 <= z < 18.0:
+338|        r = m.d(r, _open_slot())
+339|    return r
+340|
+341|
+342|def front_region_e(z):
+343|    """v3.3e front shell: refill the old rim notch strip, cut the new slot."""
+344|    global OLD_SLOT_RIM
+345|    if OLD_SLOT_RIM is None:
+346|        OLD_SLOT_RIM = m.rect(0.0, 12.0, 2.5, 12.2)    # only the 0.2 mm strip
+347|    r = m.u(b32.front_region(z), OLD_SLOT_RIM)
+348|    if 18.0 <= z < OPEN_Z1:
+349|        r = m.d(r, _open_slot())
+350|    return r
+351|
+352|
+353|def back_levels():
+354|    lv = [b[0] for b in b32.BACK_BANDS]
+355|    if OPEN_Z0 not in lv:
+356|        lv.append(OPEN_Z0)
+357|    lv = sorted(set(lv))
+358|    lv.append(18.0)
+359|    return sorted(set(lv))
+360|
+361|
+362|def front_levels():
+363|    lv = [b[0] for b in b32.FRONT_BANDS] + [22.0, OPEN_Z1]
+364|    return sorted(set(lv))
+365|
+366|
+367|def main():
+368|    os.makedirs(OUT, exist_ok=True)
+369|    os.makedirs(PROBE, exist_ok=True)
+370|    col = collision_check()
+371|    rep = {
+372|        "version": "v3.3e-msk12c02-opening-cut",
+373|        "note": "v3.3b deck layout with corrected hw envelopes: encoder "
+374|                "body is rot90 (10x11.1) and the A/S/C/B pads sit on a r7.72 "
+375|                "ring OUTSIDE the body bbox (on board, outside the r7.55 "
+376|                "keep-out); SW1 is the real 8.8x3.8 SS12D00G3 (1 A "
+377|                "replacement pending).  Shell geometry unchanged, review only",
+378|        "shell_same_as": "v3.2-A-final-H4.5",
+379|        "power_switch_opening_variants": {
+380|            "A_low_profile_front_mount": {
+381|                "assumption": "hw picks a 1 A slide switch with body height "
+382|                              "<= 4.0 mm so it fits in front of the PCB",
+383|                "opening": {"y": [11.0, 24.0], "z": [15.0, 21.5],
+384|                            "y_size": 13.0, "z_size": 6.5},
+385|                "status": "recorded only - not cut",
+386|            },
+387|            "B_back_mount_SS-12D10L3": {
+388|                "assumption": "SS-12D10L3 mounted from the back side, body "
+389|                              "z10.0..16.4, lever centre z13.2 (all numerics "
+390|                              "pending hw)",
+391|                "opening": {"y": [11.0, 24.0], "z": [10.5, 13.5],
+392|                            "y_size": 13.0, "z_size": 3.0},
+393|                "status": "recorded only - not cut",
+394|            },
+395|            "checks": {
+396|                "J1_usb_c_opening": {"y": [4.75, 8.25], "z": [16.0, 19.5]},
+397|                "A_to_J1_gap_y": round(11.0 - 8.25, 3),
+398|                "A_to_J1_gap_z": round(21.5 - 16.0, 3),
+399|                "B_to_J1_gap_y": round(11.0 - 8.25, 3),
+400|                "B_to_J1_gap_z": round(16.0 - 13.5, 3),
+401|                "grip_zone_y": [0.0, 10.0],
+402|                "A_outside_grip_zone": True,
+403|                "B_outside_grip_zone": True,
+404|                "B_body_x_span": [2.5, 9.2],
+405|                "battery_x_span": [8.0, 48.0],
+406|                "B_body_battery_overlap_x": 1.2,
+407|                "B_body_battery_overlap_z": 6.1,
+408|                "B_verdict": "battery interference 1.2 mm in x (switch body "
+409|                             "x8.0..9.2 vs battery x_min 8.0) --> needs the "
+410|                             "battery shifted right by >= 1.4 mm, or a switch "
+411|                             "body that stays at x <= 8.0 (not possible when "
+412|                             "the body is pressed against the inner wall) - "
+413|                             "pending hw",
+414|            },
+415|            "note": "SUPERSEDED by power_switch_2a (Lead m02663) - kept for traceability; do not cut",
+416|        },
+417|        "power_switch_2a": {
+418|            "decision": "Lead m02663 - option 2a: low-profile SMD switch "
+419|                        "K3-1203S-E1 (H0.7) + P-MOS AO3401A carries the 1 A "
+420|                        "load; the switch only drives the gate",

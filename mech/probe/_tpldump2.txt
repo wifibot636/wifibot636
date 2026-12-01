@@ -1,0 +1,70 @@
+106|    # a r7.72 ring outside the body bbox (still on the board, outside keep-out)
+107|    rect(pg, fx(DIAL_CX - 5.0), fy(DIAL_CY + 11.1 / 2),
+108|         fx(DIAL_CX + 5.0), fy(DIAL_CY - 11.1 / 2), C_REF, 0.35, True)
+109|    pg.circle(fx(DIAL_CX), fy(DIAL_CY), ENC_PAD_R, C_REF, 0.3, "[0.9 0.9] 0")
+110|    for py in (4.70, 7.23, 10.17, 12.70):
+111|        rect(pg, fx(25.52), fy(py + 0.45), fx(26.42), fy(py - 0.45), C_HOLE, 0.4)
+112|
+113|    # pedals: rotated body + lever arm pointing +y (up)
+114|    for nm, (cx, cy) in (("刹车 SW10", BRAKE), ("油门 SW9", THROTTLE)):
+115|        rect(pg, fx(cx - SW_X / 2), fy(cy + SW_Y / 2),
+116|             fx(cx + SW_X / 2), fy(cy - SW_Y / 2), C_HOLE, 0.5)
+117|        cross(pg, fx(cx), fy(cy), 1.6)
+118|        rect(pg, fx(cx - LEVER_W / 2), fy(LEVER_Y1),
+119|             fx(cx + LEVER_W / 2), fy(LEVER_Y0), C_GRN, 0.65)
+120|        # lever sweep envelope (dashed)
+121|        rect(pg, fx(cx - LEVER_W / 2 - 0.5), fy(LEVER_Y1 + 0.5),
+122|             fx(cx + LEVER_W / 2 + 0.5), fy(LEVER_Y0 - 0.5), C_DIM, 0.3, True)
+123|
+124|    # tacts
+125|    for nm, (cx, cy) in (("点火 SW6", IGNITION), ("模式 SW7", MODE)):
+126|        rect(pg, fx(cx - TACT / 2), fy(cy + TACT / 2), fx(cx + TACT / 2),
+127|             fy(cy - TACT / 2), C_HOLE, 0.45)
+128|        cross(pg, fx(cx), fy(cy), 3.0, C_OUT, 0.5)
+129|
+130|    # finger reach band
+131|    _dash(pg, fx(18.0), fy(0.8), fx(56.0), fy(0.8), C_DIM, 0.35)
+132|    _dash(pg, fx(18.0), fy(0.8), fx(18.0), fy(13.0), C_DIM, 0.3)
+133|    _dash(pg, fx(56.0), fy(0.8), fx(56.0), fy(13.0), C_DIM, 0.3)
+134|    _dash(pg, fx(18.0), fy(13.0), fx(56.0), fy(13.0), C_DIM, 0.3)
+135|    pg.text(fx(20.0), fy(0.8) + 3.4, "手指可达区（拇指，参考）· 微动柄扫掠见虚线", size=3.6,
+136|            col=C_DIM)
+137|
+138|    # v3.3d: switch opening extents on the left wall (13.0 along y, z pending)
+139|    _dash(pg, fx(1.5), fy(11.0), fx(1.5), fy(24.0), C_HOLE, 0.45)
+140|    _dash(pg, fx(0.0), fy(11.0), fx(1.5), fy(11.0), C_HOLE, 0.4)
+141|    _dash(pg, fx(0.0), fy(24.0), fx(1.5), fy(24.0), C_HOLE, 0.4)
+142|
+143|    # screws + left wall ports
+144|    for px, py in POST_XY:
+145|        pg.circle(fx(px), fy(py), 3.0, C_REF, 0.35)
+146|        pg.circle(fx(px), fy(py), 1.35, C_HOLE, 0.5)
+147|        cross(pg, fx(px), fy(py), 1.6)
+148|    for (wdt, hgt, cy) in (USBC, PWR):
+149|        _dash(pg, fx(-1.6), fy(cy - hgt / 2), fx(0.0), fy(cy - hgt / 2), C_HOLE, 0.4)
+150|        _dash(pg, fx(-1.6), fy(cy + hgt / 2), fx(0.0), fy(cy + hgt / 2), C_HOLE, 0.4)
+151|        pg.line(fx(0.0), fy(cy - hgt / 2), fx(0.0), fy(cy + hgt / 2), C_OUT, 0.5)
+152|
+153|    # dimensions
+154|    pg.dim_h(fx(0), fx(W), fy(0) + 10.0, "60.0", size=4.6)
+155|    pg.dim_v(fy(0), fy(H), fx(0) - 9.0, "40.0", size=4.6)
+156|    pg.dim_h(fx(SCR_CX - WIN_W / 2), fx(SCR_CX + WIN_W / 2),
+157|             fy(SCR_CY + WIN_H / 2) + 2.6, "34.5 屏窗", size=4.6)
+158|    pg.dim_v(fy(SCR_CY - WIN_H / 2), fy(SCR_CY + WIN_H / 2), fx(SCR_CX) + 21.0,
+159|             "18.5", size=4.6)
+160|    pg.dim_h(fx(0), fx(DIAL_CX), fy(0) + 2.8, "18.25 盘心", size=4.2)
+161|    pg.dim_h(fx(DIAL_CX - DIAL_R), fx(DIAL_CX + DIAL_R),
+162|             fy(DIAL_CY + DIAL_R) + 2.2, "Ø14.5", size=4.2)
+163|    pg.dim_h(fx(BRAKE[0]), fx(THROTTLE[0]), fy(0) + 6.4, "20.0 中心距", size=4.2)
+164|    pg.dim_v(fy(LEVER_Y1), fy(SCREEN_FRAME_BOTTOM), fx(THROTTLE[0]) + 6.2,
+165|             "1.6", size=3.8)
+166|
+167|    # badges (kept inside the feature areas so nothing overlaps the labels)
+168|    pg.badge(1, fx(SCR_CX), fy(SCR_CY + WIN_H / 2) + 6.2)
+169|    pg.badge(2, fx(DIAL_CX), fy(DIAL_CY + 4.6), 1.8)
+170|    pg.badge(3, fx(BRAKE[0]), fy(BRAKE[1] - 4.8), 1.8)
+171|    pg.badge(4, fx(THROTTLE[0]), fy(THROTTLE[1] - 4.8), 1.8)
+172|    pg.badge(5, fx(IGNITION[0]) + 3.6, fy(IGNITION[1]) - 3.6, 1.8)
+173|    pg.badge(6, fx(MODE[0]) + 4.2, fy(MODE[1]) + 1.0, 1.8)
+174|
+175|    # short feature names (coordinates are in the legend below)

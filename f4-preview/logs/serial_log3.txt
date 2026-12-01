@@ -1,0 +1,72 @@
+
+[USB] CDC configured, log start
+[SYS] engine ON
+[DASH] t=10278 spd=0 rpm=402 gear=1 fuel=77 th=0 brk=0 turn=0
+[THR] DOWN
+[DASH] t=11278 spd=13 rpm=1755 gear=1 fuel=77 th=80 brk=0 turn=0
+[DASH] t=12278 spd=36 rpm=4214 gear=1 fuel=77 th=100 brk=0 turn=0
+[SHIFT] up 1->2 rpm=6277 th=100% hold=100% up=6200 spd=51 why=th
+[DASH] t=13278 spd=55 rpm=3583 gear=2 fuel=77 th=100 brk=0 turn=0
+[DASH] t=14278 spd=76 rpm=5006 gear=2 fuel=77 th=100 brk=0 turn=0
+[DASH] t=15299 spd=93 rpm=6134 gear=2 fuel=77 th=100 brk=0 turn=0
+[SHIFT] up 2->3 rpm=6209 th=100% hold=100% up=6200 spd=93 why=th
+[DASH] t=16310 spd=104 rpm=4648 gear=3 fuel=77 th=100 brk=0 turn=0
+[DASH] t=17322 spd=117 rpm=5217 gear=3 fuel=77 th=100 brk=0 turn=0
+[DASH] t=18335 spd=127 rpm=5695 gear=3 fuel=77 th=100 brk=0 turn=0
+[DASH] t=19340 spd=136 rpm=6093 gear=3 fuel=77 th=100 brk=0 turn=0
+[SHIFT] up 3->4 rpm=6208 th=100% hold=100% up=6200 spd=138 why=th
+[DASH] t=20348 spd=143 rpm=4822 gear=4 fuel=77 th=100 brk=0 turn=0
+
+[USB] CDC configured, log start
+
+[USB] CDC configured, log start
+[SYS] engine ON
+[DASH] t=228748 spd=0 rpm=402 gear=1 fuel=77 th=0 brk=0 turn=0
+[DASH] t=229748 spd=0 rpm=850 gear=1 fuel=77 th=0 brk=0 turn=0
+[DASH] t=230748 spd=0 rpm=850 gear=1 fuel=77 th=0 brk=0 turn=0
+[THR] DOWN
+[DASH] t=231748 spd=8 rpm=1578 gear=1 fuel=77 th=64 brk=0 turn=0
+[DASH] t=232748 spd=31 rpm=3641 gear=1 fuel=77 th=100 brk=0 turn=0
+[SHIFT] up 1->2 rpm=6277 th=100% hold=100% up=6200 spd=51 why=th
+[DASH] t=233748 spd=51 rpm=3939 gear=1 fuel=77 th=100 brk=0 turn=0
+[DASH] t=234748 spd=72 rpm=4733 gear=2 fuel=77 th=100 brk=0 turn=0
+[DASH] t=235766 spd=90 rpm=5941 gear=2 fuel=77 th=100 brk=0 turn=0
+[SHIFT] up 2->3 rpm=6209 th=100% hold=100% up=6200 spd=93 why=th
+[DASH] t=236776 spd=101 rpm=4521 gear=3 fuel=77 th=100 brk=0 turn=0
+[DASH] t=237790 spd=114 rpm=5111 gear=3 fuel=77 th=100 brk=0 turn=0
+[DASH] t=238800 spd=125 rpm=5605 gear=3 fuel=77 th=100 brk=0 turn=0
+[DASH] t=239807 spd=134 rpm=6018 gear=3 fuel=77 th=100 brk=0 turn=0
+[SHIFT] up 3->4 rpm=6206 th=100% hold=100% up=6200 spd=138 why=th
+[DASH] t=240813 spd=141 rpm=4762 gear=4 fuel=77 th=100 brk=0 turn=0
+[THR] UP 10025ms th=100%
+[DASH] t=241817 spd=143 rpm=4886 gear=4 fuel=77 th=0 brk=0 turn=0
+[SHIFT] up 4->5 rpm=4846 th=0% hold=66% up=4774 spd=142 why=peak
+[DASH] t=242817 spd=141 rpm=4036 gear=5 fuel=77 th=0 brk=0 turn=0
+[DASH] t=243818 spd=138 rpm=3957 gear=5 fuel=77 th=0 brk=0 turn=0
+[THR] DOWN
+[SHIFT] up 5->6 rpm=3926 th=3% hold=3% up=2134 spd=137 why=th
+[DASH] t=244818 spd=138 rpm=3250 gear=6 fuel=77 th=51 brk=0 turn=0
+[DASH] t=245820 spd=143 rpm=3369 gear=6 fuel=77 th=100 brk=0 turn=0
+[THR] UP 2564ms th=100%
+[DASH] t=246822 spd=149 rpm=3507 gear=6 fuel=77 th=84 brk=0 turn=0
+[DASH] t=247822 spd=148 rpm=3508 gear=6 fuel=77 th=0 brk=0 turn=0
+[KEY] PC13 DOWN brake
+[KEY] PC13 UP
+[SYS] engine OFF
+[SKIN] RS
+[SYS] engine ON (RS)
+[DASH] t=251943 spd=0 rpm=402 gear=1 fuel=77 th=0 brk=0 turn=0
+[DASH] t=252974 spd=0 rpm=850 gear=1 fuel=77 th=0 brk=0 turn=0
+[DASH] t=253974 spd=0 rpm=850 gear=1 fuel=77 th=0 brk=0 turn=0
+[KEY] PC13 DOWN brake
+[DASH] t=254974 spd=0 rpm=850 gear=1 fuel=77 th=0 brk=1 turn=0
+[KEY] PC13 UP
+[DASH] t=255974 spd=0 rpm=850 gear=1 fuel=77 th=0 brk=0 turn=0
+[DASH] t=256974 spd=0 rpm=850 gear=1 fuel=77 th=0 brk=0 turn=0
+[DASH] t=257974 spd=0 rpm=850 gear=1 fuel=77 th=0 brk=0 turn=0
+[DASH] t=258974 spd=0 rpm=850 gear=1 fuel=77 th=0 brk=0 turn=0
+[DASH] t=259974 spd=0 rpm=850 gear=1 fuel=77 th=0 brk=0 turn=0
+[KEY] PC13 DOWN brake
+[KEY] PC13 UP
+[SYS] engine OFF (RS)
+[SKIN] VC

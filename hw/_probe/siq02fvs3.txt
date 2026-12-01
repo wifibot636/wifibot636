@@ -1,0 +1,315 @@
+=== page 1 ===
+MITSUMI
+Slide and Rotary Encoder Switches
+SIQ Series
+Switches
+FEATURES
+1. Small mount area.(11.1   10).
+2. Rotary encoder is 15 detents.
+3. By the composite with a rotary encoder and
+slide switch, compound operation of three
+directions is possible.
+4. Example of rotary encoder+slide switch use.
+It can be used as a function key called menu
+selection+determination.
+5. The mounting height to the operation dial in a
+set state is 4mm. and thin shape-ized
+realization.(Operation dial can be customized.)
+6. SMT type and reflow-soldering for surface
+mounting.
+7. After the installation, you can attach the knob
+of your design on the type without the knob. 
+USES
+1. A compound control switch for the machine which is portable besides that the CD-MD player, PDA, digital
+still camera.
+MODEL NAME CODE
+S I Q - 0 2 F V S 1
+Mounting shape
+1 (Hand soldering type)
+3 (Re-flow soldering type)
+S (Standard)
+D (without knob type)
+V (Installation :  Vertical insert, Hand Soldering.)
+F (15-detent)
+02 (2-circuit)
+Q (Slide and Rotary encoder)
+I (Digital output)
+S (Switch)
+=== page 2 ===
+MITSUMI
+Slide and Rotary Encoder Switches
+SPECIFICATIONS
+Rating
+0.5mA, 5V DC
+Electrical
+Contact Resistance
+1ohmor less
+Characteristics
+Insulation Resistance
+10Mohmor more
+Withstand Voltage
+1 minute at 50V AC
+Mechanical
+Operating Force
+3~6N (Part Slide)
+Characteristics
+Rotational Torque
+5mN · m (49gf · cm) or less (Part Rotary encoder)
+50,000 cycles (Part Slide)
+Life
+50,000 cycles (Part Rotary encoder)
+TYPE
+Model Name Code
+Order Number
+No. of Detent
+Rotational Torque
+Pcs
+SIQ-02FVS1
+R66 6288
+15
+5mN · m (49gf · cm) or less
+250
+SIQ-02FVS3
+R66 6557
+15
+5mN · m (49gf · cm) or less
+500
+SIQ-02FVD1
+R66 6861
+15
+5mN · m (49gf · cm) or less
+500
+=== page 3 ===
+MITSUMI
+9.6
+2-ø1.6
+2.95
+8
+4-1.3
+1.3
+1
+0.5
+2
+4
+6
+3.85
+7.25
+4-1.2
+0
+Holes
++0.05
+2-45°
+2-4
+2-1.2
+6±0.05
+2-0.85
+4-1.3
+0
+-0.1
+2-ø1.55
+0
+-0.05
+4.5±0.05
+Land Dimensions
+Metal_Mask: t=150µm
+Aperture Rate:100%
+1.3
+4.5
+5.4
+7.1
+8.3
+A
+S
+C
+B
+A
+S
+C
+B
+A
+S
+C
+B
+: ENCODER
+: SLIDE SW
+: COM
+ENCODER
+SLIDE SW
+CIRCUIT
+10.3
+ø14.5
+±0.1
+Dial Knob
+Color: Black
+4-1
+0
+-0.1
+2.95
+8
+SIQ-02FVS3
+DIMENSIONS
+2.95
+6
+10.1
+4
+2.9
+6-ø1.1
++0.1
+ 0
+2-ø1.55
++0.1
+ 0
+(4.5)
+8
+1
+ 0
+-0.1
+3.85
+7.25
+6±0.05
+1.6
+2-ø1.55
+ 0
+-0.05
+4.5±0.05
+(R4.2)
+1.3
+10.2
+2-0.2
+2.95
+8
+4-1
+ 0
+-0.1
+4-1.4
+4±0.3    1
+2
+(14.5)
+A
+B
+COM
+PUSH
+DIAL_KNOB_CENTER
+PWB Hole Dimensions
+Unit : mm
+Unit : mm
+SIQ-02FVS1
+CW
+CCW
+OUTPUT WAVE
+PUSH Terminal
+COM Terminal
+Push switch Circuit Diagram
+ON
+OFF
+Terminal-A
+ON
+OFF
+Terminal-B
+24° ±3°(15Detent)
+Delivery position
+=== page 4 ===
+MITSUMI
+Slide and Rotary Encoder Switches
+Unit : mm
+A
+A
+S
+S
+C
+C
+B
+B
+: ENCODER
+: SLIDE SW
+: COM
+8
+2.95
+4-1
+10.3
+120°
+120°
+60°
+60°
+1.85
+ø3.2±0.05
+ø9.7
+3-max. ø2.2
+0
+-0.1
+2-ø1.55
+0
+-0.1
+6±0.05
+R0.6+0.05
+0
+4.2
+±0.05
+4.5 ±0.05
+max. 0.4
+2.65
+0.5
+7.25
+3.85
+C
+A
+S
+B
+ENCODER
+SLIDE SW
+CIRCUIT
+SIQ-02FVD1
+Unit : mm
+2±0.5
+ø13±0.5
+ø80 or more
+ø380±2
+2±0.5
+25.5±0.5
+R1±0.5
+*One reel accommodates 1000 piesces (ø380).
+4±0.1
+24±0.3
+ø1.5 +0.1
+  0
+1.75±0.1
+15.55+0.1
+  0
+11.1+0.1
+  0
+A
+A'
+15.68+0.1
+  0
+0.7+0.05
+  0
+2+0.05
+  0
+4.1+0.05
+  0
+2°
+2°
+7.90   0
+-0.1
+基 
+2.45
+2
+11.5±0.1
+ø15.17
+20
+2
+A 7.8 +0.1
+  0
+11.65 +0.1
+  0
+7.80+0.1
+  0
+2.30+0.1
+  0
+Section AA'
+A
+A
+基 
+Taping specifications
+*
+The same taping specifications are applicable to both of SIQ-02FVS3 and SIQ-02FVD1.

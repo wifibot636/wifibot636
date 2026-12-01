@@ -1,0 +1,46 @@
+[   0.00s] SW capability probe #2
+[   3.07s] app rev='32.0.1'
+[   4.49s] active doc title='零件2'
+[   4.49s] --> dump feature tree
+[   4.50s] FAIL dump feature tree (0.00s): com_error hresult=0x80020003 args=['-2147352573', '找不到成员。', 'None', 'None']
+[   4.50s]      traceback: Traceback (most recent call last): |   File "E:\6_harness\car-edc\mech\probe2.py", line 62, in run |     val = fn() |   File "E:\6_harness\car-edc\mech\probe2.py", line 180, in tree |     feat = model.FirstFeature() |   File "C:\Users\zhuziheng\AppData\Roaming\Python\Python314\site-packages\win32com\client\dynamic.py", line 214, in __call__ |     self._oleobj_.Invoke(*allArgs), self._olerepr_.defaultDispatchName, None |     ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^ | pywintypes.com_error: (-2147352573, '找不到成员。', None, None) | 
+[   4.50s] --> T1 box 100x60x20 sketch+extrude
+[   4.51s] FAIL T1 box 100x60x20 sketch+extrude (0.01s): com_error hresult=0x80020003 args=['-2147352573', '找不到成员。', 'None', 'None']
+[   4.51s]      traceback: Traceback (most recent call last): |   File "E:\6_harness\car-edc\mech\probe2.py", line 62, in run |     val = fn() |   File "E:\6_harness\car-edc\mech\probe2.py", line 194, in t1 |     sm = sketch_on(model, plane_name(model, "front"), "PLANE") |                           ~~~~~~~~~~^^^^^^^^^^^^^^^^ |   File "E:\6_harness\car-edc\mech\probe2.py", line 80, in plane_name |     feat = model.FirstFeature() |   File "C:\Users\zhuziheng\AppData\Roaming\Python\Python314\site-packages\win32com\client\dynamic.py", line 214, in __call__ |     self._oleobj_.Invoke(*allArgs), self._olerepr_.defaultDispatchName, None |     ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^ | pywintypes.com_error: (-2147352573, '找不到成员。', None, None) | 
+[   4.51s] --> T2 top-face pocket circle r5 depth5
+[   4.53s] FAIL T2 top-face pocket circle r5 depth5 (0.02s): com_error hresult=0x80020005 args=['-2147352571', '类型不匹配。', 'None', '8']
+[   4.53s]      traceback: Traceback (most recent call last): |   File "E:\6_harness\car-edc\mech\probe2.py", line 62, in run |     val = fn() |   File "E:\6_harness\car-edc\mech\probe2.py", line 208, in t2 |     if not model.Extension.SelectByID2("", "FACE", 0.0, 0.0, 0.020, False, 0, None, 0): |            ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ |   File "<COMObject <unknown>>", line 2, in SelectByID2 | pywintypes.com_error: (-2147352571, '类型不匹配。', None, 8) | 
+[   4.64s] --> T3 ref plane offset 10 + cut
+[   4.67s] FAIL T3 ref plane offset 10 + cut (0.03s): com_error hresult=0x80020003 args=['-2147352573', '找不到成员。', 'None', 'None']
+[   4.67s]      traceback: Traceback (most recent call last): |   File "E:\6_harness\car-edc\mech\probe2.py", line 62, in run |     val = fn() |   File "E:\6_harness\car-edc\mech\probe2.py", line 226, in t3 |     pn = plane_name(model, "front") |   File "E:\6_harness\car-edc\mech\probe2.py", line 80, in plane_name |     feat = model.FirstFeature() |   File "C:\Users\zhuziheng\AppData\Roaming\Python\Python314\site-packages\win32com\client\dynamic.py", line 214, in __call__ |     self._oleobj_.Invoke(*allArgs), self._olerepr_.defaultDispatchName, None |     ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^ | pywintypes.com_error: (-2147352573, '找不到成员。', None, None) | 
+[   4.68s] --> T4 through-all hole r5 at (40,20)
+[   4.76s] FAIL T4 through-all hole r5 at (40,20) (0.08s): com_error hresult=0x80020003 args=['-2147352573', '找不到成员。', 'None', 'None']
+[   4.76s]      traceback: Traceback (most recent call last): |   File "E:\6_harness\car-edc\mech\probe2.py", line 62, in run |     val = fn() |   File "E:\6_harness\car-edc\mech\probe2.py", line 264, in t4 |     model.Extension.SelectByID2(plane_name(model, "front"), "PLANE", 0, 0, 0, False, 0, None, 0) |                                 ~~~~~~~~~~^^^^^^^^^^^^^^^^ |   File "E:\6_harness\car-edc\mech\probe2.py", line 80, in plane_name |     feat = model.FirstFeature() |   File "C:\Users\zhuziheng\AppData\Roaming\Python\Python314\site-packages\win32com\client\dynamic.py", line 214, in __call__ |     self._oleobj_.Invoke(*allArgs), self._olerepr_.defaultDispatchName, None |     ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^ | pywintypes.com_error: (-2147352573, '找不到成员。', None, None) | 
+[   4.77s] --> T5 rounded-rect sketch extrude 4
+[   4.83s] FAIL T5 rounded-rect sketch extrude 4 (0.07s): com_error hresult=0x80020003 args=['-2147352573', '找不到成员。', 'None', 'None']
+[   4.84s]      traceback: Traceback (most recent call last): |   File "E:\6_harness\car-edc\mech\probe2.py", line 62, in run |     val = fn() |   File "E:\6_harness\car-edc\mech\probe2.py", line 280, in t5 |     model.Extension.SelectByID2(plane_name(model, "right"), "PLANE", 0, 0, 0, False, 0, None, 0) |                                 ~~~~~~~~~~^^^^^^^^^^^^^^^^ |   File "E:\6_harness\car-edc\mech\probe2.py", line 80, in plane_name |     feat = model.FirstFeature() |   File "C:\Users\zhuziheng\AppData\Roaming\Python\Python314\site-packages\win32com\client\dynamic.py", line 214, in __call__ |     self._oleobj_.Invoke(*allArgs), self._olerepr_.defaultDispatchName, None |     ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^ | pywintypes.com_error: (-2147352573, '找不到成员。', None, None) | 
+[   4.84s] --> T6 save SLDPRT
+[   4.89s]    export via Extension.SaveAs raised com_error hresult=0x80020005 args=['-2147352571', '类型不匹配。', 'None', '4']
+[   4.92s]    export via Extension.SaveAs4 raised AttributeError: <unknown>.SaveAs4
+[   5.20s]    export via SaveAs3 -> 0 file_ok=True size=39396
+[   5.20s] OK   T6 save SLDPRT (0.36s) true
+[   5.20s] --> T6 STEP export
+[   5.26s]    export via Extension.SaveAs raised com_error hresult=0x80020005 args=['-2147352571', '类型不匹配。', 'None', '4']
+[   5.31s]    export via Extension.SaveAs4 raised AttributeError: <unknown>.SaveAs4
+[   6.37s]    export via SaveAs3 -> 0 file_ok=True size=4423
+[   6.38s] OK   T6 STEP export (1.17s) true
+[   6.38s] --> T6 STL export
+[   6.38s]    export via Extension.SaveAs raised com_error hresult=0x80020005 args=['-2147352571', '类型不匹配。', 'None', '4']
+[   6.39s]    export via Extension.SaveAs4 raised AttributeError: <unknown>.SaveAs4
+[   6.39s]    export via SaveAs3 -> 1 file_ok=False size=0
+[   6.40s]    export via SaveAs2 raised com_error hresult=0x8002000F args=['-2147352561', '非选择性的参数。', 'None', 'None']
+[   6.42s]    export via SaveAs -> False file_ok=False size=0
+[   6.42s] OK   T6 STL export (0.04s) false
+[   6.42s] --> T6 SaveBMP
+[   6.44s] OK   T6 SaveBMP (0.02s) true
+[   6.44s] --> T7 file inventory
+[   6.44s] OK   T7 file inventory (0.00s) {"p2_model.bmp": 1440054, "p2_model.SLDPRT": 39396, "p2_model.STEP": 4423, "~$p2_model.SLDPRT": 10, "step_head": "ISO-10303-21;\r"}
+[   6.44s] --> T7 final feature tree
+[   6.45s] FAIL T7 final feature tree (0.01s): com_error hresult=0x80020003 args=['-2147352573', '找不到成员。', 'None', 'None']
+[   6.45s]      traceback: Traceback (most recent call last): |   File "E:\6_harness\car-edc\mech\probe2.py", line 62, in run |     val = fn() |   File "E:\6_harness\car-edc\mech\probe2.py", line 180, in tree |     feat = model.FirstFeature() |   File "C:\Users\zhuziheng\AppData\Roaming\Python\Python314\site-packages\win32com\client\dynamic.py", line 214, in __call__ |     self._oleobj_.Invoke(*allArgs), self._olerepr_.defaultDispatchName, None |     ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^ | pywintypes.com_error: (-2147352573, '找不到成员。', None, None) | 
+[   6.46s] done; result -> E:\6_harness\car-edc\mech\probe\probe2-result.json

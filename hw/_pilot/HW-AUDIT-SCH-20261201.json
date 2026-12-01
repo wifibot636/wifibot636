@@ -1,0 +1,454 @@
+{
+  "blockers": [
+    {
+      "id": "B-1",
+      "severity": "blocker",
+      "ref": "U1, SW8, (缺 SW2/SW3)",
+      "net": "无（PB1/PB2 未分配网络）",
+      "pin": "U1.19 (PB1), U1.20 (PB2), SW8.A/B/S (PA6/PA7/PB0 侧)",
+      "problem": "FORMAL 固件把转向绑在 PB1/PB2，原理图与 PCB 上这两个脚既没有网络也没有焊盘；同时 BOARD_HAS_ENCODER=0 关掉了唯一的转向输入（编码器），导致转向功能 100% 不可用。",
+      "evidence": "f4_vcp_dash/Inc/board_config.h:42 `#define BOARD_HAS_ENCODER 0`；:64-69 `BTN_TURN_L_PIN GPIO_PIN_2`(PB2)/`BTN_TURN_R_PIN GPIO_PIN_1`(PB1)；:141-144 keymap FORMAL 同样映射到 PB1/PB2；Src/encoder.c:37-41 只初始化 PA6/PA7。原理图：sch-now.json connections 中无任何 U1.19/U1.20 记录（附录 B 第 25/26 行），`easyeda sch check --page P13` 把二者列为 floating-pin；pilot-board.json 的 U1 有 9 个无网络 pad，与这 9 个悬空脚一一对应（无 DNP 焊盘）。docs/pinmap.md:42 承诺『SW2(PB2)/SW3(PB1) 保留焊盘但 V3 DNP』，但 BOM 39 行与原理图 81 器件里没有 SW2/SW3/SW11/SW12/SW13。",
+      "fix": "三选一：A（下一版改板）PB1/PB2 各加 1 个 TS-1187A DNP 轻触 + 100nF 到地，兑现 pinmap 承诺；B（不动板，立即可用）FORMAL 打开 BOARD_HAS_ENCODER 1，转向由编码器产生，并核对 ENC_DIR_SIGN(-1) 与 20ms 消抖；C 改产品定义，转向只由编码器，同时删掉 pinmap 的 SW2/SW3 承诺。建议 B + 下一版顺手做 A。",
+      "fix_type": "firmware|pcb",
+      "needs_next_pcb": true
+    }
+  ],
+  "warnings": [
+    {
+      "id": "W-1",
+      "severity": "warning",
+      "ref": "SW8, U1",
+      "net": "ENC_A, ENC_B, ENC_SW",
+      "pin": "SW8.A—U1.16(PA6), SW8.B—U1.17(PA7), SW8.S—U1.18(PB0)",
+      "problem": "编码器 A/B/S 三根线只有 MCU 内部 40k 上拉，无外部上拉无 RC；pinmap v0.3 两处明写『10k 上拉』，与实现不符。",
+      "evidence": "附录 A 第 48/49/50 行：ENC_A/ENC_B/ENC_SW 各仅 2 个引脚；SW8.C→GND（公共端接地）。Src/encoder.c:37-41 `GPIO_MODE_AF_PP` + `GPIO_PULLUP`（内部 30~50k）。docs/pinmap.md:38-39『TIM3_CH1(CH2)（AF2），10k 上拉』。",
+      "fix": "下一版 ENC_A/ENC_B/ENC_SW 各加 10k 上拉到 3V3 + 100nF 到 GND（RC≈1ms）。不加也能跑，属『能用但脆』。",
+      "fix_type": "pcb",
+      "needs_next_pcb": true
+    },
+    {
+      "id": "W-2",
+      "severity": "warning",
+      "ref": "JP2, U4",
+      "net": "GAIN",
+      "pin": "JP2.1—U4.2(GAIN_SLOT)；JP2.2 悬空",
+      "problem": "GAIN 跳线只有一端接网络，短接/断开对电路毫无影响；增益实际固定为『悬空=9dB』，无法选 6/12/15dB。",
+      "evidence": "附录 A 第 51 行 GAIN 仅 JP2.1+U4.2；`easyeda sch check` floating-pin JP2 pin2 @(440,240)（附录 B）；docs/fw-i2s-bringup.md『GAIN 悬空 = 9dB（上电锁存）』；docs/pinmap.md:73『3/6/9/12/15dB』。",
+      "fix": "JP2.2 接 3V3（或 GND，需先查 MAX98357A GAIN 真值表——本审计未能确认该表，只确认『悬空=9dB』）。现在 9dB 本身可用，不阻塞。",
+      "fix_type": "pcb",
+      "needs_next_pcb": true
+    },
+    {
+      "id": "W-3",
+      "severity": "warning",
+      "ref": "Y1, C15, C16",
+      "net": "OSC_IN, OSC_OUT",
+      "pin": "Y1.1—C15—U1.5, Y1.2—C16—U1.6",
+      "problem": "晶振 NX5032GA-25.000M-STD-CSK-4 规格 CL=8pF，却配 20pF 负载电容（正确值约 10pF）。",
+      "evidence": "BOM 行 `Y1,NX5032GA-25MHZ-STD-CSK-4,C495349`；外部规格（立创 item.szlcsc.com/116337、Marutsu 1533971、Avaq、Kynix 四家一致）：Load Capacitance 8pF、±20ppm、ESR 50Ω、基频 25MHz。计算：C=2×(8−3)≈10pF；现值 20pF/20pF → 实际负载≈13pF，超 5pF。",
+      "fix": "C15/C16 改 10pF C0G 0402（只改 BOM，不改板）；或换 CL=12pF 晶振配 18pF。频偏对 USB/UART/I2S 无害，风险在起振裕量与低温。",
+      "fix_type": "bom",
+      "needs_next_pcb": false
+    },
+    {
+      "id": "W-4",
+      "severity": "warning",
+      "ref": "R21, Q3, R16, FPC1",
+      "net": "LCD_LEDA, LCD_LEDP, LCD_BSW, LCD_PWR",
+      "pin": "3V3—Q3.E；Q3.C—LCD_LEDA—R21(10Ω)—LCD_LEDP—FPC1.1；Q3.B—R16(1k)—U1.43(PB7)",
+      "problem": "背光只有一颗 10Ω 直串限流，无恒流源；hw-rev6 未给面板 LED 串并数与 Vf，电流可能 0~25mA 漂移（不亮 / 过流）。",
+      "evidence": "附录 A：LCD_LEDA(Q3.3,R21.1)—R21—LCD_LEDP(FPC1.1,R21.2)；BOM `R21,10Ω,QR0603J10R0P05Z,C176153`（0603 0.1W）；docs/hw-rev6-LCD接口与P13分块规范.md §1 只写『LEDA 只有 1 脚，LEDK 在模块内接 GND』，无电流规格。算式 I=(3.3−Vf串−Vce−I·10Ω)/10Ω：Vf=3.0V→15mA；2.9V→25mA；3.2V→不亮；2 串→完全不亮。",
+      "fix": "先实测（PB7 拉低、串表量 R21 电流，目标 15~20mA）；据此改 R21（10Ω→22Ω/4.7Ω）或下一版改 SOT-23 恒流（20mA 定值，占位同区）。属无法确认项：面板 LED 串并/Vf 无规格书。",
+      "fix_type": "pcb|measure",
+      "needs_next_pcb": true
+    },
+    {
+      "id": "W-5",
+      "severity": "warning",
+      "ref": "U2, R3, D6, J1",
+      "net": "PROG_2K4, VBUS_5V, VSYS, CC1, CC2",
+      "pin": "U2.2(PROG)—R3 2.4k→GND；J1.A5/B5—R11/R12 5.1k→GND",
+      "problem": "充电 500mA（PROG 2.4k）+ 系统负载 60~250mA 会超出标准 USB-C 主机口 500mA 预算；无输入限流、无电源路径管理。",
+      "evidence": "BOM R3=2.4kΩ → I=1200/2400=500mA（TP4056 公式）；J1 只挂 R11/R12 5.1k Rd（USB-C sink『default USB power』=主机保证 500mA）；负载：MCU 96MHz ≈30mA + 屏 20~80mA + 功放峰值 300~600mA。",
+      "fix": "R3 改 3kΩ(400mA) 或 4kΩ(300mA)（0402 同封装，不改板）；或固件在 PA9 检测到 VBUS 时把背光降到 50% 并限功放满功率。",
+      "fix_type": "bom|firmware",
+      "needs_next_pcb": false
+    },
+    {
+      "id": "W-6",
+      "severity": "warning",
+      "ref": "Q2",
+      "net": "GATE, VSYS, SYS",
+      "pin": "Q2.1(G)—GATE, Q2.2(S)—VSYS, Q2.3(D)—SYS",
+      "problem": "Q2 的立创料号 C15127 填在 Manufacturer Part 列，Supplier Part 为空 → BOM 不能直接下单。",
+      "evidence": "BOM 行 `Q2,AO3401A_P,SOT-23`：Manufacturer Part=`C15127`，Supplier Part 空（其余 38 行都有 Supplier Part）；`easyeda sch drc` 的 ATTRMATCHCODE 也报 Q2 `$5I65` 料号属性与库不一致。",
+      "fix": "把 C15127 移到 Supplier Part 列并回填 Manufacturer Part=AO3401A；顺带与库里属性对齐以消 ATTRMATCHCODE。器件本身（SOT-23 P-MOS −30V/4A）匹配用途。",
+      "fix_type": "bom",
+      "needs_next_pcb": false
+    },
+    {
+      "id": "W-7",
+      "severity": "warning",
+      "ref": "图签, U6 区 VSYS 旗, C1/C2/C3/C4",
+      "net": "VSYS（网络旗 primitive edafd24f8beb1c81）",
+      "pin": "U6.6(VOUT) 附近的 VSYS 旗；C1/C2/C3/C4/U6 压图签",
+      "problem": "sch check 39 条里含 1 条 error 级 out-of-sheet（挂 VSYS 旗的导线跑到图纸外）、12 处器件/导线侵入图签、图签 3 项未填、无分块框。",
+      "evidence": "`easyeda sch check --page P13 --project car-edc-hw-v1`：outOfSheet=1（导线 edafd24f8beb1c81 线段 (1145,225)→(1161,225)）、titleblockOverlaps=12（器件 C1/C2/C3/C4/U6 + 导线 e7878af9352caa21/55cbbe675af65f9c + 5 条文字压 y=190 表格线）、missingPartitions=2、图签 Name/Drawed/Description 空；`easyeda sch drc` 的 OBJECTOUTSIDESHEET ×1 即同一根线。",
+      "fix": "C1/C2/C3/C4/U6 左移 ≥10 单位；把 edafd24f8beb1c81 与 VSYS 旗移进图纸；填图签 3 项；按 hw-rev6 §3 画 8 个分块框。纯图纸动作，不动电气、不改板。",
+      "fix_type": "schematic",
+      "needs_next_pcb": false
+    },
+    {
+      "id": "W-8",
+      "severity": "warning",
+      "ref": "文档 docs/pinmap.md v0.3",
+      "net": "—",
+      "pin": "PB1/PB2, PA6/PA7/PB0, U4.7/8, PA9/PA10, PA4/PA5/PB8/PB9",
+      "problem": "pinmap v0.3 与实现有 5 处不符：承诺的 SW2/SW3 转向焊盘不存在、ENC 说 10k 上拉实际没有、MAX 电源写『VBAT 直接接电池』实际接 VSYS、PA9/PA10 说『UART 测试点』实际 PA9 是 VBUS_DET、I2C1 预留两文档互相矛盾（PB8/PB9 vs PA4/PA5）。",
+      "evidence": "docs/pinmap.md:42（SW2/SW3 焊盘）、:38-39（10k 上拉）、:74（VBAT）、:103-104（UART/I2C 测试点）；docs/hw-rev6-LCD接口与P13分块规范.md §3（I2C1 PA4/PA5）；对照附录 A/C 实际网表。另 项目分析-20261130.md:144 记录 pinmap 写『默认高=亮』与固件 lcd_core.c:81-82 相反。",
+      "fix": "以本报告附录 A/C 为准把 pinmap 升到 v0.4：删 SW2/SW3 或补焊盘、ENC 上拉改『内部 40k（下一版加 10k）』、MAX 电源改 VSYS、删 PA9/PA10 测试点、统一 I2C1 预留脚、背光极性改『PB7 低=亮』。",
+      "fix_type": "doc",
+      "needs_next_pcb": false
+    }
+  ],
+  "notes": [
+    {
+      "id": "N-1",
+      "severity": "note",
+      "ref": "U3",
+      "net": "SYS",
+      "pin": "U3.1(VIN), U3.3(EN)",
+      "problem": "SYS 把 AP2112K 的 VIN 与 EN 并在一个网。",
+      "evidence": "附录 A 第 46 行 SYS=[C19.1,C20.1,Q2.3,U3.1,U3.3]；AP2112K EN 高使能（VIH≈1.5V），接 VIN = 上电即开。",
+      "fix": "合理，不需要改；若要软关机才需把 EN 单独拉到 MCU（本设计用 SW1 机械总开关，不需要）。",
+      "fix_type": "none",
+      "needs_next_pcb": false
+    },
+    {
+      "id": "N-2",
+      "severity": "note",
+      "ref": "U6",
+      "net": "CE_N, BAT_RAW, VSYS",
+      "pin": "U6.3(CE#), U6.5(ST 悬空)",
+      "problem": "LM66100 的 ST 悬空、CE# 由 VBUS 100k/100k 分压得 2.5V。",
+      "evidence": "CE_N=[R15.2,R19.1,U6.3]；U6.5 ST 在 37 条 unconnected 里。LM66100 的 CE# VIH 具体数值本审计未能确认（未抓 datasheet 表）。",
+      "fix": "无需改：CE# 无论判定高/低，两条供电路径都有二极管/理想二极管阻断，不会电池与 USB 对打。ST 悬空是允许用法。",
+      "fix_type": "none",
+      "needs_next_pcb": false
+    },
+    {
+      "id": "N-3",
+      "severity": "note",
+      "ref": "D6, U2, U6",
+      "net": "VBUS_5V, VSYS, BAT_RAW",
+      "pin": "D6: A=VBUS_5V, C=VSYS",
+      "problem": "VBUS 经 D6(SS14) 直灌 VSYS 与 TP4056 充电路径是否冲突。",
+      "evidence": "附录 A：D6.2=A→VBUS_5V、D6.1=C→VSYS（方向正确）；插 USB 时 U6 被 CE#(2.5V) 关断、D6 因 4.6V>4.2V 反向截止 → VSYS=VBUS−0.35V≈4.6V，电池只经 TP4056 充电。",
+      "fix": "无冲突，设计正确：插 USB 时 U6 被 CE# 关断、D6 反偏截止，VSYS=4.6V，电池只走 TP4056 充电。",
+      "fix_type": "none",
+      "needs_next_pcb": false
+    },
+    {
+      "id": "N-4",
+      "severity": "note",
+      "ref": "全局",
+      "net": "全部 60 网",
+      "pin": "—",
+      "problem": "网表完整性核查：单 pin 网、分裂网、短路、GND 变体。",
+      "evidence": "sch-now.json：60 网全部 ≥2 pin；single_pin_nets=[]（与 PM-BASELINE-SCH.json 一致）；无 VSYS/VBAT、3V3/VCC、GND/AGND/PGND 并存；GND 唯一 72 脚；`easyeda sch bridge-check` 0 problem（260 wire tree）；sch check 的 multiNetWires/wireCrossings/danglingWires/duplicateNetMarkers 全 0。",
+      "fix": "无需改；网表完整性已通过（60 网 / 260 连接 / 0 单 pin 网 / 0 分裂网 / 0 短路）。",
+      "fix_type": "none",
+      "needs_next_pcb": false
+    },
+    {
+      "id": "N-5",
+      "severity": "note",
+      "ref": "R16, Q3",
+      "net": "LCD_BSW, LCD_PWR, 3V3, LCD_LEDA",
+      "pin": "Q3.1(B)—LCD_BSW—R16(1k)—LCD_PWR(U1.43/PB7)；Q3.2(E)—3V3；Q3.3(C)—LCD_LEDA",
+      "problem": "回答疑点：R16 阻值与背光极性是否正确。",
+      "evidence": "BOM R16=1kΩ（C11702）；基极电流=(3.3−0.7)/1k=2.6mA；若 100Ω 则 26mA，超 STM32 单脚 25mA 绝对最大额定。PNP 高边 + PB7 低=亮，与 f4_vcp_dash/Src/lcd_core.c:81-82 `lcd_io_bl(io,0)`/invert=0 一致。",
+      "fix": "R16=1k 正确，保留；勿改 100Ω。极性正确，不会开机黑屏。",
+      "fix_type": "none",
+      "needs_next_pcb": false
+    },
+    {
+      "id": "N-6",
+      "severity": "note",
+      "ref": "SW6, SW7",
+      "net": "BTN_START, BTN_MODE",
+      "pin": "SW6.2(B)/SW6.4(D), SW7.2(B)/SW7.4(D)",
+      "problem": "4 脚轻触的 B/D 脚悬空。",
+      "evidence": "附录 B：SW6 2/4、SW7 2/4 在 37 条 unconnected 中；实际用 1=A→信号、3=C→GND，TS-1187A 内部 1-2、3-4 短接可导通。",
+      "fix": "能工作；下一版建议 B 并 A、D 并 C（抗振、防单点虚焊）。",
+      "fix_type": "pcb",
+      "needs_next_pcb": false
+    },
+    {
+      "id": "N-7",
+      "severity": "note",
+      "ref": "U1",
+      "net": "—",
+      "pin": "U1.14(PA4), U1.15(PA5), U1.45(PB8), U1.46(PB9), U1.31(PA10)",
+      "problem": "文档声称的 I2C1/UART 预留焊盘/测试点都不存在，且两份文档互相矛盾。",
+      "evidence": "docs/pinmap.md:103-104（UART1 PA9/PA10 测试点、I2C1 PB8/PB9 预留）vs docs/hw-rev6 §3（I2C1 PA4/PA5 预留）；附录 A：这 5 个脚全部无网络无焊盘，sch check 列为 floating-pin。",
+      "fix": "可选：下一版补 2~4 个测试点焊盘（PA9 已被 VBUS_DET 占用，不能用）；短期先把文档统一。",
+      "fix_type": "pcb|doc",
+      "needs_next_pcb": false
+    },
+    {
+      "id": "N-8",
+      "severity": "note",
+      "ref": "J2",
+      "net": "BAT_RAW, B_MINUS",
+      "pin": "J2.1(BAT_RAW), J2.2(B_MINUS)",
+      "problem": "电池入口无防反接（2P 座无极性保护）。",
+      "evidence": "附录 A：BAT_RAW/B_MINUS 直连 J2；TP4056 BAT 脚、DW01A VDD 都直接接 BAT_RAW，反接时 −3.7V 会反偏这些器件。",
+      "fix": "靠装配纪律（红=1、黑=2）；或下一版在 BAT_RAW 串 P-MOS 防反。",
+      "fix_type": "none",
+      "needs_next_pcb": false
+    },
+    {
+      "id": "N-9",
+      "severity": "note",
+      "ref": "U4",
+      "net": "3V3, I2S_*",
+      "pin": "U4.4(SD_MODE#)",
+      "problem": "SD_MODE 硬接 3V3，未按 pinmap『预留 0Ω/焊盘可改 GPIO 控制』留位。",
+      "evidence": "附录 A 第 40 行 3V3 含 U4.4；docs/pinmap.md:71。",
+      "fix": "功能可用（左声道，固件 L/R 同值）；若要做静音/声道控制，下一版加 0Ω 位并把 SD_MODE 改接 GPIO。",
+      "fix_type": "pcb",
+      "needs_next_pcb": false
+    },
+    {
+      "id": "N-10",
+      "severity": "note",
+      "ref": "J1",
+      "net": "VBUS_5V, USB_DP, USB_DM",
+      "pin": "J1.A4/A9/B4/B9, A6/B6, A7/B7",
+      "problem": "无 USB ESD（USBLC6-2SC6）、无 VBUS TVS。",
+      "evidence": "附录 A：VBUS_5V/USB_DP/USB_DM 直接进 J1，未串任何防护器件；项目文档记录为有意省略（成本/体积）。",
+      "fix": "可接受；若产品要过 ESD 测试/车载环境，下一版加 USBLC6-2SC6 + VBUS TVS。",
+      "fix_type": "pcb",
+      "needs_next_pcb": false
+    },
+    {
+      "id": "N-11",
+      "severity": "note",
+      "ref": "U1, C5, C17",
+      "net": "3V3",
+      "pin": "U1.9(VDDA)",
+      "problem": "VDDA 只靠 AP2112K PSRR + 1µF（C17），无磁珠/LC 隔离。",
+      "evidence": "附录 A：3V3=[...U1.9...]，100nF 8 颗 + 1µF 3 颗 + 10µF 1 颗；无独立铁氧体/LC。",
+      "fix": "本板 ADC 只测电池电压（对纹波不敏感）、I2S 不依赖 VDDA 精度 → 够用；若以后要精度 ADC，下一版加磁珠。",
+      "fix_type": "none",
+      "needs_next_pcb": false
+    },
+    {
+      "id": "N-12",
+      "severity": "note",
+      "ref": "FPC1",
+      "net": "3V3",
+      "pin": "FPC1.7",
+      "problem": "FPC 座旁无局部储能电容。",
+      "evidence": "附录 A：FPC1.7 直接挂 3V3 网，屏的 3V3 只靠远处 12 颗电容（C4 10µF 等）；hw-rev6 §1 也提到『LEDA 旁路 100nF 可选』但未加。",
+      "fix": "下一版在 FPC1.7 旁加 1µF + 100nF。",
+      "fix_type": "pcb",
+      "needs_next_pcb": false
+    },
+    {
+      "id": "N-13",
+      "severity": "note",
+      "ref": "U2",
+      "net": "GND",
+      "pin": "U2.1(TEMP)",
+      "problem": "TEMP 直接接地 = 禁用温度检测。",
+      "evidence": "附录 A 第 72 行 GND 含 U2.1；BOM 电池为 903040 1000mAh 软包，无 NTC 采样。",
+      "fix": "500mA=0.5C 可接受；若换大容量/快充，建议把 NTC 接回 TEMP 并加 10k 分压。",
+      "fix_type": "none",
+      "needs_next_pcb": false
+    },
+    {
+      "id": "N-14",
+      "severity": "note",
+      "ref": "VCAP 网络, R13, D6, Y1",
+      "net": "VCAP, PROT_VDD, VSYS, OSC_IN",
+      "pin": "U1.22—C8；R13；D6；Y1",
+      "problem": "VCAP 网络有两个名字；R13 的 Comment 填料号、D6 写成 SS14_C53058726、Y1 的 Comment 为空 → BOM 可读性差。",
+      "evidence": "`easyeda sch drc --json` ONENETNAME ×1（net VCAP/VCAP，primitive $5N24）；BOM：R13 Comment=0402WGF1000TCE（=100Ω）、D6 Comment=SS14_C53058726、Y1 Comment 空。",
+      "fix": "删掉 VCAP 上的重复网络名；把 R13/D6/Y1 的 Comment 改成纯值（100Ω/SS14/25MHz），料号只放 Supplier Part 列。",
+      "fix_type": "bom|schematic",
+      "needs_next_pcb": false
+    },
+    {
+      "id": "N-15",
+      "severity": "note",
+      "ref": "SW7",
+      "net": "BTN_MODE",
+      "pin": "SW7.1—U1.29(PA8)",
+      "problem": "四个按键里唯独模式键没有 100nF 消抖（SW6/SW9/SW10 都有 C25/C23/C24）。",
+      "evidence": "附录 A 第 43 行 BTN_MODE=[SW7.1,U1.29] 仅 2 脚；BTN_START 含 C25.1、BTN_THROTTLE 含 C23.1、BTN_BRAKE 含 C24.1。",
+      "fix": "固件有软件消抖，功能可用；下一版补 1 颗 100nF（对齐其余三键）。",
+      "fix_type": "pcb",
+      "needs_next_pcb": false
+    },
+    {
+      "id": "N-16",
+      "severity": "note",
+      "ref": "U1, Q3",
+      "net": "LCD_PWR",
+      "pin": "U1.43(PB7)",
+      "problem": "hw-rev6 §1 写『PB7 拉低=开灯（上电默认 OFF）』，实际固件在配置输出前就写 RESET → 上电即点亮背光。",
+      "evidence": "docs/hw-rev6-LCD接口与P13分块规范.md §1；f4_vcp_dash/Src/gpio.c:27 在 MX_GPIO_Init 里先 HAL_GPIO_WritePin(...PWR..., RESET) 再配成输出（此时 R16 1k 到基极，Q3 立即导通）。",
+      "fix": "功能无影响（上电亮屏几百 ms）；把文档改成『上电默认 ON』，或在固件里初始化时显式关一次背光。",
+      "fix_type": "doc|firmware",
+      "needs_next_pcb": false
+    },
+    {
+      "id": "N-17",
+      "severity": "note",
+      "ref": "D4, D5, R9, R10",
+      "net": "LED_G, LED_B, LEDG_K, LEDB_K",
+      "pin": "U1.11(PA1)—R9 330Ω—D4；U1.12(PA2)—R10 330Ω—D5",
+      "problem": "绿/蓝 LED 用 330Ω，在 Vf≈3.0V 时只有约 0.3~1.2mA，可能白天看不清（红 D3 为 3.9mA 正常）。",
+      "evidence": "附录 A：LED_G/LED_B 与 LEDR_K 同构，R8/R9/R10 都是 330Ω（BOM C25104）；I=(3.3−Vf)/330，红 Vf≈2.0V→3.9mA，绿/蓝 Vf≈2.9~3.2V→0.3~1.2mA。Vf 具体值本审计未能确认（未取 KT-0805G/KT-0603B datasheet）。",
+      "fix": "下一版把 R9/R10 改 100Ω（Vf=3.0V 时 3mA），R8 保持 330Ω；或在装配时实测亮度再定。",
+      "fix_type": "bom",
+      "needs_next_pcb": false
+    }
+  ],
+  "decisions": [
+    {
+      "id": "D-1",
+      "ref": "B-1",
+      "net": "—",
+      "pin": "PB1/PB2 / PA6/PA7/PB0",
+      "problem": "转向输入怎么处置：加 DNP 焊盘、只改固件、还是改产品定义？",
+      "evidence": "见 B-1。board_config.h:42 `#define BOARD_HAS_ENCODER 0`；:64-69 BTN_TURN_L=PB2 / BTN_TURN_R=PB1；sch-now.json 的 connections 里没有任何 U1.19/U1.20 记录（sch check 列为 floating-pin）；pilot-board.json 的 U1 有 9 个无网络 pad；docs/pinmap.md:42 承诺 SW2(PB2)/SW3(PB1) 保留焊盘，BOM 中无此位号。",
+      "fix": "请选择：A 下一版加 2 个 TS-1187A DNP 焊盘（约 8×8mm²）；B 只改固件（FORMAL 打开编码器，这一版立刻可用）；C 转向只由编码器并改 pinmap。建议 B + 下一版顺手做 A。",
+      "fix_type": "decision",
+      "needs_next_pcb": true
+    },
+    {
+      "id": "D-2",
+      "ref": "FPC1",
+      "net": "LCD_LEDA, LCD_LEDP, GND",
+      "pin": "FPC1.1, FPC1.9, FPC1.10",
+      "problem": "FPC1 金手指实物定义（1 脚是 LEDA 还是 LEDK、9/10 是否确为 GND、出线边方向）需与屏的规格书/实物核对。",
+      "evidence": "docs/hw-rev6 §4 自列的待确认项；板上按 HDK 规范 1:1 复刻（报告 §8.1）。",
+      "fix": "请提供屏规格书或实物 FPC 照片；若与 HDK 同款则无需改动。",
+      "fix_type": "decision",
+      "needs_next_pcb": false
+    },
+    {
+      "id": "D-3",
+      "ref": "W-4",
+      "net": "LCD_LEDA, LCD_LEDP",
+      "pin": "R21, FPC1.1",
+      "problem": "背光限流方式：维持 10Ω 直串、改阻值，还是改恒流？",
+      "evidence": "见 W-4。网表：LCD_LEDA(Q3.3, R21.1)—R21(10Ω)—LCD_LEDP(FPC1.1, R21.2)；BOM `R21,10Ω,QR0603J10R0P05Z,C176153`（0603/0.1W）；docs/hw-rev6-LCD接口与P13分块规范.md §1 未给面板 LED 串并数与 Vf → 电流无法定量，必须实测。",
+      "fix": "请允许/安排实测：15~20mA → 维持 10Ω；>25mA 或 <10mA → 下一版改 R21；要恒亮 → 下一版改 SOT-23 恒流（20mA）。",
+      "fix_type": "decision",
+      "needs_next_pcb": true
+    },
+    {
+      "id": "D-4",
+      "ref": "W-5",
+      "net": "VBUS_5V, PROG_2K4",
+      "pin": "R3, U2.2",
+      "problem": "充电电流是否从 500mA 降到 400/300mA，或改为固件限流？",
+      "evidence": "见 W-5：500mA 充电 + 系统负载超 USB-C 主机口 500mA 预算。",
+      "fix": "三选一：保持 500mA（靠 5V/1.5A 充电头）；R3 改 3kΩ/4kΩ；固件检测 VBUS 时降背光并限功放。",
+      "fix_type": "decision",
+      "needs_next_pcb": false
+    },
+    {
+      "id": "D-5",
+      "ref": "W-7",
+      "net": "—",
+      "pin": "C1/C2/C3/C4/U6, 图签, edafd24f8beb1c81",
+      "problem": "是否在本版就整理 P13 图纸（挪器件、移 VSYS 旗、填图签、画 8 个分块框）？",
+      "evidence": "见 W-7：sch check 唯一 error 级 finding 就是这根出图外的 VSYS 旗。",
+      "fix": "需要你点头我才能改工程文件（本审计全程只读）；这些是纯图纸动作，不动电气、不改板。",
+      "fix_type": "decision",
+      "needs_next_pcb": false
+    },
+    {
+      "id": "D-6",
+      "ref": "W-1",
+      "net": "ENC_A, ENC_B, ENC_SW",
+      "pin": "SW8.A/B/S",
+      "problem": "编码器外部上拉（3×10k + 3×100nF，约 6 个 0402 位）是否随下一版加？",
+      "evidence": "见 W-1。附录 A 第 48/49/50 行：ENC_A/ENC_B/ENC_SW 各仅 2 个引脚（SW8.A—U1.16、SW8.B—U1.17、SW8.S—U1.18）；docs/pinmap.md:38-39 写『10k 上拉』；f4_vcp_dash/Src/encoder.c:37-41 只有 `GPIO_PULLUP`（内部 30~50k）。",
+      "fix": "建议加（抗干扰明显更好）；不加也能跑。",
+      "fix_type": "decision",
+      "needs_next_pcb": true
+    }
+  ],
+  "audit_snapshot": {
+    "sch": "sch-now.json @ 2026-12-01 09:22",
+    "note": "本报告基于 hw-edit 动手前的快照；hw-edit 改动（3x10k 上拉 / JP2.2->GND / U6.5 NC）之后的回归见 edit_impact 与 MD §十六"
+  },
+  "edit_impact": [
+    {
+      "id": "EI-1",
+      "refs": [
+        "SW8",
+        "R(新增3只)"
+      ],
+      "net": "ENC_A / ENC_B / ENC_SW",
+      "pin": "SW8.A / SW8.B / SW8.S",
+      "before": "三网各只有 2 个引脚（SW8.x + U1.16/17/18），无外部上拉；pinmap L38-39 写 10k 上拉",
+      "expect": "三网各 3 个成员（+10k）；3V3 网成员 27->30；连接数 +3",
+      "verify": "新增 10k 的另一端必须落 3V3；若落 VSYS/GND 或漏焊则 W-1 未闭环",
+      "related": [
+        "W-1"
+      ]
+    },
+    {
+      "id": "EI-2",
+      "refs": [
+        "JP2",
+        "U4"
+      ],
+      "net": "GAIN",
+      "pin": "JP2.2 -> GND",
+      "before": "JP2.2 悬空，GAIN 只有 JP2.1+U4.2，MAX98357A 锁存默认 9dB",
+      "expect": "GAIN 网 3 个成员（+GND）；连接数 +1；器件数不变",
+      "verify": "MAX98357A GAIN 接 GND 的档位本审计无法确认（见 notes 无法确认 #2），改完必须实测 1kHz 正弦音量/THD，防止落到 15dB 削顶",
+      "related": [
+        "W-2"
+      ]
+    },
+    {
+      "id": "EI-3",
+      "refs": [
+        "U6"
+      ],
+      "net": "(NC 标记)",
+      "pin": "5 (ST)",
+      "before": "unconnected-pin 37 条，其中 U6.5 ST 属电气可用",
+      "expect": "unconnected 37->36；若打 NC 标记则网表仍 60 网；若接到新 NC 网络则 61 网且出现 1 个单 pin 网",
+      "verify": "重算单 pin 网数量；若为 1 需在报告 N-4 里注明是 NC 网而非悬空网",
+      "related": [
+        "N-2",
+        "N-4"
+      ]
+    },
+    {
+      "id": "EI-4",
+      "refs": [
+        "SCH",
+        "PCB1"
+      ],
+      "net": "*",
+      "pin": "*",
+      "before": "sch 60 网 / 260 连接 与 pcb 305 pad 逐网 0 差异（netted pad 260）",
+      "expect": "改动后 sch 连接数 264（或 265），PCB 必须重新 ECO/导入，netted pad 260->264",
+      "verify": "未做 PCB 同步前，`pcb dump` 仍应是 260 netted pad —— 出现差异即视为「改图未同步」，这是本任务定义的返工风险",
+      "related": [
+        "N-4"
+      ]
+    }
+  ]
+}

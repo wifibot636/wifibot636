@@ -1,0 +1,13 @@
+probe5 log
+[  1.20s] new doc ok
+[  2.46s]   sketch segments=6 lines=6 regions=1
+[  3.22s]   A sd=True merge=True                     res=<COMObject <unknown>> fc 19->20 err=None (0.57s)
+[  3.22s]   *** extrusion succeeded with A sd=True merge=True ***
+[  3.22s] extrusion ok=True
+[  3.22s] last feature='凸台-拉伸1' type='Extrusion'
+[  3.32s] rebuild: 'bool' object is not callable
+[  3.90s] SaveAs3(SLDPRT)=0 size=66652
+[  4.14s] SaveAs3(STEP)=0 size=15766
+[  4.75s] SaveAs3(STL,opt=1)=0 size=684
+[  4.78s] bmp size=1440054
+[  4.78s] DONE

@@ -1,0 +1,140 @@
+421|            "part": "K3-1203S-E1 (C92661), body 7.89 x 5.04 x 0.7",
+422|            "pmos": "AO3401A (C15127, SOT-23) + 100k",
+423|            "opening": {"status": "PENDING", "y_size": 6.0, "z_size": 3.5,
+424|                        "center_y": 14.0, "center_z_tentative": 18.35,
+425|                        "note": "final y/z/wall-side numbers wait for hw lever "
+426|                                "z / direction / travel"},
+427|            "envelope": {"body_z": [18.0, 18.7],
+428|                         "note": "body sits on the PCB front face z18; inward x "
+429|                                 "extent to be finalised by hw placement"},
+430|            "status": "recorded only - shell STL not re-cut",
+431|        },
+432|        "slider_cap": {
+433|            "purpose": "printed cap clipped over the 2.5 x 1.0 lever so a "
+434|                       "fingernail can push it through the wall opening",
+435|            "size": [4.0, 3.0, 2.5],
+436|            "protrude_outside_wall": 1.0,
+437|            "lever_travel": "~2 mm along y",
+438|            "corners": "rounded",
+439|            "status": "to be modelled as a separate STL once hw confirms the "
+440|                      "lever geometry",
+441|        },
+442|        "deck_front_check": {
+443|            "question": "Q2 / R20 are planned on the PCB front side near "
+444|                        "SYS/VSYS - need their case coordinates to confirm they "
+445|                        "do not sit under the front shell / screen module",
+446|            "rule": "front-side parts must stay inside the open deck "
+447|                    "(case y 2.5..16.5) or outside the screen-module footprint "
+448|                    "(case x10..50 / y16.25..38.25)",
+449|            "status": "pending hw coordinates",
+450|        },
+451|        "power_switch_opening": {
+452|            "spec": "13.0 (along y) x 6.5 (along z) at case y11.0..24.0, "
+453|                    "z15.0..21.5 (Lead m02511)",
+454|            "status": "RECORDED ONLY (variant A) - shell STL not re-cut yet, because the "
+455|                      "switch z placement is pending hw confirmation",
+456|            "old_spec": "13 x 6 at case y11..17 (model had a 4x4 cut at "
+457|                        "y12..16 / z15.5..19.5)",
+458|        },
+459|        "envelope_update": {
+460|            "encoder_body": "rot90 bbox case x13.25..23.25 / y3.15..14.25",
+461|            "encoder_pads": "ring r7.8 (hw pad ring 7.72), case x25.97, "
+462|                             "y4.70/7.23/10.17/12.70",
+463|            "pads_to_keepout": 0.17,
+464|            "pads_shape": "rect 1.2(x) x 1.3(y), outer edge case x26.57 "
+465|                          "(hw-eda m02652)",
+466|            "keepout_recommendation": "keep r7.55 as the component keep-out but "
+467|                                      "allow the pad ring (case x<=26.6) inside "
+468|                                      "it; do not treat the pads as components",
+469|            "brake_body_clearance_actual": 0.53,
+470|            "note": "pads may be outside the body bbox but must stay on the "
+471|                    "board, outside keep-out r7.55 and clear of parts",
+472|            "sw1": "C319013 SS-12D10L3 12.7x6.7x6.4, inward x<=9.2, "
+473|                   "body y11.15..23.85; z18..22 TENTATIVE - z placement "
+474|                   "pending hw confirmation",
+475|        },
+476|        "deviation_from_lead": {
+477|            "dial_center_x": dict(
+478|                lead=16.5, used=18.25,
+479|                why="the disc (r7.25) is wider than the encoder body (half "
+480|                    "width 5.55): at x=16.5 the disc reaches x=9.25 and still "
+481|                    "hits the SW1 power-slide body (inward to x=10.5, up to "
+482|                    "z23, disc bottom z20).  Disc x_min must be >= 11.0 -> "
+483|                    "centre >= 18.25, which also keeps 0.55 to the screen "
+484|                    "frame and leaves 1.60 to the brake body."),
+485|        },
+486|        "params": dict(
+487|            W=P["W"], H=P["H"], D=P["D"], R=P["R"], WALL=P["WALL"],
+488|            BAT_CX=P["BAT_CX"], BAT_CY=P["BAT_CY"],
+489|            DIAL_CX=P["DIAL_CX"], DIAL_CY=P["DIAL_CY"], DIAL_R=P["DIAL_R"],
+490|            DIAL_Z0=P["DIAL_Z0"], DIAL_Z1=P["DIAL_Z1"],
+491|            ENC_W=P["ENC_W"], ENC_H=P["ENC_H"], ENC_Z0=P["ENC_Z0"],
+492|            ENC_Z1=P["ENC_Z1"],
+493|            keys={nm: [x, y] for nm, x, y in SW_KEYS + TACT_KEYS},
+494|            sw_body_xy=[SW_X, SW_Y], sw_body_z=[18.0, 18.0 + SW_T],
+495|            lever_arm_xy=[LEVER_W, LEVER_Y1 - LEVER_Y0],
+496|            lever_y=[LEVER_Y0, LEVER_Y1], lever_z=[18.0 + SW_T, 18.0 + SW_T + LEVER_T],
+497|            tact_xy=[TACT, TACT], tact_h=TACT_H,
+498|            POST_XY=list(P["POST_XY"]),
+499|        ),
+500|    }
+501|
+502|    back = m.mesh_solid(back_levels(), back_region_e)
+503|    front = m.mesh_solid(front_levels(), front_region_e)
+504|
+505|    for name, tris, fn in (("back_shell", back, "case_v3_3e_back_shell.STL"),
+506|                           ("front_shell", front, "case_v3_3e_front_shell.STL")):
+507|        path = os.path.join(OUT, fn)
+508|        mu.write_stl(tris, path, header="car-edc v3.3e final (MSK12C02 opening cut)")
+509|        lo, hi = mu.bbox(tris)
+510|        st = mu.watertight_stats(tris)
+511|        vol = mu.volume(tris)
+512|        rep[name] = dict(path=path, n_tri=int(len(tris)),
+513|                         size=[round(float(v), 3) for v in (hi - lo)],
+514|                         volume_cm3=round(vol / 1000.0, 3), watertight=st)
+515|        print("%-11s tris=%6d size=%.3f x %.3f x %.3f vol=%7.2f cm3 open=%d nonman=%d"
+516|              % (name, len(tris), hi[0] - lo[0], hi[1] - lo[1], hi[2] - lo[2],
+517|                 vol / 1000.0, st["open_edges"], st["nonmanifold_edges"]))
+518|
+519|    bad = 0
+520|    checks = []
+521|    for nm, tris, pt, want in point_checks(back, front):
+522|        got = mu.inside_point(tris, pt)
+523|        ok = (got == want)
+524|        bad += 0 if ok else 1
+525|        checks.append(dict(name=nm, point=list(pt), expect=want, got=bool(got), ok=ok))
+526|        print("  %-52s %s %s" % (nm, "ok " if ok else "MISMATCH",
+527|                                 tuple(round(v, 2) for v in pt)))
+528|    rep["checks"] = checks
+529|    rep["checks_failed"] = bad
+530|
+531|    cl = clearances()
+532|    rep["clearances"] = cl
+533|    rep["collision_check"] = col
+534|    print("clearances:", json.dumps(cl, ensure_ascii=False, indent=1))
+535|    print("collision tightest:", json.dumps(col["tightest"], ensure_ascii=False, indent=1))
+536|    print("collision violations:", len(col["violations"]),
+537|          "below_target:", len(col["below_target"]))
+538|
+539|    lo_b, hi_b = mu.bbox(back)
+540|    lo_f, hi_f = mu.bbox(front)
+541|    lo = np.minimum(lo_b, lo_f)
+542|    hi = np.maximum(hi_b, hi_f)
+543|    rep["opening_cut"] = {
+544|        "opening": {"y": [OPEN_Y0, OPEN_Y1], "z": [OPEN_Z0, OPEN_Z1],
+545|                    "y_size": 6.0, "z_size": 3.5, "through_wall": True,
+546|                    "x": [OPEN_X0, OPEN_X1]},
+547|        "status": "CUT in both shell halves (back z17.8..18.0, front "
+548|                  "z18.0..21.3); replaces the old provisional 4x4 slot",
+549|        "clearance_to_J1_opening_y": round(OPEN_Y0 - 11.0, 3),
+550|        "clearance_to_dial_disc_x": round(11.0 - OPEN_X1, 3),
+551|        "remaining_wall_above_opening_z": round(22.0 - OPEN_Z1, 3),
+552|        "source": "hw-eda m02722 / Lead m02728 (provisional numbers to be "
+553|                  "confirmed on the real switch)",
+554|    }
+555|    rep["slider_cap"] = {
+556|        "file": os.path.join(OUT, "case_v3_3e_slider_cap.STL"),
+557|        "size": [5.0, 3.0, 2.5],
+558|        "outer_xy": {"x": [-1.0, 2.0], "y": [12.70, 17.70]},
+559|        "pocket": {"x": [0.35, 1.75], "y": [13.85, 16.55],
+560|                   "depth_from_bottom": 1.5},

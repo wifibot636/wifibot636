@@ -1,0 +1,13 @@
+probe7 log
+[  3.53s] == 1) rounded-rect ring, extrude T0=3 start=1.2 depth=12.3 ==
+[ 23.09s]   sketch lines=86 regions=5
+[ 23.18s]   ring extrude res=None fc=19
+[ 23.43s]   stl ring missing
+[ 23.43s] == 2) right plane through-all-both cut ==
+[ 24.06s]   cut res=None fc=19
+[ 24.07s]   stl cut missing
+[ 24.07s] == 3) 4 boss rings in one sketch, extrude ==
+[ 61.77s]   bosses res=None fc=20
+[ 61.77s]   body count='n/a'
+[ 61.87s]   stl bosses missing
+[ 61.87s] DONE
