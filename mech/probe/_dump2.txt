@@ -1,7 +1,0 @@
-pwr_slot bounds=(-0.3, 12.0, 1.7, 16.0)
-usbc_slot bounds=(-0.3, 2.0, 1.7, 11.0)
-deck_open bounds=(2.5, 2.5, 57.5, 16.5)
-screen_clear bounds=(9.7, 15.95, 50.3, 38.55)
-outline bounds=(0.0, 0.0, 60.0, 40.0)
-BACK_BANDS=[(0.0, 0.5, 'plate + speaker recess + pogo recess'), (0.5, 1.0, 'plate + speaker recess + pogo holes'), (1.0, 1.5, 'plate + grille holes + pogo holes'), (1.5, 5.6, 'speaker chamber walls'), (5.6, 6.6, 'chamber lid'), (6.6, 10.5, 'walls + posts'), (10.5, 15.5, 'walls + post rings'), (15.5, 16.0, 'walls + post rings + pwr slot'), (16.0, 16.4, 'walls + post rings + pwr + usb-c'), (16.4, 18.0, 'pcb ledge + pwr + usb-c')]
-FRONT_BANDS=[(18.0, 19.5, 'deck rim + screen frame + ports'), (19.5, 20.5, 'screen frame only'), (20.5, 22.0, 'bezel plate + window')]

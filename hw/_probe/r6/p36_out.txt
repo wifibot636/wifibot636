@@ -1,3 +1,0 @@
-﻿
-{"ok":true,"value":{"ok":true,"steps":["comps=81","restored={\"copperThickness1oz\":65,\"copperThickness2oz\":65}"],"errors":[],"touched":["copperThickness1oz","copperThickness2oz"],"ruleSave":true,"save":true,"drc":{"total":262,"byType":{"Connection Error | SMD Pad":247,"Connection Error | TH Pad":12,"Connection Error | ":3},"nonConn":[],"nonConnCount":0,"pass":false}},"logs":[],"durationMs":17583}
-

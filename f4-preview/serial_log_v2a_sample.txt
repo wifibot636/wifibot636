@@ -1,8 +1,0 @@
-[RACE] hit car=1 gap=115 lane=6 spd=109
-[RACE] fps=31 min=28 draw_us=7200 spi_us=15000 wait_us=9700 bands=18 px=24100 spi_err=0 dma=1 presc=2 spd=107 gear=4 thr=0 brk=0 enc=0 steer=0 auto=1 col=1 off=1 lap=0 cp=0 state=2
-[RACE] fps=31 min=28 draw_us=7200 spi_us=15000 wait_us=9700 bands=18 px=24100 spi_err=0 dma=1 presc=2 spd=91 gear=3 thr=0 brk=0 enc=0 steer=0 auto=1 col=1 off=1 lap=0 cp=0 state=2
-[RACE] fps=31 min=28 draw_us=7200 spi_us=15000 wait_us=9700 bands=18 px=24100 spi_err=0 dma=1 presc=2 spd=75 gear=3 thr=0 brk=0 enc=0 steer=0 auto=1 col=1 off=1 lap=0 cp=0 state=2
-[RACE] offpen t=2000ms spd=63
-[RACE] fps=31 min=28 draw_us=7200 spi_us=15000 wait_us=9700 bands=18 px=24100 spi_err=0 dma=1 presc=2 spd=58 gear=2 thr=0 brk=0 enc=0 steer=0 auto=1 col=1 off=1 lap=0 cp=0 state=2
-[RACE] wall side=1 spd=42
-[RACE] fps=31 min=28 draw_us=7200 spi_us=15000 wait_us=9700 bands=18 px=24100 spi_err=0 dma=1 presc=2 spd=42 gear=2 thr=0 brk=0 enc=0 steer=0 auto=1 col=1 off=1 lap=0 cp=0 state=2

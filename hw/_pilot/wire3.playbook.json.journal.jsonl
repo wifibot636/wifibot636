@@ -1,4 +1,0 @@
-{"playbookSha256":"97a13a90e0644f3ffa298eab78b910af753a1dd31f86a55053211fd491624aa4","name":"wire3","project":"car-edc-hw-v1","startedAt":"2026-12-01T13:37:10+08:00"}
-{"idx":1,"id":"w109","status":"fail","ms":98,"error":"schematic.wire.create: schematic geometry guard failed (preflight) — Rejected before write: fix source pin exit/wire geometry and replan. wire-through-body (SW9): wire segment 0 (928,718)→(928,672) enters component body"}
-{"playbookSha256":"97a13a90e0644f3ffa298eab78b910af753a1dd31f86a55053211fd491624aa4","name":"wire3","project":"car-edc-hw-v1","startedAt":"2026-12-01T13:38:17+08:00"}
-{"idx":1,"id":"w109","status":"fail","ms":127,"error":"schematic.wire.create: schematic geometry guard failed (preflight) — Rejected before write: fix source pin exit/wire geometry and replan. wire-through-body (SW9): wire segment 0 (928,718)→(928,672) enters component body"}

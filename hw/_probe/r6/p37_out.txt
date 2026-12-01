@@ -1,3 +1,0 @@
-﻿
-{"ok":true,"value":{"ok":false,"steps":["comps=81"],"errors":["layerStatus:eda.pcb_Document.getLayerStatus is not a function","FATAL:Error: 自动布线作业启动失败（引擎拒绝或画布未就绪，详见 PCB 画布控制台） | Error: Error: 自动布线作业启动失败（引擎拒绝或画布未就绪，详见 PCB 画布控制台）\n    at https://modules.lceda.cn/pro-api/0.3.78.69e1c207/api.js:1:40380\n    at tf.<anonymous> (https://modules.lceda.cn/pro-api/0.3.78.69e1c207/api.js:1:39820)\n    at tf.execute (https://modules.lceda.cn/pro-api/0.3.78.69e1c207/api.js:1:39649)\n    at Fae.publish (https://modules.lceda.cn/pro-api/0.3.78.69e1c207/api.js:1:40700)\n    at https://modules.lceda.cn/pro-api/0.3.78.69e1c207/api.js:1:40064"],"ratBefore":198,"props":{"cornerStyle":0,"optimization":1,"existingPrimitiveMode":"keep","layers":[1,2]}},"logs":[],"durationMs":5532}
-

@@ -1,1 +1,0 @@
-{"version": 1, "meta": {"name": "fix3"}, "steps": [{"id": "g1", "action": "schematic.wire.create", "payload": {"points": [938, 720, 938, 702], "net": "ENC_B"}}]}
