@@ -1,0 +1,37 @@
+﻿pins 174 already 6
+  10/174 ok=10 bad=0
+  20/174 ok=16 bad=4
+   check connected_pins=22
+  30/174 ok=25 bad=4
+  40/174 ok=35 bad=4
+  50/174 ok=45 bad=4
+   check connected_pins=47
+  60/174 ok=53 bad=6
+  70/174 ok=63 bad=6
+   check connected_pins=72
+  80/174 ok=73 bad=6
+  90/174 ok=83 bad=6
+  100/174 ok=93 bad=6
+   check connected_pins=97
+  110/174 ok=102 bad=7
+  120/174 ok=112 bad=7
+   check connected_pins=121
+  130/174 ok=119 bad=10
+  140/174 ok=128 bad=11
+  150/174 ok=137 bad=12
+   check connected_pins=142
+  160/174 ok=147 bad=12
+  170/174 ok=157 bad=12
+STEP ok 161 bad 12
+BAD ('C19', 'C4', '1', '3V3')
+BAD ('C20', 'C5', '1', '3V3')
+BAD ('C21', 'C9', '1', '3V3')
+BAD ('C22', 'C10', '1', '3V3')
+BAD ('R15', 'R10', '1', 'LEDB_K')
+BAD ('R19', 'R11', '1', 'CC1')
+BAD ('U3', 'U4', '16', 'I2S_BCLK')
+BAD ('U2', 'U1', '10', 'LED_R')
+BAD ('U2', 'U1', '18', 'ENC_SW')
+BAD ('U2', 'U1', '21', 'BTN_THROTTLE')
+BAD ('U2', 'U1', '28', 'I2S_DIN')
+BAD ('U2', 'U1', '41', 'LCD_MOSI')

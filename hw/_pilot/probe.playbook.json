@@ -1,0 +1,22 @@
+{
+    "steps":  [
+                  {
+                      "id":  "p1",
+                      "action":  "schematic.wire.create",
+                      "payload":  {
+                                      "net":  "3V3",
+                                      "points":  [
+                                                     460,
+                                                     420,
+                                                     442,
+                                                     420
+                                                 ]
+                                  }
+                  }
+              ],
+    "version":  1,
+    "meta":  {
+                 "doc":  "P1",
+                 "name":  "probe"
+             }
+}

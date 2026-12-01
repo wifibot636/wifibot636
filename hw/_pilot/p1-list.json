@@ -1,0 +1,552 @@
+﻿{
+  "id": "req_158",
+  "type": "response",
+  "version": "v1",
+  "windowId": "1f413102-59ce-47a2-b3da-b501dab384bd",
+  "createdAt": "2026-12-01T05:09:49.740037Z",
+  "ok": true,
+  "result": {
+    "components": [
+      {
+        "addIntoBom": true,
+        "addIntoPcb": true,
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "Drawing-Symbol_A4",
+          "uuid": "d49485982420344a"
+        },
+        "componentType": "sheet",
+        "device": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "",
+          "uuid": "d49485982420344a"
+        },
+        "mirror": false,
+        "name": "",
+        "net": "",
+        "otherProperty": {
+          "@Assembly Variant": "Basic",
+          "@Board Name": "",
+          "@Create Date": "2026-12-01",
+          "@Create Time": "12:44:55",
+          "@Page Count": "1",
+          "@Page Name": "P1",
+          "@Page No": "1",
+          "@Project Name": "car-edc-hw-v1",
+          "@Schematic Name": "Schematic2",
+          "@Update Date": "2026-12-01",
+          "@Update Time": "13:09:06",
+          "Blade Width": "10",
+          "Border": "1",
+          "Color": "",
+          "Company": "嘉立创EDA",
+          "Description": "",
+          "Drawed": "",
+          "Height": "825",
+          "Page Size": "A4",
+          "Part Number": "",
+          "Region Start": "1",
+          "Reviewed": "",
+          "Size": "A4",
+          "Title Block": "1",
+          "Title Block Position": "3",
+          "Version": "V1.0",
+          "Width": "1170",
+          "X Region Count": "6",
+          "Y Region Count": "4"
+        },
+        "primitiveId": "251c3bc77dba5d7d",
+        "rotation": 0,
+        "subPartName": "pid8a0e77bacb214e",
+        "symbol": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "Drawing-Symbol_A4",
+          "uuid": "ae01025ae7132ca7"
+        },
+        "x": 0,
+        "y": 0
+      },
+      {
+        "addIntoBom": true,
+        "addIntoPcb": true,
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "STM32F411CEU6",
+          "uuid": "e3257959148279de"
+        },
+        "componentType": "part",
+        "designator": "U1",
+        "device": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "={Manufacturer Part}",
+          "uuid": "e3257959148279de"
+        },
+        "footprint": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "UFQFPN-48_L7.0-W7.0-P0.50-BL-EP",
+          "uuid": "e61bbc68339c236b"
+        },
+        "manufacturer": "ST(意法半导体)",
+        "manufacturerId": "STM32F411CEU6",
+        "mirror": false,
+        "name": "={Manufacturer Part}",
+        "net": "",
+        "otherProperty": {
+          "ADC (Bit)": "12bit",
+          "CPU Core": "ARM Cortex-M4",
+          "CPU Maximum Speed": "100MHz",
+          "Core Size": "32 Bit",
+          "Datasheet": "https://item.szlcsc.com/datasheet/STM32F411CEU6/61472.html",
+          "Description": "CPU内核:ARM Cortex-M4;CPU最大主频:100MHz;CPU位数:32 Bit;",
+          "EEPROM": "-",
+          "JLCPCB Part Class": "Extended Part",
+          "LCSC Part Name": "带DSP和FPU的高性能基本型系列ARM Cortex-M4 MCU，具有512 KB Flash、100 MHz CPU和ART加速器",
+          "Number of I/O": "36",
+          "Operating Temperature": "-40℃~+85℃",
+          "Oscillator Type": "内置",
+          "PCB Layer": "Default",
+          "Program Memory Type": "FLASH",
+          "Program Storage Size": "512KB",
+          "RAM Size": "128KB",
+          "Supplier Footprint": "UFQFPN-48(7x7)",
+          "Voltage - Supply": "1.7V~3.6V"
+        },
+        "primitiveId": "7745933c3c9b09b9",
+        "rotation": 0,
+        "subPartName": "STM32F411CEU6.1",
+        "supplier": "LCSC",
+        "supplierId": "C60420",
+        "symbol": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "STM32F411CEU6",
+          "uuid": "d5f383f1292965d6"
+        },
+        "uniqueId": "gge1126",
+        "x": 135,
+        "y": 600
+      },
+      {
+        "addIntoBom": true,
+        "addIntoPcb": true,
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "SIQ-02FVS3",
+          "uuid": "bf2816457d473d25"
+        },
+        "componentType": "part",
+        "designator": "U2",
+        "device": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "={Manufacturer Part}",
+          "uuid": "bf2816457d473d25"
+        },
+        "footprint": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "SW-SMD_SIQ-02FVS3_1",
+          "uuid": "b5ae275a23e2e5d5"
+        },
+        "manufacturer": "MITSUMI(美上美)",
+        "manufacturerId": "SIQ-02FVS3",
+        "mirror": false,
+        "name": "={Manufacturer Part}",
+        "net": "",
+        "otherProperty": {
+          "Datasheet": "https://atta.szlcsc.com/upload/public/pdf/source/20220728/2FBC1A98A06DC86460FC69DAE20456FC.pdf",
+          "Description": "",
+          "JLCPCB Part Class": "Extended Part",
+          "LCSC Part Name": "拨轮滚轮旋转编码器开关",
+          "PCB Layer": "Default",
+          "Supplier Footprint": "SMD"
+        },
+        "primitiveId": "3f172ca6a99105d7",
+        "rotation": 0,
+        "subPartName": "SIQ-02FVS3.1",
+        "supplier": "LCSC",
+        "supplierId": "C2925423",
+        "symbol": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "SIQ-02FVS3",
+          "uuid": "c977f33f613e4bff"
+        },
+        "uniqueId": "gge1136",
+        "x": 705,
+        "y": 755
+      },
+      {
+        "addIntoBom": true,
+        "addIntoPcb": true,
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "HX DM1-3P 1A",
+          "uuid": "6a8b070b3a5cbf5b"
+        },
+        "componentType": "part",
+        "designator": "SW1",
+        "device": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "={Manufacturer Part}",
+          "uuid": "6a8b070b3a5cbf5b"
+        },
+        "footprint": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "SW-TH_3P-L12.8-W5.8-P5.08_DM-00PW-100-1",
+          "uuid": "17d7bff6638d02ef"
+        },
+        "manufacturer": "hanxia(韩下)",
+        "manufacturerId": "HX DM1-3P 1A",
+        "mirror": false,
+        "name": "={Manufacturer Part}",
+        "net": "",
+        "otherProperty": {
+          "Actuator Style": "针状按钮",
+          "Circuit": "单刀单掷",
+          "Current Rating (AC)": "1A",
+          "Current Rating (DC)": "-",
+          "Datasheet": "https://item.szlcsc.com/datasheet/HX%2520DM1-3P%25201A/26898593.html",
+          "Description": "电路结构:单刀单掷;额定电流(DC):-;额定电压(DC):-;额定电流(AC):1A;额定电压(AC):125V;工作寿命:10万次;",
+          "JLCPCB Part Class": "Extended Part",
+          "LCSC Part Name": "小型鼠标3脚微动行程开关",
+          "Length": "12.8mm",
+          "Life": "10万次",
+          "Operating Temperature": "-25℃~+85℃",
+          "PCB Layer": "Default",
+          "Supplier Footprint": "SIP-3P,12.8x5.8mm",
+          "Switch Height": "7.3mm",
+          "Termination Style": "PC引脚",
+          "Voltage Rating (AC)": "125V",
+          "Voltage Rating (DC)": "-",
+          "Width": "5.8mm"
+        },
+        "primitiveId": "408b9f8b16b4bd7b",
+        "rotation": 0,
+        "subPartName": "HX DM1-3P 1A.1",
+        "supplier": "LCSC",
+        "supplierId": "C25168851",
+        "symbol": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "HX DM1-3P 1A",
+          "uuid": "14c7e6dcb097f4d8"
+        },
+        "uniqueId": "gge1137",
+        "x": 715,
+        "y": 635
+      },
+      {
+        "addIntoBom": true,
+        "addIntoPcb": true,
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "HC-FPC-0.5-8P-FH20",
+          "uuid": "eed006451f58b33f"
+        },
+        "componentType": "part",
+        "designator": "U3",
+        "device": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "={Manufacturer Part}",
+          "uuid": "eed006451f58b33f"
+        },
+        "footprint": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "FPC-SMD_8P-P0.50_HC-FPC-0.5-8P-FH20",
+          "uuid": "0513c6fd52991000"
+        },
+        "manufacturer": "HC(虹成电子)",
+        "manufacturerId": "HC-FPC-0.5-8P-FH20",
+        "mirror": false,
+        "name": "={Manufacturer Part}",
+        "net": "",
+        "otherProperty": {
+          "Contact Material": "铜",
+          "Contact Plating": "锡",
+          "Contact Type": "下接",
+          "Datasheet": "https://item.szlcsc.com/datasheet/HC-FPC-0.5-8P-FH20/20558476.html",
+          "Description": "锁定特性:翻盖式;触点类型:下接;触点数量:8P;间距:0.5mm;安装方式:卧贴;工作温度:-25℃~+85℃;工作温度:-25℃~+85℃;",
+          "FFC, FCB Thickness": "0.3mm",
+          "Height Above Board": "2mm",
+          "JLCPCB Part Class": "Extended Part",
+          "LCSC Part Name": "间距:0.5mm P数:8P 翻盖式 下接",
+          "Locking Feature": "翻盖式",
+          "Mounting Type": "卧贴",
+          "Number of Contacts": "8P",
+          "Operating Temperature": "-25℃~+85℃",
+          "PCB Layer": "Default",
+          "Pitch": "0.5mm",
+          "Supplier Footprint": "SMD,P=0.5mm,卧贴"
+        },
+        "primitiveId": "38a50cdd349228b0",
+        "rotation": 0,
+        "subPartName": "HC-FPC-0.5-8P-FH20.1",
+        "supplier": "LCSC",
+        "supplierId": "C19273926",
+        "symbol": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "HC-FPC-0.5-8P-FH20",
+          "uuid": "ce88442209bc85b7"
+        },
+        "uniqueId": "gge1138",
+        "x": 440,
+        "y": 725
+      },
+      {
+        "addIntoBom": true,
+        "addIntoPcb": true,
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "MAX98357AETE+T",
+          "uuid": "71876e545173b8bd"
+        },
+        "componentType": "part",
+        "designator": "U4",
+        "device": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "={Manufacturer Part}",
+          "uuid": "71876e545173b8bd"
+        },
+        "footprint": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "TQFN-16_L3.0-W3.0-P0.50-BL-EP1.5",
+          "uuid": "bed18e0852d0ed36"
+        },
+        "manufacturer": "ADI(亚德诺)/MAXIM(美信)",
+        "manufacturerId": "MAX98357AETE+T",
+        "mirror": false,
+        "name": "={Manufacturer Part}",
+        "net": "",
+        "otherProperty": {
+          "Class": "D类功放",
+          "Datasheet": "https://item.szlcsc.com/datasheet/MAX98357AETE%252BT/978950.html",
+          "Description": "功放类型:D类功放;扬声器通道数:-;输出功率:3.2Wx1@4Ω;静态电流(Iq):2.4mA;",
+          "Efficiency": "92%",
+          "Features": "无滤波器架构；自动静音/免噪音开关；使能/关断功能",
+          "JLCPCB Part Class": "Extended Part",
+          "LCSC Part Name": "微型、低成本、PCM 类 D 级放大器具有 AB 级性能",
+          "Number of Inputs": "-",
+          "Operating Temperature": "-40℃~+85℃",
+          "Output Power": "3.2Wx1@4Ω",
+          "PCB Layer": "Default",
+          "Power Supply Rejection Ratio (PSRR)": "77dB",
+          "Quiescent Current": "2.4mA",
+          "Signal-to-Noise Ratio": "-",
+          "Speaker Channels": "-",
+          "Supplier Footprint": "TQFN-16-EP(3x3)",
+          "Total Harmonic Distortion + Noise (THD+N)": "0.06%",
+          "Voltage - Supply": "2.5V~5.5V"
+        },
+        "primitiveId": "84e65c448b225c71",
+        "rotation": 0,
+        "subPartName": "MAX98357AETE+T.1",
+        "supplier": "LCSC",
+        "supplierId": "C910544",
+        "symbol": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "MAX98357AETE+T",
+          "uuid": "4bb507de6e773a5c"
+        },
+        "uniqueId": "gge1135",
+        "x": 155,
+        "y": 160
+      },
+      {
+        "addIntoBom": true,
+        "addIntoPcb": true,
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "HX DM1-3P 1A",
+          "uuid": "6a8b070b3a5cbf5b"
+        },
+        "componentType": "part",
+        "designator": "SW2",
+        "device": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "={Manufacturer Part}",
+          "uuid": "6a8b070b3a5cbf5b"
+        },
+        "footprint": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "SW-TH_3P-L12.8-W5.8-P5.08_DM-00PW-100-1",
+          "uuid": "17d7bff6638d02ef"
+        },
+        "manufacturer": "hanxia(韩下)",
+        "manufacturerId": "HX DM1-3P 1A",
+        "mirror": false,
+        "name": "={Manufacturer Part}",
+        "net": "",
+        "otherProperty": {
+          "Actuator Style": "针状按钮",
+          "Circuit": "单刀单掷",
+          "Current Rating (AC)": "1A",
+          "Current Rating (DC)": "-",
+          "Datasheet": "https://item.szlcsc.com/datasheet/HX%2520DM1-3P%25201A/26898593.html",
+          "Description": "电路结构:单刀单掷;额定电流(DC):-;额定电压(DC):-;额定电流(AC):1A;额定电压(AC):125V;工作寿命:10万次;",
+          "JLCPCB Part Class": "Extended Part",
+          "LCSC Part Name": "小型鼠标3脚微动行程开关",
+          "Length": "12.8mm",
+          "Life": "10万次",
+          "Operating Temperature": "-25℃~+85℃",
+          "PCB Layer": "Default",
+          "Supplier Footprint": "SIP-3P,12.8x5.8mm",
+          "Switch Height": "7.3mm",
+          "Termination Style": "PC引脚",
+          "Voltage Rating (AC)": "125V",
+          "Voltage Rating (DC)": "-",
+          "Width": "5.8mm"
+        },
+        "primitiveId": "4e3d9f5022901154",
+        "rotation": 0,
+        "subPartName": "HX DM1-3P 1A.1",
+        "supplier": "LCSC",
+        "supplierId": "C25168851",
+        "symbol": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "HX DM1-3P 1A",
+          "uuid": "14c7e6dcb097f4d8"
+        },
+        "uniqueId": "gge1139",
+        "x": 885,
+        "y": 635
+      },
+      {
+        "addIntoBom": true,
+        "addIntoPcb": true,
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "TS-6647S",
+          "uuid": "9cbf347dc1ce3bdd"
+        },
+        "componentType": "part",
+        "designator": "SW3",
+        "device": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "={Manufacturer Part}",
+          "uuid": "9cbf347dc1ce3bdd"
+        },
+        "footprint": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "SW-SMD_4P-L6.0-W6.0-P4.50-LS9.0_TS-6647S",
+          "uuid": "9b05bcb9870afd46"
+        },
+        "manufacturer": "康深",
+        "manufacturerId": "TS-6647S",
+        "mirror": false,
+        "name": "={Manufacturer Part}",
+        "net": "",
+        "otherProperty": {
+          "Actuator Style": "圆形按钮",
+          "Actuator/Cap Color": "黑色",
+          "Circuit": "单刀单掷",
+          "Contact Current": "50mA",
+          "Datasheet": "https://item.szlcsc.com/datasheet/TS-6647S/49966969.html",
+          "Description": "电路结构:单刀单掷;按钮形状:圆形按钮;作用力:2.5N;安装方式:立贴;开关长度:6mm;开关宽度:6mm;开关高度:4.7mm;带支架:不带支架;触点电流:50mA;额定电压:12V;带灯:-;",
+          "JLCPCB Part Class": "Extended Part",
+          "LCSC Part Name": "6*6*4.7mm 贴片轻触开关 黑色 弹力250gf 编带包装",
+          "Length": "6mm",
+          "Mounting Type": "立贴",
+          "Operating Force": "2.5N",
+          "PCB Layer": "Default",
+          "Supplier Footprint": "SMD",
+          "Switch Height": "4.7mm",
+          "Termination Style": "SMD接片",
+          "Voltage Rating": "12V",
+          "Width": "6mm",
+          "With Lamp": "-",
+          "with Bracket": "不带支架"
+        },
+        "primitiveId": "df5990c86f63893f",
+        "rotation": 0,
+        "subPartName": "TS-6647S.1",
+        "supplier": "LCSC",
+        "supplierId": "C47734548",
+        "symbol": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "TS-6647S",
+          "uuid": "210a5232848d2910"
+        },
+        "uniqueId": "gge1140",
+        "x": 860,
+        "y": 755
+      },
+      {
+        "addIntoBom": true,
+        "addIntoPcb": true,
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "TS-6647S",
+          "uuid": "9cbf347dc1ce3bdd"
+        },
+        "componentType": "part",
+        "designator": "SW4",
+        "device": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "={Manufacturer Part}",
+          "uuid": "9cbf347dc1ce3bdd"
+        },
+        "footprint": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "SW-SMD_4P-L6.0-W6.0-P4.50-LS9.0_TS-6647S",
+          "uuid": "9b05bcb9870afd46"
+        },
+        "manufacturer": "康深",
+        "manufacturerId": "TS-6647S",
+        "mirror": false,
+        "name": "={Manufacturer Part}",
+        "net": "",
+        "otherProperty": {
+          "Actuator Style": "圆形按钮",
+          "Actuator/Cap Color": "黑色",
+          "Circuit": "单刀单掷",
+          "Contact Current": "50mA",
+          "Datasheet": "https://item.szlcsc.com/datasheet/TS-6647S/49966969.html",
+          "Description": "电路结构:单刀单掷;按钮形状:圆形按钮;作用力:2.5N;安装方式:立贴;开关长度:6mm;开关宽度:6mm;开关高度:4.7mm;带支架:不带支架;触点电流:50mA;额定电压:12V;带灯:-;",
+          "JLCPCB Part Class": "Extended Part",
+          "LCSC Part Name": "6*6*4.7mm 贴片轻触开关 黑色 弹力250gf 编带包装",
+          "Length": "6mm",
+          "Mounting Type": "立贴",
+          "Operating Force": "2.5N",
+          "PCB Layer": "Default",
+          "Supplier Footprint": "SMD",
+          "Switch Height": "4.7mm",
+          "Termination Style": "SMD接片",
+          "Voltage Rating": "12V",
+          "Width": "6mm",
+          "With Lamp": "-",
+          "with Bracket": "不带支架"
+        },
+        "primitiveId": "99d33eaa34489e0c",
+        "rotation": 0,
+        "subPartName": "TS-6647S.1",
+        "supplier": "LCSC",
+        "supplierId": "C47734548",
+        "symbol": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "TS-6647S",
+          "uuid": "210a5232848d2910"
+        },
+        "uniqueId": "gge1141",
+        "x": 950,
+        "y": 755
+      }
+    ],
+    "count": 9,
+    "wires": []
+  },
+  "context": {
+    "projectUuid": "f9120d9df68b62524929262f5525bfe6b1a64d4b76c0e1d5964ca9a381f9d950",
+    "projectName": "car-edc-hw-v1",
+    "documentUuid": "b6b7f453f35361b3",
+    "documentType": "schematic",
+    "tabId": "b6b7f453f35361b3@f9120d9df68b62524929262f5525bfe6b1a64d4b76c0e1d5964ca9a381f9d950",
+    "pageVisibility": "hidden"
+  },
+  "mutationContext": {
+    "projectUuid": "f9120d9df68b62524929262f5525bfe6b1a64d4b76c0e1d5964ca9a381f9d950",
+    "projectName": "car-edc-hw-v1",
+    "documentUuid": "b6b7f453f35361b3",
+    "documentType": "schematic",
+    "tabId": "b6b7f453f35361b3@f9120d9df68b62524929262f5525bfe6b1a64d4b76c0e1d5964ca9a381f9d950",
+    "pageVisibility": "hidden"
+  },
+  "mutationContextAvailable": true,
+  "seq": 20,
+  "seqAbandoned": 0
+}

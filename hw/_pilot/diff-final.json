@@ -1,0 +1,620 @@
+{
+ "mismatch": [
+  {
+   "key": [
+    "J1",
+    "17"
+   ],
+   "want": "GND",
+   "got": "3V3"
+  },
+  {
+   "key": [
+    "J1",
+    "18"
+   ],
+   "want": "GND",
+   "got": "3V3"
+  },
+  {
+   "key": [
+    "J1",
+    "19"
+   ],
+   "want": "GND",
+   "got": "3V3"
+  },
+  {
+   "key": [
+    "J1",
+    "20"
+   ],
+   "want": "GND",
+   "got": "3V3"
+  },
+  {
+   "key": [
+    "J1",
+    "A1"
+   ],
+   "want": "GND",
+   "got": "3V3"
+  },
+  {
+   "key": [
+    "J1",
+    "A12"
+   ],
+   "want": "GND",
+   "got": "3V3"
+  },
+  {
+   "key": [
+    "J1",
+    "B1"
+   ],
+   "want": "GND",
+   "got": "3V3"
+  },
+  {
+   "key": [
+    "J1",
+    "B12"
+   ],
+   "want": "GND",
+   "got": "3V3"
+  },
+  {
+   "key": [
+    "J1",
+    "B5"
+   ],
+   "want": "CC2",
+   "got": "3V3"
+  },
+  {
+   "key": [
+    "FPC1",
+    "10"
+   ],
+   "want": "GND",
+   "got": "3V3"
+  },
+  {
+   "key": [
+    "FPC1",
+    "2"
+   ],
+   "want": "GND",
+   "got": "3V3"
+  },
+  {
+   "key": [
+    "FPC1",
+    "9"
+   ],
+   "want": "GND",
+   "got": "3V3"
+  },
+  {
+   "key": [
+    "J5",
+    "4"
+   ],
+   "want": "NRST",
+   "got": "3V3"
+  },
+  {
+   "key": [
+    "J5",
+    "5"
+   ],
+   "want": "GND",
+   "got": "3V3"
+  },
+  {
+   "key": [
+    "JP2",
+    "2"
+   ],
+   "want": "GND",
+   "got": "3V3"
+  },
+  {
+   "key": [
+    "U1",
+    "10"
+   ],
+   "want": "LED_R",
+   "got": "J2S_DIN"
+  },
+  {
+   "key": [
+    "U1",
+    "11"
+   ],
+   "want": "LED_G",
+   "got": "LEDB_K"
+  },
+  {
+   "key": [
+    "U1",
+    "12"
+   ],
+   "want": "LED_B",
+   "got": "CC1"
+  },
+  {
+   "key": [
+    "U1",
+    "17"
+   ],
+   "want": "ENC_B",
+   "got": "3V3"
+  },
+  {
+   "key": [
+    "U1",
+    "18"
+   ],
+   "want": "ENC_SW",
+   "got": "3V3"
+  },
+  {
+   "key": [
+    "U1",
+    "2"
+   ],
+   "want": "BTN_START",
+   "got": "3V3"
+  },
+  {
+   "key": [
+    "U1",
+    "23"
+   ],
+   "want": "GND",
+   "got": "3V3"
+  },
+  {
+   "key": [
+    "U1",
+    "35"
+   ],
+   "want": "GND",
+   "got": "3V3"
+  },
+  {
+   "key": [
+    "U1",
+    "47"
+   ],
+   "want": "GND",
+   "got": "3V3"
+  },
+  {
+   "key": [
+    "U1",
+    "49"
+   ],
+   "want": "GND",
+   "got": "3V3"
+  },
+  {
+   "key": [
+    "U1",
+    "6"
+   ],
+   "want": "OSC_OUT",
+   "got": "3V3"
+  },
+  {
+   "key": [
+    "U1",
+    "7"
+   ],
+   "want": "NRST",
+   "got": "3V3"
+  },
+  {
+   "key": [
+    "U1",
+    "8"
+   ],
+   "want": "GND",
+   "got": "3V3"
+  },
+  {
+   "key": [
+    "SW8",
+    "B"
+   ],
+   "want": "ENC_B",
+   "got": "3V3"
+  },
+  {
+   "key": [
+    "SW8",
+    "C"
+   ],
+   "want": "GND",
+   "got": "3V3"
+  },
+  {
+   "key": [
+    "SW8",
+    "S"
+   ],
+   "want": "ENC_SW",
+   "got": "3V3"
+  },
+  {
+   "key": [
+    "C31",
+    "2"
+   ],
+   "want": "GND",
+   "got": "3V3"
+  },
+  {
+   "key": [
+    "C7",
+    "1"
+   ],
+   "want": "NRST",
+   "got": "3V3"
+  },
+  {
+   "key": [
+    "C7",
+    "2"
+   ],
+   "want": "GND",
+   "got": "3V3"
+  },
+  {
+   "key": [
+    "C9",
+    "2"
+   ],
+   "want": "GND",
+   "got": "3V3"
+  },
+  {
+   "key": [
+    "C10",
+    "2"
+   ],
+   "want": "GND",
+   "got": "3V3"
+  },
+  {
+   "key": [
+    "C11",
+    "2"
+   ],
+   "want": "GND",
+   "got": "3V3"
+  },
+  {
+   "key": [
+    "C12",
+    "2"
+   ],
+   "want": "GND",
+   "got": "3V3"
+  },
+  {
+   "key": [
+    "C23",
+    "2"
+   ],
+   "want": "GND",
+   "got": "3V3"
+  },
+  {
+   "key": [
+    "C24",
+    "2"
+   ],
+   "want": "GND",
+   "got": "3V3"
+  },
+  {
+   "key": [
+    "C25",
+    "1"
+   ],
+   "want": "BTN_START",
+   "got": "3V3"
+  },
+  {
+   "key": [
+    "C25",
+    "2"
+   ],
+   "want": "GND",
+   "got": "3V3"
+  },
+  {
+   "key": [
+    "C27",
+    "2"
+   ],
+   "want": "GND",
+   "got": "3V3"
+  },
+  {
+   "key": [
+    "U4",
+    "10"
+   ],
+   "want": "SPK_N",
+   "got": "3V3"
+  },
+  {
+   "key": [
+    "U4",
+    "11"
+   ],
+   "want": "GND",
+   "got": "3V3"
+  },
+  {
+   "key": [
+    "U4",
+    "15"
+   ],
+   "want": "GND",
+   "got": "3V3"
+  },
+  {
+   "key": [
+    "U4",
+    "17"
+   ],
+   "want": "GND",
+   "got": "3V3"
+  },
+  {
+   "key": [
+    "U4",
+    "3"
+   ],
+   "want": "GND",
+   "got": "3V3"
+  },
+  {
+   "key": [
+    "U4",
+    "9"
+   ],
+   "want": "SPK_P",
+   "got": "I2S_BCLK"
+  },
+  {
+   "key": [
+    "SW9",
+    "1"
+   ],
+   "want": "GND",
+   "got": "3V3"
+  },
+  {
+   "key": [
+    "SW10",
+    "1"
+   ],
+   "want": "GND",
+   "got": "3V3"
+  },
+  {
+   "key": [
+    "SW6",
+    "1"
+   ],
+   "want": "BTN_START",
+   "got": "3V3"
+  },
+  {
+   "key": [
+    "SW6",
+    "3"
+   ],
+   "want": "GND",
+   "got": "3V3"
+  },
+  {
+   "key": [
+    "SW7",
+    "3"
+   ],
+   "want": "GND",
+   "got": "3V3"
+  },
+  {
+   "key": [
+    "J4",
+    "1"
+   ],
+   "want": "SPK_P",
+   "got": "I2S_BCLK"
+  },
+  {
+   "key": [
+    "J4",
+    "2"
+   ],
+   "want": "SPK_N",
+   "got": "3V3"
+  },
+  {
+   "key": [
+    "D4",
+    "2"
+   ],
+   "want": "LEDG_K",
+   "got": "3V3"
+  },
+  {
+   "key": [
+    "C4",
+    "2"
+   ],
+   "want": "GND",
+   "got": "3V3"
+  },
+  {
+   "key": [
+    "C5",
+    "2"
+   ],
+   "want": "GND",
+   "got": "3V3"
+  },
+  {
+   "key": [
+    "C8",
+    "2"
+   ],
+   "want": "GND",
+   "got": "3V3"
+  },
+  {
+   "key": [
+    "C15",
+    "2"
+   ],
+   "want": "GND",
+   "got": "3V3"
+  },
+  {
+   "key": [
+    "C16",
+    "1"
+   ],
+   "want": "OSC_OUT",
+   "got": "3V3"
+  },
+  {
+   "key": [
+    "C16",
+    "2"
+   ],
+   "want": "GND",
+   "got": "3V3"
+  },
+  {
+   "key": [
+    "Y1",
+    "2"
+   ],
+   "want": "OSC_OUT",
+   "got": "3V3"
+  },
+  {
+   "key": [
+    "R6",
+    "2"
+   ],
+   "want": "NRST",
+   "got": "3V3"
+  },
+  {
+   "key": [
+    "R7",
+    "2"
+   ],
+   "want": "GND",
+   "got": "3V3"
+  },
+  {
+   "key": [
+    "R23",
+    "1"
+   ],
+   "want": "ENC_B",
+   "got": "3V3"
+  },
+  {
+   "key": [
+    "R24",
+    "1"
+   ],
+   "want": "ENC_SW",
+   "got": "3V3"
+  },
+  {
+   "key": [
+    "R8",
+    "2"
+   ],
+   "want": "LED_R",
+   "got": "J2S_DIN"
+  },
+  {
+   "key": [
+    "R9",
+    "1"
+   ],
+   "want": "LEDG_K",
+   "got": "3V3"
+  },
+  {
+   "key": [
+    "R9",
+    "2"
+   ],
+   "want": "LED_G",
+   "got": "LEDB_K"
+  },
+  {
+   "key": [
+    "R10",
+    "2"
+   ],
+   "want": "LED_B",
+   "got": "CC1"
+  },
+  {
+   "key": [
+    "R11",
+    "2"
+   ],
+   "want": "GND",
+   "got": "3V3"
+  },
+  {
+   "key": [
+    "R12",
+    "1"
+   ],
+   "want": "CC2",
+   "got": "3V3"
+  },
+  {
+   "key": [
+    "R12",
+    "2"
+   ],
+   "want": "GND",
+   "got": "3V3"
+  },
+  {
+   "key": [
+    "R18",
+    "2"
+   ],
+   "want": "GND",
+   "got": "3V3"
+  },
+  {
+   "key": [
+    "J3",
+    "2"
+   ],
+   "want": "GND",
+   "got": "3V3"
+  }
+ ]
+}

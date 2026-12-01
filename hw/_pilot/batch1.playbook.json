@@ -1,0 +1,464 @@
+{
+ "version": 1,
+ "meta": {
+  "name": "batch1",
+  "doc": "P1"
+ },
+ "steps": [
+  {
+   "id": "w1",
+   "action": "schematic.wire.create",
+   "payload": {
+    "points": [
+     970,
+     430,
+     988,
+     430
+    ],
+    "net": "OSC_OUT"
+   }
+  },
+  {
+   "id": "w2",
+   "action": "schematic.wire.create",
+   "payload": {
+    "points": [
+     930,
+     430,
+     912,
+     430
+    ],
+    "net": "OSC_IN"
+   }
+  },
+  {
+   "id": "w3",
+   "action": "schematic.wire.create",
+   "payload": {
+    "points": [
+     885,
+     375,
+     867,
+     375
+    ],
+    "net": "OSC_IN"
+   }
+  },
+  {
+   "id": "w4",
+   "action": "schematic.wire.create",
+   "payload": {
+    "points": [
+     925,
+     375,
+     943,
+     375
+    ],
+    "net": "GND"
+   }
+  },
+  {
+   "id": "w5",
+   "action": "schematic.wire.create",
+   "payload": {
+    "points": [
+     980,
+     375,
+     962,
+     375
+    ],
+    "net": "OSC_OUT"
+   }
+  },
+  {
+   "id": "w6",
+   "action": "schematic.wire.create",
+   "payload": {
+    "points": [
+     1020,
+     375,
+     1038,
+     375
+    ],
+    "net": "GND"
+   }
+  },
+  {
+   "id": "w7",
+   "action": "schematic.wire.create",
+   "payload": {
+    "points": [
+     130,
+     300,
+     112,
+     300
+    ],
+    "net": "3V3"
+   }
+  },
+  {
+   "id": "w8",
+   "action": "schematic.wire.create",
+   "payload": {
+    "points": [
+     170,
+     300,
+     188,
+     300
+    ],
+    "net": "GND"
+   }
+  },
+  {
+   "id": "w9",
+   "action": "schematic.wire.create",
+   "payload": {
+    "points": [
+     185,
+     262,
+     167,
+     262
+    ],
+    "net": "3V3"
+   }
+  },
+  {
+   "id": "w10",
+   "action": "schematic.wire.create",
+   "payload": {
+    "points": [
+     225,
+     262,
+     243,
+     262
+    ],
+    "net": "GND"
+   }
+  },
+  {
+   "id": "w11",
+   "action": "schematic.wire.create",
+   "payload": {
+    "points": [
+     280,
+     224,
+     298,
+     224
+    ],
+    "net": "GND"
+   }
+  },
+  {
+   "id": "w12",
+   "action": "schematic.wire.create",
+   "payload": {
+    "points": [
+     240,
+     224,
+     222,
+     224
+    ],
+    "net": "NRST"
+   }
+  },
+  {
+   "id": "w13",
+   "action": "schematic.wire.create",
+   "payload": {
+    "points": [
+     400,
+     430,
+     382,
+     430
+    ],
+    "net": "VCAP"
+   }
+  },
+  {
+   "id": "w14",
+   "action": "schematic.wire.create",
+   "payload": {
+    "points": [
+     440,
+     430,
+     458,
+     430
+    ],
+    "net": "GND"
+   }
+  },
+  {
+   "id": "w15",
+   "action": "schematic.wire.create",
+   "payload": {
+    "points": [
+     570,
+     430,
+     588,
+     430
+    ],
+    "net": "GND"
+   }
+  },
+  {
+   "id": "w16",
+   "action": "schematic.wire.create",
+   "payload": {
+    "points": [
+     530,
+     430,
+     512,
+     430
+    ],
+    "net": "3V3"
+   }
+  },
+  {
+   "id": "w17",
+   "action": "schematic.wire.create",
+   "payload": {
+    "points": [
+     440,
+     330,
+     458,
+     330
+    ],
+    "net": "GND"
+   }
+  },
+  {
+   "id": "w18",
+   "action": "schematic.wire.create",
+   "payload": {
+    "points": [
+     400,
+     330,
+     382,
+     330
+    ],
+    "net": "3V3"
+   }
+  },
+  {
+   "id": "w19",
+   "action": "schematic.wire.create",
+   "payload": {
+    "points": [
+     570,
+     330,
+     588,
+     330
+    ],
+    "net": "GND"
+   }
+  },
+  {
+   "id": "w20",
+   "action": "schematic.wire.create",
+   "payload": {
+    "points": [
+     530,
+     330,
+     512,
+     330
+    ],
+    "net": "3V3"
+   }
+  },
+  {
+   "id": "w21",
+   "action": "schematic.wire.create",
+   "payload": {
+    "points": [
+     440,
+     230,
+     458,
+     230
+    ],
+    "net": "GND"
+   }
+  },
+  {
+   "id": "w22",
+   "action": "schematic.wire.create",
+   "payload": {
+    "points": [
+     400,
+     230,
+     382,
+     230
+    ],
+    "net": "3V3"
+   }
+  },
+  {
+   "id": "w23",
+   "action": "schematic.wire.create",
+   "payload": {
+    "points": [
+     570,
+     230,
+     588,
+     230
+    ],
+    "net": "NRST"
+   }
+  },
+  {
+   "id": "w24",
+   "action": "schematic.wire.create",
+   "payload": {
+    "points": [
+     530,
+     230,
+     512,
+     230
+    ],
+    "net": "3V3"
+   }
+  },
+  {
+   "id": "w25",
+   "action": "schematic.wire.create",
+   "payload": {
+    "points": [
+     320,
+     170,
+     338,
+     170
+    ],
+    "net": "GND"
+   }
+  },
+  {
+   "id": "w26",
+   "action": "schematic.wire.create",
+   "payload": {
+    "points": [
+     280,
+     170,
+     262,
+     170
+    ],
+    "net": "BOOT0"
+   }
+  },
+  {
+   "id": "w27",
+   "action": "schematic.wire.create",
+   "payload": {
+    "points": [
+     620,
+     490,
+     602,
+     490
+    ],
+    "net": "3V3"
+   }
+  },
+  {
+   "id": "w28",
+   "action": "schematic.wire.create",
+   "payload": {
+    "points": [
+     620,
+     480,
+     602,
+     480
+    ],
+    "net": "SWDIO"
+   }
+  },
+  {
+   "id": "w29",
+   "action": "schematic.wire.create",
+   "payload": {
+    "points": [
+     620,
+     470,
+     602,
+     470
+    ],
+    "net": "SWCLK"
+   }
+  },
+  {
+   "id": "w30",
+   "action": "schematic.wire.create",
+   "payload": {
+    "points": [
+     620,
+     460,
+     602,
+     460
+    ],
+    "net": "NRST"
+   }
+  },
+  {
+   "id": "w31",
+   "action": "schematic.wire.create",
+   "payload": {
+    "points": [
+     620,
+     450,
+     602,
+     450
+    ],
+    "net": "GND"
+   }
+  },
+  {
+   "id": "w32",
+   "action": "schematic.wire.create",
+   "payload": {
+    "points": [
+     720,
+     475,
+     702,
+     475
+    ],
+    "net": "3V3"
+   }
+  },
+  {
+   "id": "w33",
+   "action": "schematic.wire.create",
+   "payload": {
+    "points": [
+     720,
+     465,
+     702,
+     465
+    ],
+    "net": "BOOT0"
+   }
+  },
+  {
+   "id": "w34",
+   "action": "schematic.wire.create",
+   "payload": {
+    "points": [
+     720,
+     385,
+     702,
+     385
+    ],
+    "net": "GAIN"
+   }
+  },
+  {
+   "id": "w35",
+   "action": "schematic.wire.create",
+   "payload": {
+    "points": [
+     720,
+     375,
+     702,
+     375
+    ],
+    "net": "GND"
+   }
+  }
+ ]
+}

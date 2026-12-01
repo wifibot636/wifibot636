@@ -1,0 +1,44 @@
+﻿{
+  "id": "req_120",
+  "type": "response",
+  "version": "v1",
+  "windowId": "ab0763db-4acd-422c-a2ab-317fd8af0fd9",
+  "createdAt": "2026-12-01T03:34:24.4940112Z",
+  "ok": true,
+  "result": {
+    "artifactId": "art_8f702e39-5c0a-41e5-8eb8-3a81fd1af3f8",
+    "artifactPath": "E:\\6_harness\\car-edc\\.easyeda\\artifacts\\20261201-113424-schematic_netlist-8f702e39.enet",
+    "netlistType": null
+  },
+  "context": {
+    "projectUuid": "82f2818c0a64b1cbb33cb08302e2befccdc23e59e11174a5c2664ceea4b2e7c8",
+    "projectName": "car-edc-hw-v1",
+    "documentUuid": "260d00fb47e8bb63",
+    "documentType": "schematic",
+    "tabId": "260d00fb47e8bb63@82f2818c0a64b1cbb33cb08302e2befccdc23e59e11174a5c2664ceea4b2e7c8",
+    "pageVisibility": "visible"
+  },
+  "mutationContext": {
+    "projectUuid": "82f2818c0a64b1cbb33cb08302e2befccdc23e59e11174a5c2664ceea4b2e7c8",
+    "projectName": "car-edc-hw-v1",
+    "documentUuid": "260d00fb47e8bb63",
+    "documentType": "schematic",
+    "tabId": "260d00fb47e8bb63@82f2818c0a64b1cbb33cb08302e2befccdc23e59e11174a5c2664ceea4b2e7c8",
+    "pageVisibility": "visible"
+  },
+  "mutationContextAvailable": true,
+  "artifacts": [
+    {
+      "id": "art_8f702e39-5c0a-41e5-8eb8-3a81fd1af3f8",
+      "kind": "schematic_netlist",
+      "path": "E:\\6_harness\\car-edc\\.easyeda\\artifacts\\20261201-113424-schematic_netlist-8f702e39.enet",
+      "fileName": "Netlist_Schematic1_2026-12-01.enet",
+      "mimeType": "text/plain",
+      "size": 317817,
+      "sha256": "8180664890835fab7ef920a73db303d79dffd572a6e6b6be67d096a216609552"
+    }
+  ],
+  "seq": 8153,
+  "seqAbandoned": 0
+}
+📎 artifact saved: E:\6_harness\car-edc\.easyeda\artifacts\20261201-113424-schematic_netlist-8f702e39.enet

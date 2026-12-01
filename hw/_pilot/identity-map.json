@@ -1,0 +1,242 @@
+{
+ "R3": {
+  "target": "R22",
+  "sim": 1.0,
+  "fp_eq": true
+ },
+ "R28": {
+  "target": "R21",
+  "sim": 1.0,
+  "fp_eq": true
+ },
+ "R25": {
+  "target": "R16",
+  "sim": 1.0,
+  "fp_eq": true
+ },
+ "R1": {
+  "target": "R17",
+  "sim": 1.0,
+  "fp_eq": true
+ },
+ "Q1": {
+  "target": "Q3",
+  "sim": 1.0,
+  "fp_eq": true
+ },
+ "JP3": {
+  "target": "JP1",
+  "sim": 1.0,
+  "fp_eq": true
+ },
+ "D6": {
+  "target": "D5",
+  "sim": 1.0,
+  "fp_eq": true
+ },
+ "D1": {
+  "target": "D3",
+  "sim": 1.0,
+  "fp_eq": true
+ },
+ "FPC2": {
+  "target": "FPC1",
+  "sim": 0.95,
+  "fp_eq": true
+ },
+ "J6": {
+  "target": "J5",
+  "sim": 0.84,
+  "fp_eq": true
+ },
+ "R5": {
+  "target": "R6",
+  "sim": 0.8,
+  "fp_eq": true
+ },
+ "R4": {
+  "target": "R24",
+  "sim": 0.8,
+  "fp_eq": true
+ },
+ "R27": {
+  "target": "R23",
+  "sim": 0.8,
+  "fp_eq": true
+ },
+ "D2": {
+  "target": "D4",
+  "sim": 0.8,
+  "fp_eq": true
+ },
+ "C6": {
+  "target": "C9",
+  "sim": 0.8,
+  "fp_eq": true
+ },
+ "C29": {
+  "target": "C5",
+  "sim": 0.8,
+  "fp_eq": true
+ },
+ "C28": {
+  "target": "C12",
+  "sim": 0.8,
+  "fp_eq": true
+ },
+ "C26": {
+  "target": "C11",
+  "sim": 0.8,
+  "fp_eq": true
+ },
+ "C22": {
+  "target": "C10",
+  "sim": 0.8,
+  "fp_eq": true
+ },
+ "C19": {
+  "target": "C4",
+  "sim": 0.8,
+  "fp_eq": true
+ },
+ "Y2": {
+  "target": "Y1",
+  "sim": 0.733,
+  "fp_eq": true
+ },
+ "R26": {
+  "target": "R7",
+  "sim": 0.733,
+  "fp_eq": true
+ },
+ "R2": {
+  "target": "R18",
+  "sim": 0.733,
+  "fp_eq": true
+ },
+ "R19": {
+  "target": "R11",
+  "sim": 0.733,
+  "fp_eq": true
+ },
+ "R15": {
+  "target": "R10",
+  "sim": 0.733,
+  "fp_eq": true
+ },
+ "R13": {
+  "target": "R8",
+  "sim": 0.733,
+  "fp_eq": true
+ },
+ "JP4": {
+  "target": "JP2",
+  "sim": 0.733,
+  "fp_eq": true
+ },
+ "C3": {
+  "target": "C24",
+  "sim": 0.733,
+  "fp_eq": true
+ },
+ "C2": {
+  "target": "C23",
+  "sim": 0.733,
+  "fp_eq": true
+ },
+ "C18": {
+  "target": "C8",
+  "sim": 0.733,
+  "fp_eq": true
+ },
+ "C14": {
+  "target": "C15",
+  "sim": 0.733,
+  "fp_eq": true
+ },
+ "C13": {
+  "target": "C31",
+  "sim": 0.733,
+  "fp_eq": true
+ },
+ "C1": {
+  "target": "C27",
+  "sim": 0.733,
+  "fp_eq": true
+ },
+ "U2": {
+  "target": "U1",
+  "sim": 0.709,
+  "fp_eq": true
+ },
+ "U3": {
+  "target": "U4",
+  "sim": 0.7,
+  "fp_eq": true
+ },
+ "J7": {
+  "target": "J1",
+  "sim": 0.679,
+  "fp_eq": true
+ },
+ "J2": {
+  "target": "J3",
+  "sim": 0.65,
+  "fp_eq": true
+ },
+ "R20": {
+  "target": "R9",
+  "sim": 0.6,
+  "fp_eq": true
+ },
+ "R14": {
+  "target": "R12",
+  "sim": 0.6,
+  "fp_eq": true
+ },
+ "C21": {
+  "target": "C7",
+  "sim": 0.6,
+  "fp_eq": true
+ },
+ "C20": {
+  "target": "C25",
+  "sim": 0.6,
+  "fp_eq": true
+ },
+ "C17": {
+  "target": "C16",
+  "sim": 0.6,
+  "fp_eq": true
+ },
+ "SW5": {
+  "target": "SW7",
+  "sim": 0.583,
+  "fp_eq": true
+ },
+ "SW3": {
+  "target": "SW10",
+  "sim": 0.583,
+  "fp_eq": true
+ },
+ "SW2": {
+  "target": "SW9",
+  "sim": 0.583,
+  "fp_eq": true
+ },
+ "SW1": {
+  "target": "SW8",
+  "sim": 0.53,
+  "fp_eq": true
+ },
+ "SW4": {
+  "target": "SW6",
+  "sim": 0.45,
+  "fp_eq": true
+ },
+ "J8": {
+  "target": "J4",
+  "sim": 0.45,
+  "fp_eq": true
+ }
+}

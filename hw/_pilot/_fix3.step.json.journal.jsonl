@@ -1,0 +1,42 @@
+{"playbookSha256":"837523423c339b1e33456446dd83e3ed5d9a22f1dfea2e69b1811024da7d4aa8","name":"fix3","project":"car-edc-hw-v1","startedAt":"2026-12-01T13:55:14+08:00"}
+{"idx":1,"id":"g1","status":"ok","ms":430}
+{"playbookSha256":"d95ebfc041b59904af08660880007509baa19c2b58dbc785ee156373ce063ab0","name":"fix3","project":"car-edc-hw-v1","startedAt":"2026-12-01T13:55:16+08:00"}
+{"idx":1,"id":"g1","status":"ok","ms":409}
+{"playbookSha256":"f9761ffac3f02f494eec6b6e435fe5b400f399d9a7ccfd7563462dccf4be06d3","name":"fix3","project":"car-edc-hw-v1","startedAt":"2026-12-01T13:55:18+08:00"}
+{"idx":1,"id":"g1","status":"ok","ms":407}
+{"playbookSha256":"e54b644987c38e1c54f6e4dad8007de93f60aad06eee6d1897a9402c6050579a","name":"fix3","project":"car-edc-hw-v1","startedAt":"2026-12-01T13:55:20+08:00"}
+{"idx":1,"id":"g1","status":"ok","ms":425}
+{"playbookSha256":"a7b2a036d4568f3c0c9851c3d8582604a4333b9cb00ba7a1b20949215ffe7661","name":"fix3","project":"car-edc-hw-v1","startedAt":"2026-12-01T13:55:22+08:00"}
+{"idx":1,"id":"g1","status":"fail","ms":100,"error":"schematic.wire.create: schematic geometry guard failed (preflight) — Rejected before write: fix source pin exit/wire geometry and replan. wire-through-body (SW6): wire segment 0 (1076,752)→(1050,752) enters component body"}
+{"playbookSha256":"31c1709f22bda0a7cd74766c3a46d314c707a176b34c285eefc80f2a21060939","name":"fix3","project":"car-edc-hw-v1","startedAt":"2026-12-01T13:55:24+08:00"}
+{"idx":1,"id":"g1","status":"fail","ms":75,"error":"schematic.wire.create: schematic geometry guard failed (preflight) — Rejected before write: fix source pin exit/wire geometry and replan. wire-through-body (SW6): wire segment 0 (1076,752)→(1058,752) enters component body"}
+{"playbookSha256":"6c050dae5ed27b903c690462561f81b61554ad511f206ec2507c7f8b5f4cf289","name":"fix3","project":"car-edc-hw-v1","startedAt":"2026-12-01T13:55:26+08:00"}
+{"idx":1,"id":"g1","status":"fail","ms":107,"error":"schematic.wire.create: schematic geometry guard failed (preflight) — Rejected before write: fix source pin exit/wire geometry and replan. wire-through-body (SW6): wire segment 0 (1076,752)→(1042,752) enters component body"}
+{"playbookSha256":"0ac8a3bcd4e32b21ead4b44071b3b2c1a36b646d82d39f98f37d6a9fc9cf4c11","name":"fix3","project":"car-edc-hw-v1","startedAt":"2026-12-01T13:55:28+08:00"}
+{"idx":1,"id":"g1","status":"ok","ms":446}
+{"playbookSha256":"38ce526535efc030caba43922c894d25dc2159f91cdce9c0b3486cba905c25d5","name":"fix3","project":"car-edc-hw-v1","startedAt":"2026-12-01T13:55:30+08:00"}
+{"idx":1,"id":"g1","status":"ok","ms":423}
+{"playbookSha256":"090f610d73bb8b59805aa93d9684b1583cbe433788c90061bb4d8d622c433bb7","name":"fix3","project":"car-edc-hw-v1","startedAt":"2026-12-01T13:55:32+08:00"}
+{"idx":1,"id":"g1","status":"ok","ms":426}
+{"playbookSha256":"dea954122967496dada86d4d179a647c66fadf10759cd3bb39c03b364929775b","name":"fix3","project":"car-edc-hw-v1","startedAt":"2026-12-01T13:55:34+08:00"}
+{"idx":1,"id":"g1","status":"ok","ms":428}
+{"playbookSha256":"95244701ec729c84282a7fcc742d22e4e2d6b546e30de23d76f02131fe263b59","name":"fix3","project":"car-edc-hw-v1","startedAt":"2026-12-01T13:56:08+08:00"}
+{"idx":1,"id":"g1","status":"ok","ms":634}
+{"playbookSha256":"79bf160814e00640bd7dd0f9d211445104123f63bf96598175aec10b8cbfabde","name":"fix3","project":"car-edc-hw-v1","startedAt":"2026-12-01T13:56:10+08:00"}
+{"idx":1,"id":"g1","status":"ok","ms":547}
+{"playbookSha256":"359c238eaf1d021341c4acc7d059daa688085d3023ba8802a3e04b9c7dae9034","name":"fix3","project":"car-edc-hw-v1","startedAt":"2026-12-01T13:56:12+08:00"}
+{"idx":1,"id":"g1","status":"ok","ms":532}
+{"playbookSha256":"8639928b4e4a677cd0c950918b56f2bf2f7c9883486e1ae314574d2b7a535a10","name":"fix3","project":"car-edc-hw-v1","startedAt":"2026-12-01T13:56:15+08:00"}
+{"idx":1,"id":"g1","status":"ok","ms":452}
+{"playbookSha256":"835ffa71803f2e2c53bd83a9ecd34662a95a92bbf40179b5f2e8b8039d210ec1","name":"fix3","project":"car-edc-hw-v1","startedAt":"2026-12-01T13:56:32+08:00"}
+{"idx":1,"id":"g1","status":"ok","ms":487}
+{"playbookSha256":"9b129be89dd65462fa5739aa1d05fea813b42c316f57ce0234ce75f1a9566818","name":"fix3","project":"car-edc-hw-v1","startedAt":"2026-12-01T13:56:34+08:00"}
+{"idx":1,"id":"g1","status":"ok","ms":482}
+{"playbookSha256":"b666ddee14d8a771e428359bad177e3fbc714d62cec9c0f9b0eea301e1c5aa5d","name":"fix3","project":"car-edc-hw-v1","startedAt":"2026-12-01T13:56:35+08:00"}
+{"idx":1,"id":"g1","status":"fail","ms":120,"error":"schematic.wire.create: schematic geometry guard failed (preflight) — Rejected before write: fix source pin exit/wire geometry and replan. wire-through-body (SW9): wire segment 0 (928,720)→(928,694) enters component body"}
+{"playbookSha256":"fa5c1ac7429b5d6c8071d7ca48650d50e14c4ff25de7814a464b91c915a874c5","name":"fix3","project":"car-edc-hw-v1","startedAt":"2026-12-01T13:56:37+08:00"}
+{"idx":1,"id":"g1","status":"ok","ms":514}
+{"playbookSha256":"bd503722b05c0809dbe954a59dab1502b9b9dca6073e8c381a5927e85ecd4f3d","name":"fix3","project":"car-edc-hw-v1","startedAt":"2026-12-01T13:56:39+08:00"}
+{"idx":1,"id":"g1","status":"fail","ms":125,"error":"schematic.wire.create: schematic geometry guard failed (preflight) — Rejected before write: fix source pin exit/wire geometry and replan. wire-through-body (SW9): wire segment 0 (938,720)→(938,694) enters component body"}
+{"playbookSha256":"227a1e8210c9635e3d8e9bef8a62c09d7bec0ae38a9fc8e6b7b102c0a0005943","name":"fix3","project":"car-edc-hw-v1","startedAt":"2026-12-01T13:56:41+08:00"}
+{"idx":1,"id":"g1","status":"ok","ms":526}

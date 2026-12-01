@@ -1,0 +1,1 @@
+{"version":1,"meta":{"name":"wire-test2","doc":"P1"},"steps":[{"id":"w1","action":"schematic.wire.create","payload":{"points":[45,690,20,690],"net":"GND"}}]}

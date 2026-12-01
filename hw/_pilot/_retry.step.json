@@ -1,0 +1,1 @@
+{"version": 1, "meta": {"name": "retry"}, "steps": [{"id": "r1", "action": "schematic.wire.create", "payload": {"points": [742, 60, 716, 60], "net": "VBUS_DET"}}]}

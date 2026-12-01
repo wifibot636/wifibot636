@@ -1,0 +1,7 @@
+﻿easyeda : schematic.read failed: connector did not respond — context deadline exceeded
+所在位置 行:2 字符: 1
++ easyeda --project car-edc-hw-v1 --doc P13 sch connectivity 2>&1 | Out ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (schematic.read ...adline exceeded:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 

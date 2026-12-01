@@ -1,0 +1,2 @@
+{"playbookSha256":"07e72988e888ed47b7b7c4df0be10942be245e7be97d7fccee0cece4cf2d0ab0","name":"wire-test","project":"car-edc-hw-v1","startedAt":"2026-12-01T13:11:25+08:00"}
+{"idx":1,"id":"w1","status":"fail","ms":112,"error":"schematic.wire.create: schematic geometry guard failed (preflight) — Rejected before write: fix source pin exit/wire geometry and replan. wire-geometry-unverified: wire coordinates are missing, non-finite, or malformed"}

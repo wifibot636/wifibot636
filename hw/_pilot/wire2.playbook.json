@@ -1,0 +1,476 @@
+{
+ "version": 1,
+ "meta": {
+  "name": "wire2"
+ },
+ "steps": [
+  {
+   "id": "w73",
+   "action": "schematic.wire.create",
+   "payload": {
+    "points": [
+     346,
+     652,
+     320,
+     652
+    ],
+    "net": "VBUS_5V"
+   }
+  },
+  {
+   "id": "w74",
+   "action": "schematic.wire.create",
+   "payload": {
+    "points": [
+     386,
+     606,
+     412,
+     606
+    ],
+    "net": "GND"
+   }
+  },
+  {
+   "id": "w75",
+   "action": "schematic.wire.create",
+   "payload": {
+    "points": [
+     346,
+     606,
+     320,
+     606
+    ],
+    "net": "VBUS_DET"
+   }
+  },
+  {
+   "id": "w76",
+   "action": "schematic.wire.create",
+   "payload": {
+    "points": [
+     346,
+     550,
+     320,
+     550
+    ],
+    "net": "LEDR_K"
+   }
+  },
+  {
+   "id": "w77",
+   "action": "schematic.wire.create",
+   "payload": {
+    "points": [
+     386,
+     550,
+     412,
+     550
+    ],
+    "net": "3V3"
+   }
+  },
+  {
+   "id": "w78",
+   "action": "schematic.wire.create",
+   "payload": {
+    "points": [
+     347,
+     486,
+     321,
+     486
+    ],
+    "net": "LEDG_K"
+   }
+  },
+  {
+   "id": "w79",
+   "action": "schematic.wire.create",
+   "payload": {
+    "points": [
+     387,
+     486,
+     413,
+     486
+    ],
+    "net": "3V3"
+   }
+  },
+  {
+   "id": "w80",
+   "action": "schematic.wire.create",
+   "payload": {
+    "points": [
+     346,
+     417,
+     320,
+     417
+    ],
+    "net": "LEDB_K"
+   }
+  },
+  {
+   "id": "w81",
+   "action": "schematic.wire.create",
+   "payload": {
+    "points": [
+     386,
+     417,
+     412,
+     417
+    ],
+    "net": "3V3"
+   }
+  },
+  {
+   "id": "w82",
+   "action": "schematic.wire.create",
+   "payload": {
+    "points": [
+     386,
+     366,
+     412,
+     366
+    ],
+    "net": "LED_R"
+   }
+  },
+  {
+   "id": "w83",
+   "action": "schematic.wire.create",
+   "payload": {
+    "points": [
+     346,
+     366,
+     320,
+     366
+    ],
+    "net": "LEDR_K"
+   }
+  },
+  {
+   "id": "w84",
+   "action": "schematic.wire.create",
+   "payload": {
+    "points": [
+     386,
+     320,
+     412,
+     320
+    ],
+    "net": "LED_G"
+   }
+  },
+  {
+   "id": "w85",
+   "action": "schematic.wire.create",
+   "payload": {
+    "points": [
+     346,
+     320,
+     320,
+     320
+    ],
+    "net": "LEDG_K"
+   }
+  },
+  {
+   "id": "w86",
+   "action": "schematic.wire.create",
+   "payload": {
+    "points": [
+     386,
+     272,
+     412,
+     272
+    ],
+    "net": "LED_B"
+   }
+  },
+  {
+   "id": "w87",
+   "action": "schematic.wire.create",
+   "payload": {
+    "points": [
+     346,
+     272,
+     320,
+     272
+    ],
+    "net": "LEDB_K"
+   }
+  },
+  {
+   "id": "w88",
+   "action": "schematic.wire.create",
+   "payload": {
+    "points": [
+     606,
+     687,
+     580,
+     687
+    ],
+    "net": "LCD_CS"
+   }
+  },
+  {
+   "id": "w89",
+   "action": "schematic.wire.create",
+   "payload": {
+    "points": [
+     606,
+     697,
+     570,
+     697
+    ],
+    "net": "3V3"
+   }
+  },
+  {
+   "id": "w90",
+   "action": "schematic.wire.create",
+   "payload": {
+    "points": [
+     606,
+     707,
+     560,
+     707
+    ],
+    "net": "LCD_SCK"
+   }
+  },
+  {
+   "id": "w91",
+   "action": "schematic.wire.create",
+   "payload": {
+    "points": [
+     606,
+     717,
+     580,
+     717
+    ],
+    "net": "LCD_MOSI"
+   }
+  },
+  {
+   "id": "w92",
+   "action": "schematic.wire.create",
+   "payload": {
+    "points": [
+     606,
+     727,
+     570,
+     727
+    ],
+    "net": "LCD_DC"
+   }
+  },
+  {
+   "id": "w93",
+   "action": "schematic.wire.create",
+   "payload": {
+    "points": [
+     606,
+     737,
+     560,
+     737
+    ],
+    "net": "LCD_RST"
+   }
+  },
+  {
+   "id": "w94",
+   "action": "schematic.wire.create",
+   "payload": {
+    "points": [
+     606,
+     747,
+     580,
+     747
+    ],
+    "net": "GND"
+   }
+  },
+  {
+   "id": "w95",
+   "action": "schematic.wire.create",
+   "payload": {
+    "points": [
+     606,
+     757,
+     570,
+     757
+    ],
+    "net": "LCD_LEDP"
+   }
+  },
+  {
+   "id": "w96",
+   "action": "schematic.wire.create",
+   "payload": {
+    "points": [
+     631,
+     667,
+     631,
+     641
+    ],
+    "net": "GND"
+   }
+  },
+  {
+   "id": "w97",
+   "action": "schematic.wire.create",
+   "payload": {
+    "points": [
+     631,
+     777,
+     631,
+     803
+    ],
+    "net": "GND"
+   }
+  },
+  {
+   "id": "w98",
+   "action": "schematic.wire.create",
+   "payload": {
+    "points": [
+     646,
+     630,
+     672,
+     630
+    ],
+    "net": "GND"
+   }
+  },
+  {
+   "id": "w99",
+   "action": "schematic.wire.create",
+   "payload": {
+    "points": [
+     606,
+     630,
+     580,
+     630
+    ],
+    "net": "LCD_RST"
+   }
+  },
+  {
+   "id": "w100",
+   "action": "schematic.wire.create",
+   "payload": {
+    "points": [
+     716,
+     736,
+     742,
+     736
+    ],
+    "net": "3V3"
+   }
+  },
+  {
+   "id": "w101",
+   "action": "schematic.wire.create",
+   "payload": {
+    "points": [
+     716,
+     776,
+     752,
+     776
+    ],
+    "net": "LCD_LEDA"
+   }
+  },
+  {
+   "id": "w102",
+   "action": "schematic.wire.create",
+   "payload": {
+    "points": [
+     696,
+     756,
+     670,
+     756
+    ],
+    "net": "LCD_BSW"
+   }
+  },
+  {
+   "id": "w103",
+   "action": "schematic.wire.create",
+   "payload": {
+    "points": [
+     732,
+     704,
+     758,
+     704
+    ],
+    "net": "LCD_BSW"
+   }
+  },
+  {
+   "id": "w104",
+   "action": "schematic.wire.create",
+   "payload": {
+    "points": [
+     692,
+     704,
+     666,
+     704
+    ],
+    "net": "LCD_PWR"
+   }
+  },
+  {
+   "id": "w105",
+   "action": "schematic.wire.create",
+   "payload": {
+    "points": [
+     732,
+     656,
+     758,
+     656
+    ],
+    "net": "LCD_LEDP"
+   }
+  },
+  {
+   "id": "w106",
+   "action": "schematic.wire.create",
+   "payload": {
+    "points": [
+     692,
+     656,
+     666,
+     656
+    ],
+    "net": "LCD_LEDA"
+   }
+  },
+  {
+   "id": "w107",
+   "action": "schematic.wire.create",
+   "payload": {
+    "points": [
+     898,
+     718,
+     898,
+     692
+    ],
+    "net": "ENC_A"
+   }
+  },
+  {
+   "id": "w108",
+   "action": "schematic.wire.create",
+   "payload": {
+    "points": [
+     908,
+     718,
+     908,
+     682
+    ],
+    "net": "ENC_SW"
+   }
+  }
+ ]
+}

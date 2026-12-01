@@ -1,0 +1,398 @@
+{
+ "version": 1,
+ "meta": {
+  "name": "wire4"
+ },
+ "steps": [
+  {
+   "id": "w145",
+   "action": "schematic.wire.create",
+   "payload": {
+    "points": [
+     232,
+     141,
+     206,
+     141
+    ],
+    "net": "SPK_N"
+   }
+  },
+  {
+   "id": "w146",
+   "action": "schematic.wire.create",
+   "payload": {
+    "points": [
+     232,
+     151,
+     196,
+     151
+    ],
+    "net": "SPK_P"
+   }
+  },
+  {
+   "id": "w147",
+   "action": "schematic.wire.create",
+   "payload": {
+    "points": [
+     232,
+     73,
+     206,
+     73
+    ],
+    "net": "GND"
+   }
+  },
+  {
+   "id": "w148",
+   "action": "schematic.wire.create",
+   "payload": {
+    "points": [
+     232,
+     83,
+     196,
+     83
+    ],
+    "net": "GAIN"
+   }
+  },
+  {
+   "id": "w149",
+   "action": "schematic.wire.create",
+   "payload": {
+    "points": [
+     324,
+     141,
+     298,
+     141
+    ],
+    "net": "GND"
+   }
+  },
+  {
+   "id": "w150",
+   "action": "schematic.wire.create",
+   "payload": {
+    "points": [
+     324,
+     151,
+     288,
+     151
+    ],
+    "net": "3V3"
+   }
+  },
+  {
+   "id": "w151",
+   "action": "schematic.wire.create",
+   "payload": {
+    "points": [
+     607,
+     81,
+     581,
+     81
+    ],
+    "net": "GND"
+   }
+  },
+  {
+   "id": "w152",
+   "action": "schematic.wire.create",
+   "payload": {
+    "points": [
+     607,
+     91,
+     571,
+     91
+    ],
+    "net": "VBUS_5V"
+   }
+  },
+  {
+   "id": "w153",
+   "action": "schematic.wire.create",
+   "payload": {
+    "points": [
+     607,
+     111,
+     581,
+     111
+    ],
+    "net": "USB_DM"
+   }
+  },
+  {
+   "id": "w154",
+   "action": "schematic.wire.create",
+   "payload": {
+    "points": [
+     607,
+     121,
+     571,
+     121
+    ],
+    "net": "USB_DP"
+   }
+  },
+  {
+   "id": "w155",
+   "action": "schematic.wire.create",
+   "payload": {
+    "points": [
+     607,
+     131,
+     561,
+     131
+    ],
+    "net": "CC1"
+   }
+  },
+  {
+   "id": "w156",
+   "action": "schematic.wire.create",
+   "payload": {
+    "points": [
+     607,
+     141,
+     581,
+     141
+    ],
+    "net": "VBUS_5V"
+   }
+  },
+  {
+   "id": "w157",
+   "action": "schematic.wire.create",
+   "payload": {
+    "points": [
+     607,
+     151,
+     571,
+     151
+    ],
+    "net": "GND"
+   }
+  },
+  {
+   "id": "w158",
+   "action": "schematic.wire.create",
+   "payload": {
+    "points": [
+     697,
+     81,
+     723,
+     81
+    ],
+    "net": "GND"
+   }
+  },
+  {
+   "id": "w159",
+   "action": "schematic.wire.create",
+   "payload": {
+    "points": [
+     697,
+     91,
+     733,
+     91
+    ],
+    "net": "VBUS_5V"
+   }
+  },
+  {
+   "id": "w160",
+   "action": "schematic.wire.create",
+   "payload": {
+    "points": [
+     697,
+     101,
+     743,
+     101
+    ],
+    "net": "CC2"
+   }
+  },
+  {
+   "id": "w161",
+   "action": "schematic.wire.create",
+   "payload": {
+    "points": [
+     697,
+     111,
+     723,
+     111
+    ],
+    "net": "USB_DP"
+   }
+  },
+  {
+   "id": "w162",
+   "action": "schematic.wire.create",
+   "payload": {
+    "points": [
+     697,
+     121,
+     733,
+     121
+    ],
+    "net": "USB_DM"
+   }
+  },
+  {
+   "id": "w163",
+   "action": "schematic.wire.create",
+   "payload": {
+    "points": [
+     697,
+     141,
+     723,
+     141
+    ],
+    "net": "VBUS_5V"
+   }
+  },
+  {
+   "id": "w164",
+   "action": "schematic.wire.create",
+   "payload": {
+    "points": [
+     697,
+     151,
+     733,
+     151
+    ],
+    "net": "GND"
+   }
+  },
+  {
+   "id": "w165",
+   "action": "schematic.wire.create",
+   "payload": {
+    "points": [
+     647,
+     171,
+     647,
+     197
+    ],
+    "net": "GND"
+   }
+  },
+  {
+   "id": "w166",
+   "action": "schematic.wire.create",
+   "payload": {
+    "points": [
+     662,
+     171,
+     662,
+     207
+    ],
+    "net": "GND"
+   }
+  },
+  {
+   "id": "w167",
+   "action": "schematic.wire.create",
+   "payload": {
+    "points": [
+     647,
+     61,
+     647,
+     35
+    ],
+    "net": "GND"
+   }
+  },
+  {
+   "id": "w168",
+   "action": "schematic.wire.create",
+   "payload": {
+    "points": [
+     662,
+     61,
+     662,
+     25
+    ],
+    "net": "GND"
+   }
+  },
+  {
+   "id": "w169",
+   "action": "schematic.wire.create",
+   "payload": {
+    "points": [
+     782,
+     158,
+     808,
+     158
+    ],
+    "net": "GND"
+   }
+  },
+  {
+   "id": "w170",
+   "action": "schematic.wire.create",
+   "payload": {
+    "points": [
+     742,
+     158,
+     716,
+     158
+    ],
+    "net": "CC1"
+   }
+  },
+  {
+   "id": "w171",
+   "action": "schematic.wire.create",
+   "payload": {
+    "points": [
+     782,
+     110,
+     808,
+     110
+    ],
+    "net": "GND"
+   }
+  },
+  {
+   "id": "w172",
+   "action": "schematic.wire.create",
+   "payload": {
+    "points": [
+     742,
+     110,
+     716,
+     110
+    ],
+    "net": "CC2"
+   }
+  },
+  {
+   "id": "w173",
+   "action": "schematic.wire.create",
+   "payload": {
+    "points": [
+     782,
+     60,
+     808,
+     60
+    ],
+    "net": "GND"
+   }
+  },
+  {
+   "id": "w174",
+   "action": "schematic.wire.create",
+   "payload": {
+    "points": [
+     742,
+     60,
+     716,
+     60
+    ],
+    "net": "VBUS_DET"
+   }
+  }
+ ]
+}

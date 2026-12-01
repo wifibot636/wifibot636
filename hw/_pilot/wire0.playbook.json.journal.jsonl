@@ -1,0 +1,16 @@
+{"playbookSha256":"dc9e8cc591e04635c902da187faf924a115a247b80031caa14adccd509205c00","name":"wire0","project":"car-edc-hw-v1","startedAt":"2026-12-01T13:36:59+08:00"}
+{"idx":1,"id":"w1","status":"fail","ms":115,"error":"schematic.wire.create: schematic geometry guard failed (preflight) — Rejected before write: fix source pin exit/wire geometry and replan. pin-exit-direction (U1:22): pin 22 outward rotation 180° requires its first wire segment to leave outward; segment 0 (46,446)→(46,420) does not"}
+{"playbookSha256":"dc9e8cc591e04635c902da187faf924a115a247b80031caa14adccd509205c00","name":"wire0","project":"car-edc-hw-v1","startedAt":"2026-12-01T13:37:29+08:00"}
+{"idx":1,"id":"w1","status":"fail","ms":166,"error":"schematic.wire.create: schematic geometry guard failed (preflight) — Rejected before write: fix source pin exit/wire geometry and replan. pin-exit-direction (U1:22): pin 22 outward rotation 180° requires its first wire segment to leave outward; segment 0 (46,446)→(46,420) does not"}
+{"playbookSha256":"9717da76032c71f4433ed7f0aa4241f23c6eff8ebbbc3c76b3f2c824fa819e15","name":"wire0","project":"car-edc-hw-v1","startedAt":"2026-12-01T13:37:46+08:00"}
+{"idx":1,"id":"w1","status":"ok","ms":431}
+{"idx":2,"id":"w2","status":"ok","ms":350}
+{"idx":3,"id":"w3","status":"ok","ms":339}
+{"idx":4,"id":"w4","status":"ok","ms":353}
+{"idx":5,"id":"w5","status":"ok","ms":349}
+{"idx":6,"id":"w6","status":"ok","ms":358}
+{"idx":7,"id":"w7","status":"ok","ms":397}
+{"idx":8,"id":"w8","status":"ok","ms":355}
+{"idx":9,"id":"w9","status":"ok","ms":340}
+{"idx":10,"id":"w10","status":"ok","ms":344}
+{"idx":11,"id":"w11","status":"fail","ms":22,"error":"schematic.wire.create: schematic geometry guard failed (preflight) — Rejected before write: fix source pin exit/wire geometry and replan. wire-through-body (C12): wire segment 0 (226,586)→(272,586) enters component body"}

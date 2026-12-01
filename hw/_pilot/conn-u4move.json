@@ -1,0 +1,10 @@
+﻿easyeda : ⚠ connector looks DEGRADED under load (recent EFFECT failure rate 5%, 1 consecutive failures) — insert a ligh
+t read + short pause before retrying; consider `easyeda doc reload` if this persists. Worst road(s): schematic.power.co
+nnect_pin
+所在位置 行:1 字符: 146
++ ... \6_harness; easyeda --project car-edc-hw-v1 --doc P13 sch connectivit ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (⚠ connector loo...wer.connect_pin:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+schematic.read failed: connector did not respond — context deadline exceeded
