@@ -174,7 +174,7 @@ Get-Content "$env:USERPROFILE\.ssh\id_ed25519.pub"
 ```powershell
 cd E:\6_harness\car-edc
 git remote -v                       # origin 应为干净 URL（无令牌）
-git log --oneline -1 origin/main    # 应为 298cada baseline: ...
+git log --oneline origin/main       # 应包含 298cada baseline: ...（共 3 个提交）
 git status -sb                      # ## main...origin/main
 ```
 
